@@ -1,0 +1,55 @@
+# 1-Page Wet-Lab Quickstart: 3 Fast Ways to Test (or Falsify) This Axis
+
+> **License: CC0-1.0 Public Domain.** Take any protocol, ion list, or target pair here and run it in your lab — no credit, co-authorship, or permission needed.  
+> **Full preprint, PDFs & raw audit:** https://doi.org/10.5281/zenodo.24730454
+
+If you only have **1 afternoon** (mass-spec data already on disk) or **2 weeks** (3D organoids/spheroids), these are the **3 cheapest, cleanest falsification experiments**.
+
+---
+
+## Test 1 (Zero Bench Cost, 1 Afternoon): Re-Mine Your Existing Tumor LC-MS `.mzML` Files
+
+Standard lipidomics pipelines systematically miss two of the strongest signals in solid tumors because of two concrete MS2 blind spots. You do **not** need new samples to check this — open any paired tumor vs. adjacent-normal `.mzML` cohort you already own and check our exact transitions in [`wet_lab_protocols/targeted_ms2_inclusion_list.csv`](wet_lab_protocols/targeted_ms2_inclusion_list.csv):
+
+| What to look for | Exact $m/z$ / MS2 signature | Why standard search misses it | Built-in control |
+|---|---|---|---|
+| **Sodiated `VLCFA-CE` (`CE 22:5`, `22:4`, `24:1`, `24:4`)** | `[M+Na]+` (`721.5894`, `723.6051`, `757.6833`, `751.6364`) → **neutral loss `-368.3443 Da`** (acyl+Na fragment; near-zero `m/z 369.3516`) | Standard sterol filters demand `m/z 369.3516`. In `[M+Na]+`, charge inverts onto the fatty acyl chain, hiding ~91% of sodiated CEs | Normalize to **`CE(18:2)`** (`671.5738`), which stays flat (~1.0–1.1×) |
+| **Unannotated `1-Deoxyceramides`** | `[M+H]+` `620.6340` (`m18:1/23:0`), `622.6497` (`m18:0/23:0`), `634.6497` (`m18:1/24:0`) → **fragment `m/z 266.2842`** (`m18:1` deoxy base) + `354.3727` (`C23:0`) | Standard sphingosine filters look for `m/z 264.2686` and GNPS/MS-DIAL have 0 library hits for these odd-chain `1-deoxyCer`s | Compare to canonical **`Cer(d18:1/24:1)`** (`648.6289 → 264.2686`), which stays flat (~0.95×) |
+| **Polar bacterial/host triad + Serine drop** | Negative mode: **`fMet`** (`176.0387 → 128.0355 / 98.0249` + `34S` at `178.0346`), **`4-HPLA`** (`181.0506`), **`ILA`** (`204.0666`); Positive HILIC: **`L-Ala / L-Ser`** (`90.055 / 106.050`) + **`Putrescine`** (`89.107`) | Missed in lipid-only extractions | **Cell-wall negative controls:** check **`MurNAc` (`292.1038`)**, **`Kdo` (`237.0616`)**, **`3-OH-C14:0` (`243.1966`)** — should be **absent** in tumors despite positive `fMet`/`VLCFA-CE` |
+
+- **How this gets falsified:** If paired human solid tumors (especially high-grade lung, liver HCC, thyroid, GBM/brain mets, or iCCA) show flat `CE(22:5)/CE(18:2)` and flat `m/z 266.284` `1-deoxyceramides` in properly extracted `[M+Na]+` / `[M+H]+` lipidomics, the sterol/deoxyCer branch is false in that tumor type.
+- **Bonus check (D/L chirality):** Run chiral LC on `ILA` (`204.0666`) and `4-HPLA` (`181.0506`) to separate microbial D-isomers from host `GOT1`/`IL4I1` L-isomers.
+
+---
+
+## Test 2 (2 Weeks, 3D Organoids or Spheroids): Drug Checkmate + Mandatory Cell-Wall Negative Controls
+
+**Critical design rule:** Do **not** run a 24-hour sterile 2D monolayer assay. Intracellular bacterial persisters and lipid-buffered CSCs take **7–14 days in 3D spheroids or patient-derived organoids** (ideally stratified into `Sig5`-high vs. `Sig5`-low using [`wet_lab_protocols/sig5_patient_scoring_formula.py`](wet_lab_protocols/sig5_patient_scoring_formula.py)).
+
+Run the exact arms in [`wet_lab_protocols/therapeutic_and_crispr_panel.csv`](wet_lab_protocols/therapeutic_and_crispr_panel.csv):
+
+1. **Host lipid-axis arm:** **Pitavastatin** (lipophilic statin; `#1/4,686` selective killer of `Sig5`-high & CSC/EMT lines in PRISM, `q = 2.4e-6`) — or **Avasimibe** (`SOAT1` inhibitor) / **HMPSNE** (`3-MST` inhibitor that restores `L-Serine` 2.16×).
+2. **Intracellular persister arm:** **Clindamycin**, **Azithromycin**, **Linezolid**, or **Tigecycline** (cell-penetrant 50S/30S inhibitors active against cell-wall-less persisters; all 3 inverted live *M. hominis* in 12d 3D CRC `GSE304081`, `p < 0.01`), or low-dose **Salinomycin** (`p = 1.2e-253` EMT reversal + DNA-repair restoration).
+3. **Combination arm:** **Pitavastatin + Clindamycin (or Tigecycline / low-dose Salinomycin)** — cutting off the host cholesterol/VLCFA supply *while* clearing intracellular persisters.
+4. **MANDATORY Negative Controls (in parallel):**
+   - **Cell-wall antibiotics:** **Vancomycin** or **Amoxicillin** (100% null in PRISM across 556 lines, `q = 0.20–0.94`).
+   - **Standard-of-care comparator:** **5-FU** (or carboplatin/paclitaxel), which fails to drop `Sig5`.
+
+- **Readouts at Day 7 & Day 14:** 3D viability / secondary sphere formation, `Sig5` (`SOAT1`, `ELOVL1`, `IL4I1`, `FPR1`, `PHGDH`) + `VIM/CDH1/MCL1/GPX4/BRCA2/ATM` qPCR, and `CE(22:5)/CE(18:2)` + `fMet` LC-MS.
+- **How this gets falsified:** If Vancomycin/Amoxicillin kills equally well, or if Pitavastatin + Clindamycin shows no selective advantage in `Sig5`-high over `Sig5`-low 3D organoids, the cell-wall-less persister drug model is falsified.
+
+---
+
+## Test 3 (2 Weeks, CRISPRi / siRNA): Synthetic-Lethal Dual-Drain Collapse (`SOAT1 + ABCD1`, `ELOVL1`, `FA2H`)
+
+In our in-domain `CellGemma` (`HepG2`) virtual CRISPR screen on real human `AURORA` distant metastases (verified clamping-free Stage-1 residuals, Section 16 of the atlas) combined with DepMap `18,000`-gene CRISPR dependencies:
+
+| Perturbation | Predicted effect on metastatic CSCs | Escape route to watch / pair against |
+|---|---|---|
+| **`SOAT1 + ABCD1` Double KD** *(Top synthetic-lethal pair, synergy `+0.0326`)* | Seals both VLCFA-CE drains (lipid droplet `SOAT1` + peroxisomal importer `ABCD1` `#6/18,000` DepMap) → emergent collapse of **both `MCL1` (`-0.50`) AND `GPX4` (`-0.09`)**, which neither single KD touches alone | Read out apoptosis (`cleaved PARP` / `MCL1`) + ferroptosis (`BODIPY-C11` / `GPX4`) |
+| **`ELOVL1` Single KD** *(`#2/16`; TCGA `ATM Z = -24.28`)* | Strongest single-gene `MCL1` (`-0.59`) + `SCD` (`-0.28`) collapse AND the only single target lifting `TP53` (`+0.05`) | Triggers compensatory `GPX4` (`+0.15`) rebound |
+| **`FA2H` Single KD** *(`#3/16`)* | Simultaneously drops `MCL1` (`-0.30`), `SCD` (`-0.24`), **and `GPX4` (`-0.10`)** without `GPX4` rebound | Measure `2-OH-FA(24:0)` & `DeoxyCer(m18:1/23:0)` depletion |
+| **`SOAT1 + SCD` or `BCAP31 + NFE2L1` Double KD** | Collapses `SCD`, `CD44`, `LOXL2` (druggable via Avasimibe + SCD1 inhibitor) | `BCAP31 + NFE2L1` eliminates `NFKB1` escape seen with `BCAP31` alone |
+| **WARNING — Do NOT target `HACL1` alone** | Blocking peroxisomal α-oxidation (`HACL1`) is strongly **pro-EMT** (`CD44 +0.73`, `SNAI2 +0.47`, `SERPINE1 +0.29`) | Use `HACL1` KD only as a mechanistic specificity control |
+
+- **How this gets falsified:** If `SOAT1 + ABCD1` dual knockdown in `Sig5`-high metastatic lines/organoids fails to beat single `SOAT1` or `ABCD1` knockdown on `MCL1`/`GPX4` depletion and viability, the dual-drain synthetic lethality hypothesis is falsified.

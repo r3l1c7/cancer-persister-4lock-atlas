@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv*/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Never commit raw data dumps or credentials
+*.mzML
+*.raw
+*.fastq*
+*.bam
+*.env
+*token*
+*secret*
+*key*.json

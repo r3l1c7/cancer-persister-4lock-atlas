@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "This work is dedicated to the public domain (CC0-1.0). Attribution is optional, but if you want to link the permanent archive, use the Zenodo DOI below."
+title: "A Zero-Cosine Pan-Cancer Metabolomic, Genomic, and Therapeutic Atlas Links Cell-Wall-Less Intracellular Bacterial Persisters to a Four-Lock Metastatic Cancer Stem Cell Axis"
+type: dataset
+license: CC0-1.0
+doi: 10.5281/zenodo.24730454
+url: "https://zenodo.org/records/24730454"
+repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
+keywords:
+  - cancer-stem-cells
+  - metastasis
+  - lipidomics
+  - VLCFA-CE
+  - 1-deoxyceramide
+  - SOAT1
+  - ELOVL1
+  - ABCD1
+  - intratumoral-bacteria
+  - N-formylmethionine
+  - mass-spectrometry
+  - metabolomics
+  - drug-repurposing
+  - pitavastatin
+  - salinomycin
+authors:
+  - alias: "r3l1c"
+date-released: "2026-12-01"
