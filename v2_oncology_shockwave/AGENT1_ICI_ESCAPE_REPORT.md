@@ -1,4 +1,4 @@
-# BREAKTHROUGH A — REAL HUMAN IMMUNOTHERAPY (ANTI-PD-1 / ANTI-PD-L1 / ANTI-CTLA-4) ESCAPE & FAILURE AUDIT
+# AUDIT A — REAL HUMAN IMMUNOTHERAPY (ANTI-PD-1 / ANTI-PD-L1 / ANTI-CTLA-4) ESCAPE & FAILURE EVALUATION
 
 **Audit Date:** 2026-12-02  
 **Scope:** 8 independent public human ICI clinical RNA-seq cohorts (`N = 843` pre-treatment ICI patients; `6` OS cohorts `N = 800`, `491` deaths; `777` RECIST/DCB-evaluable patients; `59` paired Pre- vs. On-treatment biopsies) **plus** 1 randomized non-ICI targeted-therapy comparator arm (`Braun 2020` CheckMate-025 Everolimus mTORi, `n = 130`), totaling **`N = 973` unique patients (`1,032` tumor transcriptomes)**.  
@@ -176,6 +176,6 @@ Testing `ELOVL1 → DDR9` (partial Spearman controlling for `CD68 + PTPRC`) unco
 ## 6. Strategic Conclusion & Pivot Recommendation
 
 1. **DO NOT claim `TumorLipid5`, `LipidLock`, or `ELOVL1/GPX4` as a pan-cancer anti-PD-1 / anti-PD-L1 resistance biomarker.** Across 8 independent ICI trials (`N = 843`), the pan-ICI meta-analysis is definitively **null-to-protective** (`AUC_NR = 0.457`, `adjOS HR = 0.923`, paired escape null in both Riaz and Gide). Relying on `Hugo 2016 (n = 26)` alone would be a classic small-sample false positive.
-2. **WHAT THIS PROVES BIOLOGICALLY (MAJOR PIVOT INSIGHT):**
+2. **BIOLOGICAL INTERPRETATION (KEY THERAPY-CLASS INSIGHT):**
    - Checkpoint immunotherapy (anti-PD-1 / anti-PD-L1) **breaks or bypasses** the baseline TCGA survival hazard of the lipid-persister state in bladder cancer (`IMvigor210 OS HR = 0.86–0.88`) and melanoma (`Liu/Gide/Riaz`).
    - By contrast, in the **randomized CheckMate-025 Everolimus (mTOR inhibitor) arm (`n = 130`)**, `TumorLipid5` remained **significantly lethal (`adjOS HR = 1.29, p = 0.0171`, 1,000× perm `p_emp = 0.015`)** — directly pointing our mechanistic focus toward **targeted-therapy / cytotoxic drug-tolerant persister (DTP) survival** (mTORi, MAPKi/BRAFi, EGFRi, ferroptosis/chemotherapy persistence) rather than T-cell checkpoint escape!

@@ -1,4 +1,4 @@
-# Breakthrough B — Universal Drug-Tolerant Persister (DTP) Convergence Audit
+# Audit B — Universal Drug-Tolerant Persister (DTP) Convergence Across 7 Therapy Classes
 
 **Working Folder:** `agent2_universal_dtp\`  
 **Master Results JSON:** `agent2_universal_dtp_results.json`  
@@ -33,7 +33,7 @@ Across **13 completely independent public human GEO DTP RNA-seq studies (25 dist
 6. **THERAPEUTIC REVERSAL BENCHMARKING:**
    - **Top Global Reversers (Negative Spearman $\rho$, 10/13 DTP studies reversed):** **`Azithromycin`** (`GSE304081`, $\rho=-0.329, p=0.027$), **`Clindamycin`** (`GSE304081`, $\rho=-0.306, p=0.038$), and **`Salinomycin` in senescent NSCLC persisters** (`GSE279184` A549-Sen, $Z$-vector $\rho=-0.342$, LFC $\rho=-0.212$, uniquely restoring HR/MMR `BRCA1/BRCA2/MSH2/MLH1` by **`+1.52 log2FC`** while suppressing DTP-UP EMT/CSC `-0.31`) & **MDA-MB-468 24h** (NonProlif $\rho=-0.288$).
    - **Negative Control (`5-FU` chemo alone, `GSE298808`):** Ranked **dead last** with strong **positive** DTP induction ($\rho=+0.410, p=0.0067$; NonProlif $\rho=+0.428, p=0.0059$, 11/13 DTP studies same direction).
-   - **Honest Limitations:** `Salinomycin` in `HMLE-Twist` (`GSE124975`) shows positive global $\rho$ (`+0.285`) because Salinomycin collapses `SCD/HMGCR/ELOVL1` in the same direction as quiescent DTPs (even though it crushes DTP-UP EMT/CSC genes by `-0.57 log2FC`). `SOAT1-KO` (`GSE280148`) is globally near-null ($\rho=+0.118$, though `-0.27` on DTP-UP EMT/CSC and negative in 9/13 individual studies) because `SOAT1` is only induced in a subset (7/13) of DTP states.
+   - **Honest Limitations:** `Salinomycin` in `HMLE-Twist` (`GSE124975`) shows positive global $\rho$ (`+0.285`) because Salinomycin collapses `SCD/HMGCR/ELOVL1` in the same direction as quiescent DTPs (even though it strongly suppresses DTP-UP EMT/CSC genes by `-0.57 log2FC`). `SOAT1-KO` (`GSE280148`) is globally near-null ($\rho=+0.118$, though `-0.27` on DTP-UP EMT/CSC and negative in 9/13 individual studies) because `SOAT1` is only induced in a subset (7/13) of DTP states.
 
 ---
 
@@ -175,7 +175,7 @@ Across **13 completely independent public human GEO DTP RNA-seq studies (25 dist
 | **`Salinomycin` 24h (TNBC `GSE135514`)** | `-0.217` ($p=0.16$) | **`-0.288`** ($p=0.068$) | 6 / 13 | `-0.15` (`-0.70` @72h) | `-0.23` | Strong EMT/CSC collapse |
 | **`Salinomycin` 48h (A549-Sen Persister `GSE279184`)** | `-0.212` (Z: **`-0.342`**) | **`-0.239`** ($p=0.11$) | **10 / 13** | **`-0.31`** | **`+1.52`** | **ONLY agent restoring HR/MMR + collapsing EMT/CSC!** |
 | `Linezolid` (CRC 3D, `GSE304081`) | `-0.062` | `-0.104` | 7 / 13 | `-0.23` | `-0.64` | Weak / partial |
-| `Salinomycin` 72h (TNBC `GSE135514`) | `-0.053` | `-0.103` | 4 / 13 | **`-0.70`** | `-0.80` | Crushes EMT/CSC; cytostatic |
+| `Salinomycin` 72h (TNBC `GSE135514`) | `-0.053` | `-0.103` | 4 / 13 | **`-0.70`** | `-0.80` | Strongly suppresses EMT/CSC; cytostatic |
 | `Salinomycin` 20h (SW480 `GSE298808`) | `+0.003` | `-0.033` | 6 / 13 | `-0.15` | `-0.67` | Null globally |
 | `Tigecycline` (MHCC97H `GSE199842`) | `-0.002` | `-0.012` | 5 / 13 | `-0.04` | `-0.22` | Null |
 | `CRISPR SOAT1-KO` (Huh7 `GSE280148`) | `+0.118` | `+0.081` | **9 / 13** | **`-0.27`** | `-0.01` | Partial EMT/CSC suppression; null globally |

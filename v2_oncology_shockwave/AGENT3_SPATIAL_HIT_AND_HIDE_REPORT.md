@@ -1,4 +1,4 @@
-# Breakthrough C: Single-Cell (`INVADEseq`) & 55 µm Spatial (`CRC_16`, `OSCC_2` Visium) "Hit-and-Hide vs. Hit-and-Run" + Exact Empirical SpotClean Bleed Proof
+# Audit C: Single-Cell (`INVADEseq`) & 55 µm Spatial (`CRC_16`, `OSCC_2` Visium) Intracellular Persistence + Empirical SpotClean Bleed Bounds
 
 **Working Folder:** `agent3_spatial_hit_and_hide\`  
 **Unified Master Results JSON:** `agent3_spatial_hit_and_hide_results.json`  
@@ -30,7 +30,7 @@ The integrated single-cell (`INVADEseq` across 7 primary OSCC tumors = 10,667 ba
    - **Ring 0–1 Paracrine Invasion Halo (`0–100 µm`):** **`MOD_EMT_CSC`** peaks in the **immediate 100 µm uninfected epithelial halo (`Ring 1 = 33.58` vs `Ring 0 = 23.93`, `Ring 2 = 26.02`, `Ring 3+ = 16.11 CP10K`; `GLM_dist z = -7.76, p = 8.7e-15`; UMI-matched VE `z = +3.24, p = 1.2e-3`; deep interior `p = 8.1e-4`)**, driven by **`SERPINE1`** (`R0 = 5.48, R1 = 5.94 → R2 = 4.15 → R3+ = 2.21 CP10K`; `GLM_dist z = -9.19, p = 3.9e-20`; deep interior `p = 5.1e-3`) and **`MMP7`** (`R1 = 3.15` vs `R3+ = 0.96`; `GLM_dist z = -4.13, p = 3.6e-5`).
    - **Brutally Honest Nulls on `CRC_16` Visium:** Once the `3.6×` lower human UMI depth in Ring 0 (`median 565` vs `2,413` UMIs) is properly controlled by `offset = log(total_UMI)` GLM and UMI-decile matching, `MOD_Sig5_Lipid` (`p = 0.74`), `MOD_Serine` (`p = 0.33`), `MOD_FerroSurv` (`p = 0.11`), `MOD_DDR9` (`p = 0.83`), and `MOD_Prolif` (`p = 0.99`) show **no monotonic Ring 0 enrichment** on `CRC_16` Visium (note `TP53` shows a modest Ring 0 drop `0.62` vs `1.49 CP10K`, `GLM p = 0.039`, `VE p = 0.045`, which attenuates to `p = 0.57` in deep interior alone).
 
-3. **Exact Empirical SpotClean Bleed Impossibility Proof & Spatial Torus-Shift Co-Localization:**
+3. **Exact Empirical SpotClean Bleed Lower Bounds & Spatial Torus-Shift Co-Localization:**
    - **Empirical Human mRNA Bleed on `CRC_16` (4,990 spots: 3,106 in-tissue, 1,884 outside-tissue):**
      - `95.0%` of `EPCAM+KRT8+KRT18+KRT19` (`92.7%` of Total Human UMIs; `93.9%` of Immune markers) stay inside tissue; global outside/inside bleed ratio $\epsilon_{\text{obs}} = \mathbf{8.76\%}$ (`EPCAM/KRT`), **`7.14%`** (`KRT8/19`), **`13.02%`** (`Total Human UMI`), with far ambient floor ($>500\,\mu\text{m}$) $= \mathbf{3.42\%\text{–}6.45\%}$.
      - Exact Global NNLS 2-Component SpotClean Gaussian Kernel Fit: $\hat{\sigma}_{\text{EPCAM/KRT}} = \mathbf{296.0\,\mu\text{m}}$ ($r_{\text{dist}} = 0.0425$) and $\hat{\sigma}_{\text{TotalHuman}} = \mathbf{382.5\,\mu\text{m}}$ ($r_{\text{dist}} = 0.0607$, $R^2 = 0.731$, Spearman $= 0.721$).
