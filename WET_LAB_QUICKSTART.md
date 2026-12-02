@@ -1,7 +1,7 @@
 # 1-Page Wet-Lab Quickstart: 3 Fast Ways to Test (or Falsify) This Axis
 
 > **License: CC0-1.0 Public Domain.** Take any protocol, ion list, or target pair here and run it in your lab — no credit, co-authorship, or permission needed.  
-> **Full preprint, PDFs & raw audit:** https://doi.org/10.5281/zenodo.24730454
+> **Full preprint v2.0, PDFs & raw audit:** https://doi.org/10.5281/zenodo.24741148 (All versions: https://doi.org/10.5281/zenodo.24730453)
 
 If you only have **1 afternoon** (mass-spec data already on disk) or **2 weeks** (3D organoids/spheroids), these are the **3 cheapest, cleanest falsification experiments**.
 
