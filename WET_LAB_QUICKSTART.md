@@ -53,3 +53,13 @@ In our in-domain `CellGemma` (`HepG2`) virtual CRISPR screen on real human `AURO
 | **WARNING — Do NOT target `HACL1` alone** | Blocking peroxisomal α-oxidation (`HACL1`) is strongly **pro-EMT** (`CD44 +0.73`, `SNAI2 +0.47`, `SERPINE1 +0.29`) | Use `HACL1` KD only as a mechanistic specificity control |
 
 - **How this gets falsified:** If `SOAT1 + ABCD1` dual knockdown in `Sig5`-high metastatic lines/organoids fails to beat single `SOAT1` or `ABCD1` knockdown on `MCL1`/`GPX4` depletion and viability, the dual-drain synthetic lethality hypothesis is falsified.
+
+---
+
+## v2 Mechanistic Updates (Timing & Clinical Context — Read Before Designing Assays)
+
+1. **Two-Phase Lipid Timing Matters (Do NOT Misread Day 7 vs. Week 12):**
+   - **Phase 1 (Acute Quiescent DTPs, 6–14 days):** Across `13` independent human DTP studies (`7` therapy classes), acute persisters **shut off de novo lipogenesis (`SCD`, `FADS1/2`, `HMGCR`, `ELOVL1`)** and deplete bulk CEs (`0.21–0.58×`) while **upregulating exogenous import (`CD36`, `ACSL4`, `ABCD1`)** against flat basal `GPX4` — creating acute ferroptosis vulnerability (`Hangauer Nature 2017`) and **100% (`13/13`) `MSH2`/`BRCA1`/`BRCA2`/`PARP1` repair shutdown**.
+   - **Phase 2 (Chronic 12-Week Adapted Outgrowth & Established Tumors):** Chronic chemo-adapted cells (`ST003760` PDAC) and established solid tumors explode **`VLCFA-CE` (`CE 26:1 17.6×`, `CE 24:1 12.0×`, `AUC = 1.00`)** and **`1-deoxyceramides`**. Measure `CD36/ACSL4/ABCD1` + `GPX4` sensitivity in acute DTPs, and `VLCFA-CE`/`1-deoxyCer` in chronic outgrowth / patient biopsies.
+2. **Epithelial vs. Myeloid/Stromal Separation:** Single-cell `INVADEseq` proves `MCL1`, `SLC7A11`, `GPX4` (`7/7` OSCC patients), `ELOVL1`, `FA2H`, `ABCD1`, and `SERPINE1` are **pure epithelial-intrinsic**, whereas `SOAT1` in bulk biopsies tracks **myeloid/stromal composition** (and chronic adaptation).
+3. **Therapy-Class Context (`973`-Patient Real Clinical Trial Audit):** `TumorLipid5` kills patients under **targeted/cytotoxic therapy** (e.g., `CheckMate-025` Everolimus mTORi `adj HR = 1.29, p = 0.017`, `1,000×` perm `p = 0.015`; `5-FU` moves *with* the 13-study DTP consensus `ρ = +0.410, p = 0.0067`), whereas **anti-PD-1/PD-L1 immunotherapy largely bypasses it (`N = 800`, `adj OS HR = 0.893, p = 0.020`)**. Prioritize persister-reversing combinations (`Azithromycin`, `Clindamycin`, `Salinomycin`, `Pitavastatin`, `SOAT1 + ABCD1`) in **chemo- and targeted-therapy-resistant** models!
