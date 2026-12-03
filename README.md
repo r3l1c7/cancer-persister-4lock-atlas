@@ -1,13 +1,13 @@
 # Pan-Cancer 4-Lock Metastatic Persister Atlas (Public Domain `CC0-1.0`)
 
-[![DOI](https://img.shields.io/badge/Zenodo%20v2.0%20DOI-10.5281%2Fzenodo.24741148-blue)](https://doi.org/10.5281/zenodo.24741148)
+[![DOI](https://img.shields.io/badge/Zenodo%20v3.0%20DOI-10.5281%2Fzenodo.24778046-blue)](https://doi.org/10.5281/zenodo.24778046)
 [![Concept DOI](https://img.shields.io/badge/All%20Versions-10.5281%2Fzenodo.24730453-blue)](https://doi.org/10.5281/zenodo.24730453)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0%20Public%20Domain-lightgrey.svg)](LICENSE)
 [![Zero Cosine](https://img.shields.io/badge/Cosine%20Similarity-0%20Violations%20Verified-brightgreen)](manuscript/PUBLICATION_AUDIT_CERTIFICATE.md)
 
 > **Public Domain (`CC0-1.0`):** Use any mass-spec transition, target pair, drug panel, table, or script here freely — no permission, license fee, or credit needed. The only goal is getting these falsifiable predictions tested in real wet labs to help make metastatic cancer treatable.
 
-**Permanent Zenodo Preprint v2.0 (19-page calibrated PDF + 6-page Hostile Reviewer FAQ + full ZIP):** https://doi.org/10.5281/zenodo.24741148 (All-versions Concept DOI: https://doi.org/10.5281/zenodo.24730453)
+**Permanent Zenodo Preprint v3.0 (23-page PDF w/ Figs. 1–7 + 7-page 12-Objection Hostile Reviewer FAQ + full 42-file ZIP):** https://doi.org/10.5281/zenodo.24778046 (All-versions Concept DOI: https://doi.org/10.5281/zenodo.24730453)
 
 ---
 
@@ -61,7 +61,9 @@ An adversarially audited `6`-wave same-biopsy crucible (`42` additional zero-cos
    - **`0/134` obligate microbial lipids** exist in standard mammalian Lipotype panels (`ST005107`), and strict Leave-One-Study-Out 4-kingdom classification across `13` host-lipidome studies (`N = 294`) collapses to chance (`bAcc = 0.224` vs. leaked 5-fold `AUC = 1.000`).
 4. **Cell-Line Sterility Blind Spot & Coccoid/L-Form Pharmacology:**
    - **`4/11` random `"WT/Control HeLa"` labs (`50%` of Total-RNA labs)** on ENA carried `100%`-BLAST-verified covert *Mesomycoplasma hyorhinis* or *Mycoplasmopsis pulmonis* (up to **`5.84%` of cellular RNA = `125×` `HPV-18`**), while pure *M. mycoides* (`ST003251`) packs `39–45%` CEs and surges `CE 24:1` `400×` under stress.
-   - Integrates **Sadeghloo *Virulence* 2025** (`amoxicillin`/`fluoroquinolones` trigger ROS → `AapA1/IsoA1` coccoid VBNC escape, matching `ciprofloxacin` `+0.202` PRISM LFC, whereas `doxycycline`/`rifampicin` do not) + **Liang *Int J Cancer* 2025** (Gram-positive cocci `TLR2↑/TLR4↓` & membrane `Lysyl-PG`/`anteiso-C15/C17` L-form markers) + Errington L-form blockers (`manidipine`/`flunarizine` `2×` control CCBs in PRISM).
+   - Integrates **Sadeghloo *Virulence* 2025** & **Gladyshev 2020** (`amoxicillin`/`fluoroquinolones` trigger ROS → `AapA1/IsoA1` + `AmiA`/`GM-dipeptide` `NOD1`/`IL-8`-silent PG remodeling + `spoT`/`ppGpp` stable-RNA shutdown, matching `ciprofloxacin` `+0.202` PRISM LFC, whereas `doxycycline`/`rifampicin` do not) + **Liang *Int J Cancer* 2025** (Gram-positive cocci `TLR2↑/TLR4↓` & membrane `Lysyl-PG`/`anteiso-C15/C17` L-form markers) + Errington L-form blockers (`manidipine`/`flunarizine` `2×` control CCBs in PRISM).
+5. **The Unseparated "Unkilled Phase-2 vs. Phase-3 Autopilot" & Zero-Proteomics Russell-Body Gap:**
+   - Primary PubMed audit shows **`API2::MALT1` (`t(11;18)`) alone fails to induce lymphoma masses in transgenic mice** without antigenic stimulation (`Sagaert 2006, PMID: 17145608`), `23.1%` of human `t(11;18)+` MALT lymphomas still reach CR on antibiotics (`PMID: 36695064`), germ-free `TCRβ−/− p53−/−` mice get `0/10` colon adenocarcinomas vs. `7/10` conventionalized (`PMID: 11289103`), and **`0` PubMed LMD-proteomics/MS studies** exist on human tissue Russell bodies despite EM/IHC documenting Ig-negative internal cores (`Hsu 1982, PMID: 6275697`; `Gasparoni 2005, PMID: 16038378`).
 
 ![Same-Biopsy 4-Layer HCC Crucible, Paper-1 Omega Survival & HeLa QC Audit](figures/fig7_same_biopsy_crucible_and_hela_qc.png)
 
