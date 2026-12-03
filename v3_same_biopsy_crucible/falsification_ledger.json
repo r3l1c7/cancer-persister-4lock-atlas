@@ -1,0 +1,141 @@
+{
+  "project": "Same-Biopsy Lipidomics & Microbe Crucible",
+  "owner": "science-lead",
+  "status": "FINAL_AUDITED_PASSED",
+  "executive_verdict": {
+    "q1_can_tumor_lipids_detect_active_intracellular_infection": "NO in standard mammalian shotgun/LC-MS lipidomics (0/134 obligate microbial lipids covered in ST005107 Lipotype). Across two independent same-biopsy human cancer cohorts (HCC ST005107+GSE242315/339353 n=84/59/37; CRC Zenodo:7326674 n=80 pairs), active microbial/viral RNA or 16S bacterial burden explains ~0% of the lethal tumor cytoplasmic lipid-remodeling state (HCC 0/63 FDR<0.10, min_q=0.997, unique dR2<=0.008 p>=0.43; CRC 0/2,915 within-tumor partial FDR<0.10, 6-oncomicrobe adj_R2=-0.023). Epistemic bound: refutes active >=47.1 RPM viral/Mollicute/bacterial/fungal/protozoan RNA infection (via live poly-A HBV + non-polyA HCV + bacterial 16S/23S rRNA carry-through calibration on 4.92M reads) and canonical 16S CRC bacteria; leaves ultra-low-biomass <15 RPM DNA-only or cleared hit-and-run triggers as explicit open scope for deep WGS/total-RNA and targeted non-mammalian lipid MS.",
+    "q2_can_host_lipids_identify_pathogen_kingdom": "NO across independent studies/platforms using canonical mammalian lipid classes. Strict Leave-One-Study-Out (LOSO) 4-kingdom zero-cosine classification across 13 active studies (N=294: Sterile NASH, Mollicute/Bacterial, Viral, Protozoan) collapses to chance (RBF_SVC bAcc=0.2241, AUC=0.4048; L2 bAcc=0.2114; Delta-log2FC LOO bAcc=0.2500) despite 0.747-1.000 within-study AUROC and leaky 5-fold AUC=1.0000 (study/platform batch artifact). Pure axenic prokaryotes separate from mammalian host tissue in LOSO (RBF bAcc=0.7580), and in platform-matched TAG+CE+DAG-excluded 1,441-species membrane space, VLCFA-CE+ HCC diverges from BOTH axenic Mollicutes (dense 226sp dL2=+1.874 p=0.0134) and Sterile NASH (opposite sign on Ether/SFA/PS/TAG) while converging onto sterile pan-cancer cell membranes (ST005114, Grade 3/4-only AUC=0.204 p=3.89e-3).",
+    "q3_dual_dogma_resolution_microbe_vs_smt_vs_cytoplasmic_attractor": "BOTH naive microbial overclaiming AND naive bulk 4-Lock DDR collapse AND pure single-axis SMT gradualism are falsified. What actually drives the lethal 20/84 VLCFA-CE+ HCC subtype (OS 20.5 vs 78.0 mo, Mantel-Haenszel p=9.34e-5) is a tumor-intrinsic Progenitor-Peroxisomal-Lipid Attractor (ELOVL4/SPTSSB/SOAT1/FAR2/FAR1/KRT19/EPCAM; unique dR2=0.252 p=1.51e-4 for vlcfa_ce_frac; unique dR2=0.269 p=1.26e-4 for ether_pc_pe) with 0/103 adjacent-normal field effect, relative BRCA1 suppression per unit MKI67 (partial rho=-0.371/-0.424), sterile TAM+tumor-intrinsic cGAS/STING/IL4I1 innate alarm (R2=0.800, bacteria dR2=0.000), independent multivariable Cox OS lethality (panel6>=3 HR=4.31 p=6.93e-3; microbe-controlled HR=4.02 p=0.0103), and a +4.9x Paper-1 scale-invariant Cross-Ratio Moment Invariant jump (Omega = 4*AA*BB/AB^2 on 100%-observed PC 16:0|18:2: AUC=0.849 p=2.74e-6, uni-OS HR=2.400 p=1.37e-5 C=0.732, multi-OS HR=2.06 p=1.88e-3 C=0.768)."
+  },
+  "hard_rules": {
+    "rule_1_zero_cosine": "AUDITED 0 VIOLATIONS across ALL 36 worker scripts: hcc_crosswalk/ (5 scripts, #57), lipid_chem/ (9 scripts, #61), anti_smt/ (13 scripts, #63,#75), and unmapped_hunter/ (9 scripts, #73).",
+    "rule_2_confounder_and_bug_audit": "All major confounders & bugs explicitly audited: KRCA upstream sample-label misalignment caught & disqualified (#52,#56,#60,#63); odd-chain CE mass/LOD artifact & odd-chain PE Simpson effect caught (#60,#61,#63); RFS 0.0-coding trap caught (#57); CRC colon-Side confounder caught (#50,#56); TAG confounding of raw 466sp ST005114 L2 caught & resolved via 1,441sp membrane-only space (#59,#62,#63); HCC NovaSeq flowcell HKTT7DSXY homogeneity verified across 76/76 TP+NT (#71,#73); exact df=n-k-2 partial Spearman enforced (#56,#60,#63); ArmD non-circularity verified on pure KRT19+EPCAM lineage markers (#75); extreme-arm sampling design of n=37 4-layer TP noted explicitly (#75)."
+  },
+  "falsification_hypotheses": [
+    {
+      "id": "H0_analytical_artifact",
+      "question": "Are the 20 VLCFA-CE+ HCC tumors in ST005107 an analytical artifact (sample swap, QC/blank mislabeling, batch/run-order effect, or total-CE/total-lipid mass crossing LC-MS LOD)?",
+      "assigned_to": ["hcc-crosswalk", "anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "REFUTED for VLCFA-CE & ether lipids; CONFIRMED for odd-chain CE (and partly odd-chain PE via Simpson effect)",
+      "evidence_refs": ["#53", "#57", "#58", "#60", "#61", "#63"],
+      "key_metrics": {
+        "join_integrity": "AUDITED PASS (#57): Zenodo 22057859 SHA-256 6/6; ST005107 168/168 (0 QC/blanks, 0 TP/NT swaps, max_diff=0.0, molp=100.000000%); GEO==ENA 146/146; GEO raw count sum==Zenodo QC max_diff=0; 13 exact paired TP+NT in panel6>=3 (#73)",
+        "os_logrank_panel6_ge3": "AUDITED (#57): Mantel-Haenszel Log-Rank O1=12 vs E1=4.46, chi2=15.266, p=9.34e-5 (rfs_months_from_surgery excluded due to 0.0='no recurrence' coding)",
+        "vlcfa_ce_high_ce_matched_n42": "AUDITED (#63): total-CE-matched top half (n=42, total_ce p=0.320): vlcfa_ce_frac AUC=0.9477 p=7.47e-7; ether AUC=0.7955 p=1.11e-3; full n=84 CE_VLCFA/CE 11.73% vs 1.21% (9.66x, AUC=0.9664, p=1.73e-10)",
+        "odd_chain_ce_and_pe_confounders": "AUDITED (#61,#63): odd_ce_frac collapses to NULL when total-CE matched (AUC=0.5614 p=0.502); PE_odd/PE (p=0.0159) decomposes via Simpson effect to diacyl p=0.0566 & ether p=0.146; SM_odd & Cer_odd have n=0 species in panel (unmeasured, not biological null); PG_odd real null (n=24, p=0.98)",
+        "rnaseq_missingness_bias_check": "13 RNA+ vs 7 RNA- in panel6>=3: size p=0.96, stage p=0.58, OS p=0.35, NBNC p=0.64, vlc_frac p=0.54 (no selection/necrosis bias)"
+      }
+    },
+    {
+      "id": "H1_viral_confounder",
+      "question": "Is the VLCFA-CE+ or broader HCC tumor lipid shift explained by HBV or HCV infection status or raw viral RNA load in GSE242315?",
+      "assigned_to": ["hcc-crosswalk", "unmapped-hunter", "anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "REFUTED (#57,#63,#73,#75): Clinical HBV (50% vs 50%, p=1.0), BLAST-verified HBV RNA (p=1.0, rho=-0.040), and 5-arm viral variance (p>=0.10) are NULL; HCV is clinically depleted (OR=0.076) and raw RNA 0/13 vs 1/20; 0/76 non-HBV/HCV viruses; 0/6 occult HBV in NBNC panel6>=3; phenotype replicates inside BOTH HBV-only and NBNC-only strata",
+      "evidence_refs": ["#53", "#57", "#58", "#60", "#63", "#71", "#72", "#73", "#74", "#75"],
+      "key_metrics": {
+        "hbv_clinical": "50.0% vs 50.0% (p=1.0, q=1.0); replicates within HBV-only (n=40: vlc_frac p=8.1e-6, ether p=9.5e-4, OS 17 vs 78 mo p=7.5e-4)",
+        "hbv_raw_blast_rna": "AUDITED (#73): 4/13 (44.2 RPM) vs 7/20 (145.5 RPM), OR=0.825, Fisher p=1.000 q=1.000, MWU p=0.792, Spearman vs vlcfa_ce_molp rho=-0.040 p=0.814; viral RNA drops NT->TP (HBV 93.3%->57.1%, HCV 55.6%->11.1%) tracking Hep_diff (rho=+0.318 p=0.055)",
+        "hcv_and_nbnc": "HCV clinical 5.6% vs 43.5% (OR=0.076, q=7.95e-3), raw RNA 0/13 vs 1/20; NBNC clinical 44.4% vs 11.3% (OR=6.29, q=0.0123), replicates within NBNC-only (n=15: vlc_frac p=8.6e-3, ether p=3.7e-3), 0/6 occult HBV in NBNC panel6>=3",
+        "other_viruses_and_metabolic_liver": "EBV/CMV/HPV16/18/HDV/AAV2 0/76; steatosis p=0.394, DM p=0.873, fibrosis p=0.273, cirrhosis p=0.924 ALL NULL"
+      }
+    },
+    {
+      "id": "H2_macrophage_foam_cell",
+      "question": "Is the VLCFA-CE+ HCC signature driven by CD163+/CD68+/SPP1+/PLIN2+/SOAT1+/GPNMB+ lipid-laden macrophages (TAMs) rather than epithelial tumor cells or active microbes?",
+      "assigned_to": ["hcc-crosswalk", "anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "REFUTED for VLCFA-CE & ether-lipid core (#63,#75: SPP1/PLIN2 NULL; TAM unique dR2=0.002 p=0.66 for vlcfa_ce_frac; dominant driver is tumor-intrinsic ELOVL4/SPTSSB/SOAT1/FAR2/KRT19/EPCAM with 0/103 NT field effect, surviving enzyme-stripped KRT19+EPCAM-only non-circularity test dR2=0.194/0.181); TAMs specifically co-drive Paper-1 Omega (unique dR2=0.162 p=3.78e-3) and dominate cGAS/STING/IL4I1 innate alarm (unique dR2=0.393 p=1.45e-8)",
+      "evidence_refs": ["#60", "#63", "#74", "#75"],
+      "key_metrics": {
+        "foam_tam_null_on_vlcfa_ce": "AUDITED (#63,#75): SPP1 p=0.432, PLIN2 p=0.328 NULL; TAM_core adj Clin rho=+0.06 p=0.70; 6-arm OLS vlcfa_ce_frac TAM unique dR2=0.002 p=0.66",
+        "nt_negative_control": "AUDITED (#63): 0/103 genes FDR<0.10 in adjacent normal liver (n=63, min_q=0.9608)",
+        "tumor_intrinsic_driver": "AUDITED (#63,#75): TP 7/103 FDR<0.05: SPTSSB AUC=0.9231 q=0.0004 (de-repression d_med=+0.22), ELOVL4 AUC=0.8796 q=0.0017 (d_med=+0.20, vlc_frac +0.584), KRT19 +3.532 q=0.0108, EPCAM +2.995 q=0.0146, SLC2A1 +1.449 q=0.0153, IL4I1 q=0.0376, FAR2 q=0.0462; SOAT1 vs vlc_frac +0.489 q=2e-3; ArmD Tumor-Intrinsic 6-arm unique dR2=0.252 (p=1.51e-4) for vlcfa_ce_frac & 0.269 (p=1.26e-4) for ether_pc_pe; pure KRT19+EPCAM-only non-circularity test: dR2=0.194 (F_p=1.62e-3) for vlcfa_ce_frac & dR2=0.181 (F_p=1.38e-3) for ether_pc_pe",
+        "tam_role_clarified": "AUDITED (#75): 5-arm Innate_cgas R2=0.800 (p=2.97e-9): TAM unique dR2=0.393 (p=1.45e-8) + Tumor-Intrinsic unique dR2=0.060 (p=5.50e-3), Bacteria unique dR2=0.000 (p=0.95)"
+      }
+    },
+    {
+      "id": "H3_active_intracellular_microbe",
+      "question": "Does raw unfiltered ENA RNA-seq + NCBI core_nt BLAST competition on exact same-biopsy GSE242315 patients reveal any active bacterium, Mollicute/L-form, virus, or fungus enriched in VLCFA-CE+ tumors vs VLCFA-CE- tumors and paired adjacent normals?",
+      "assigned_to": ["unmapped-hunter", "anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "REFUTED for active >=47.1 RPM RNA infection (#73,#75): 0/76 Mollicutes, 0/76 non-HBV/HCV viruses, 0/76 protozoa, 0/13 fungi, 0/6 NBNC occult HBV, bacteria numerically LOWER 22.3 vs 41.2 RPM, 0/11 genera p<0.05, all Salter/Salzberg kitome; 0/63 microbe-target pairs FDR<0.10, unique dR2<=0.008. Explicit open scope: ultra-low-biomass <15 RPM DNA-only or cleared hit-and-run triggers.",
+      "evidence_refs": ["#53", "#54", "#55", "#71", "#72", "#73", "#74", "#75"],
+      "key_metrics": {
+        "sampling_and_batch": "AUDITED (#73): 76/76 ENA libs (4,919,162 151bp reads; med 63,665, min 57,467; 1-read floor 15.7 RPM, 95% Poisson floor 47.1 RPM); 76/76 identical NovaSeq 6000 flowcell HKTT7DSXY (Chi2 p=1.000); depth/rRNA%/mtDNA%/PhiX% balanced (p>=0.179)",
+        "calibration_controls": "AUDITED (#73): Poly-A HBV sens=75.9% (22/29), spec=97.6% (41/42), OR=128.9, p=2.49e-11; Non-polyA HCV sens=33.3% (6/18), spec=100% (53/53), p=1.30e-4; bacterial 16S/23S rRNA carry-through proven live by 54-75% Salter-kitome capture across 11 genera",
+        "blast_competition": "AUDITED (#73): 212 unique seqs (247 rows); 240/240 verified hits have best_human_bits=0.00, bit_margin min=150.7 med=274.4 max=280.0; 0 human/vector/PhiX leaks; 0/212 Mycoplasma top hits (all 4 raw k-mer hits debunked as Cupriavidus, Faucicola, human ARSB)",
+        "within_tp_and_paired_enrichment": "AUDITED (#73): Within-TP (13 vs 20) Bacteria 7/13 (22.3 RPM) vs 15/20 (41.2 RPM) OR=0.389 Fish p=0.270 q=1.000 MWU p=0.398; paired p6>=3 (n=13) 5 TP>NT vs 7 NT>TP p=0.301; 0/11 genera nominal p<0.05; NBNC p6>=3 (n=6): 3/6 zero reads (incl. #2 highest HCC-D1-066), 3/6 1-2 kitome reads",
+        "4layer_causal_decomposition": "AUDITED (#75): 0/63 microbe/virus vs 21 lipid/host/Omega targets FDR<0.10 (min_q=0.9973); ArmA Bacteria unique dR2<=0.008 (p>=0.43); microbe-controlled Cox OS (n=35, 16 deaths): Efron panel6>=3 HR=4.02 p=0.0103 C=0.850 / Breslow HR=4.94 p=8.26e-3, log_bac p=0.803, log_hbv p=0.615; n=37 extreme-arm design maximizes microbial detection power"
+      }
+    },
+    {
+      "id": "H4_anti_smt_cytoplasmic_lock",
+      "question": "Does the tumor lipidome + host transcriptome exhibit a coordinated non-SMT cytoplasmic lipid-lock / 4-lock DDR-collapse attractor independent of proliferation (MKI67), stage/cirrhosis, and microbes, plus Paper-1 Cross-Ratio Moment Invariant (Omega) subpopulation structure?",
+      "assigned_to": ["anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "NUANCED DUAL FALSIFICATION (#63,#75): Raw bulk 4-Lock DDR collapse is FALSIFIED (BRCA1~MKI67 rho=+0.887), BUT a coordinated cytoplasmic-membrane attractor survives with (1) relative BRCA1 suppression per unit MKI67 (partial rho=-0.371/-0.424), (2) independent multivariable Cox OS lethality beyond BCLC/Grade/AFP/Size/NBNC/MKI67/Microbes (panel6>=3 HR=4.31/3.54/4.02-4.94), and (3) +4.9x Paper-1 scale-invariant Omega jump (PC 16:0|18:2 100%-observed, AUC=0.849, multi-OS HR=2.06 p=1.88e-3).",
+      "evidence_refs": ["#60", "#63", "#74", "#75"],
+      "key_metrics": {
+        "raw_4lock_ddr_falsified": "AUDITED (#63): BRCA1 vs MKI67 rho=+0.8866 p=9.77e-21; CDKN1A/GPX4/MCL1 flat/null",
+        "relative_ddr_deficit": "AUDITED (#63): BRCA1 vs ether adj MKI67 (exact df=56) partial rho=-0.3707 p=4.17e-3 (-0.424 p=9.0e-4 on log2-ether); OLS ether_frac (R2=0.556): MKI67 +0.719 (p=1.5e-3) vs DDR_core -0.633 (p=0.034)",
+        "independent_cox_os_lethality": "AUDITED Breslow Cox (#63, +BCLC+Grade+AFP+Size+NBNC, n=76, 29 deaths): panel6>=3 HR=4.31 p=6.93e-3, log2_ether HR=1.78 p=0.033, om_pc1618 HR=2.06 p=1.88e-3 C=0.7677 (uni om_pc1618 HR=2.400 p=1.37e-5 C=0.7324); +MKI67 n=54 C=0.820 p6>=3 HR=3.54 p=0.033; +Microbes+BCLC n=35 C=0.850 p6>=3 HR=4.02 p=0.0103; holds in Stage I/II (n=44 OS p=0.048)",
+        "paper1_omega_cross_ratio_invariant": "AUDITED (#63) + 6-arm (#74): PC 16:0|18:2 100% observed (20/20 pos, 64/64 neg, scale_err=4.44e-15), TP-NT +1.711 p=1.41e-11, p6 AUC=0.8492 p=2.74e-6; PE 16:0|18:2 AUC=0.8635 p=2.08e-6; PG 18:1|20:4 drops AUC=0.2239 p=4.22e-4; SCD/FASN/steatosis NULL; 6-arm R2=0.651 co-driven by ArmD (0.142 p=4.65e-3) + ArmC TAM (0.076 p=0.032); residual omega_z_PC adj(TAM+CAF+MKI67+Hep+Prog) tracks vlcfa_ce_frac +0.607 (p=2.28e-4) & ether +0.543 (p=1.33e-3) while orthogonal to bacteria (-0.141 p=0.44) & HBV (+0.013 p=0.95)"
+      }
+    },
+    {
+      "id": "H5_multikingdom_lipid_chemotaxonomy",
+      "question": "Under strictly zero-cosine (Euclidean L2 / RBF) cross-study validation, can full lipidomes cleanly separate Sterile NASH vs Viral (HPV/HSV-1) vs Mollicute/Bacterial vs Protozoan infections, and where do the 84 paired ST005107 HCC tumors (especially the 20 VLCFA-CE+ subset) map?",
+      "assigned_to": ["lipid-chem-id", "anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS",
+      "verdict": "AUDITED PASS (#61,#63): Canonical host lipids FAIL strict LOSO 4-kingdom ID (bAcc=0.224 vs leaky 5-fold AUC=1.000; 0/134 obligate microbial lipids in ST005107 Lipotype). VLCFA-CE+ HCC diverges from BOTH axenic Mollicutes and Sterile NASH and converges onto sterile pan-cancer cell membranes even in strict TAG+CE+DAG-excluded 1,441-species space and within Grade 3/4 alone.",
+      "evidence_refs": ["#58", "#59", "#61", "#62", "#63"],
+      "key_metrics": {
+        "benchmark_scope": "AUDITED (#61): 15 populated studies, N=713 bio samples, 0 QC/blanks, 0 duplicates; 4-kingdom N=294 across 13 active studies; 0/9 scripts with cosine violations",
+        "within_study_and_prokaryote_controls": "Within-study L2/RBF AUROC 0.747-1.000 in 9/10 controlled studies; Pure Prokaryotes vs Mammalian Host Strict LOSO RBF bAcc=0.7580 (verified)",
+        "strict_loso_4kingdom_failure": "AUDITED (#61): Full RBF_SVC bAcc=0.2241 AUC=0.4048, L2 bAcc=0.2114; Delta-log2FC LOO bAcc=0.2500 (vs leaky 5-fold AUC=1.0000); cross-platform Manifold 1 maps 84/84 Normal Livers to Viral; 0/134 obligate microbial lipids measured in ST005107",
+        "st005107_lipidome_remodeling": "AUDITED (#61): CE_VLCFA/CE 11.73% vs 1.21% (AUC=0.9664 p=1.73e-10) while HexCer_VLCFA/HexCer drops (-0.142 q=0.023, compartment-selective SOAT1/ELOVL4 trafficking); Ether_total 5.43 vs 1.20 mol% (AUC=0.8773 p=4.04e-7; PE_ether/PE 25.72% vs 5.59%, PC_ether/PC 4.70% vs 1.10%); HexCer +1.25 (AUC=0.8289); SM +0.80 (AUC=0.7812); Cer +0.76 (Cer 44:2;2 +8.22); PS +0.73; TAG DEPLETED 13.87% vs 25.27% (AUC=0.3164)",
+        "platform_matched_sterile_cancer_convergence": "AUDITED (#61,#63): 20/20 VLCFA-CE+ map nearest to Sterile Pan-Cancer Lines ST005114 (0/20 axenic Mollicutes ST003251); 226 dense-species control pushes Mollicute significantly FARTHER (dL2=+1.874 p=0.0134); strict TAG+CE+DAG-excluded re-closed 1,441sp membrane-only L2 (TAG rho=+0.103 p=0.35) CONFIRMS ST005114 convergence overall (AUC=0.230 p=2.85e-4), adj TAG (rho=-0.345 p=1.42e-3), adj TAG+Grade34 vs ether (rho=-0.580 p=6.14e-8), and WITHIN Grade 3/4 alone (n=14v20, dL2=-6.20, AUC=0.204 p=3.89e-3)",
+        "sterile_nash_falsifier": "VLCFA-CE+ HCC moves OPPOSITE to Sterile NASH (Ether +1.51 [NBNC +2.16] vs ST002057 -0.01 / ST003326 +0.04; SFA +1.26 vs -1.66/-0.13; PS +0.57 vs -0.69; TAG -0.48 [NBNC -1.00] vs +0.97)"
+      }
+    },
+    {
+      "id": "H6_external_crc_same_biopsy",
+      "question": "Does same-biopsy metabolome/lipidome <-> microbiome coupling replicate in the independent Zenodo:7326674 CRC/KRCA cohort?",
+      "assigned_to": ["anti-smt-tester", "adversarial-auditor"],
+      "status": "AUDITED_PASS_CLOSED",
+      "verdict": "AUDITED CLOSED (#56,#63): CRC verified null global 16S coupling & early-locked T>N lipid shift (LacCer/HexCer/Cer/CAR-VLCFA up, TG down, mirroring HCC's HexCer/Cer/VLCFA up, TAG down attractor); KRCA metabolomics formally disqualified as upstream sample-misaligned source table.",
+      "evidence_refs": ["#50", "#51", "#52", "#56", "#60", "#63"],
+      "key_metrics": {
+        "crc_alignment_and_n": "AUDITED (#56): n=160 (80T/80N pairs, 0 covariate mismatches across 18 cols); same-patient L2 < cross-patient p=1.43e-6 (metab) & p=2.56e-33 (16S micro)",
+        "crc_early_locked_lipid_shift": "AUDITED (#56): 78/80 (97.5%, Wilcoxon p=1.023e-14); Stage 1 15/15 (p=6.104e-5); AJCC rho=+0.071 p=0.534 — framed strictly as early-locked T>N metabolic shift (epithelial/adipocyte & Stage-1 clonal driver confounders unexcluded)",
+        "crc_16s_coupling_null": "AUDITED (#56,#63): Exact df=71 within-tumor partial Spearman 0/2,915 pairs FDR<0.10 (min_p=1.74e-4, min_q=0.508; Normal negative control 1/2,915 q=0.0467); Paired Delta 2/2,915 FDR<0.05 (Hypoxanthine/1-mA <-> Pasteurellaceae q=0.018/0.038); 6-oncomicrobe OLS adj_R2=-0.0229; nominal LacCer <-> F.nuc raw rho=+0.386 p=4.08e-4, partial rho=+0.299 p=6.97e-3; raw LPS <-> P.acnes exposed as Left-vs-Right colon Side confounder; caveat: 16S 53-OTU cannot exclude primer-missed intracellular Mollicutes",
+        "krca_disqualification": "AUDITED (#56,#60,#63): KRCA_metabolomics_data_anon.xlsx preserves internal 55x55 biochemical covariance (rho=+0.761 vs CRC, p=1.4e-280) yet fails ALL 3 sample-label positive controls (0/55 T vs N FDR<0.05; coin-flip centroid 43.6% vs 46.2%; absent Side gradient; KRCA_paired same-patient L2 p=0.958 vs microbiome p<1e-4) -> formally disqualified"
+      }
+    }
+  ],
+  "recursive_meta_improvements": {
+    "source": ["meta_protocol/FINAL_META_AUDIT.md", "meta_protocol/improvement_log.json", "meta_protocol/swarm_protocol_v1.md"],
+    "meta_audit_ref": "#76",
+    "adoption_and_compliance": "5/5 interventions adopted (100%), 7/7 worker deliverables structured-format compliant, 0/36 cosine violations across all worker scripts",
+    "interventions_logged": ["INT-001 (#49)", "INT-002 (#52)", "INT-003 (#54)", "INT-004 (#59)", "INT-005 (#72)"],
+    "scientific_impacts": [
+      "INT-001: Enforced structured [claim|metric+n+p+q|confounders|#seq|path|next] format, 0 cosine violations across all scripts, explicit poly-A/non-polyA calibration.",
+      "INT-002: Caught & formally disqualified upstream-scrambled KRCA metabolomics table, prevented fake anti-SMT Stage-1 overclaim, enforced exact df=n-k-2 partial Spearman.",
+      "INT-003: Triggered Illumina flowcell HKTT7DSXY batch verification across PRJNA1013091/PRJNA1498489, HBV-only/NBNC-only stratification, and RNA-seq missingness bias audit.",
+      "INT-004: Exposed TAG confounding in raw 466sp ST005114 L2 -> triggered 1,441sp TAG+CE+DAG-excluded membrane-only confirmation within Grade 3/4; distinguished unmeasured SM_odd/Cer_odd (n=0) from biological null; highlighted compartment-selective CE_VLCFA (+3.27) vs HexCer_VLCFA (-0.142) trafficking.",
+      "INT-005: Sharpened microbial sensitivity boundary to exact 16S/23S rRNA carry-through >=47.1 RPM Poisson floor and noted hepatocyte-dedifferentiation viral RNA drop (NT->TP)."
+    ]
+  },
+  "audit_signoff": {
+    "auditor": "adversarial-auditor",
+    "audit_seq_ref": "#78",
+    "zero_cosine_sweep": "0 violations across 42/42 .py scripts (36 worker + 6 audit)",
+    "artifacts_verified": "31/31 non-empty on disk",
+    "waves_passed": ["Wave 1A CRC/KRCA (#56,#63)", "Wave 1B HCC Crosswalk (#57)", "Wave 2A Multi-Kingdom Lipid Chem (#61)", "Wave 2B HCC Anti-SMT/Omega/INT-004 (#63)", "Wave 2C Unmapped-Hunter BLAST (#73)", "Wave 3 Final 5/6-Arm Decomposition (#75)", "Final Director Synthesis & Ledger (#78)"],
+    "pending_final_gate": [],
+    "passed": true,
+    "certificate_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\same_biopsy_lipid_microbe_crucible\\audit\\ADVERSARIAL_AUDIT_CERTIFICATE.md"
+  }
+}

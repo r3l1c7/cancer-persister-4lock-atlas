@@ -47,6 +47,26 @@ Three independent follow-up audits (`0` cosine violations, full confounder & per
 
 ---
 
+## v3.0 Update: Same-Biopsy 4-Layer HCC & CRC Crucible, Scale-Invariant Paper-1 Ω Survival & Multi-Lab HeLa Sterility Audit
+
+An adversarially audited `6`-wave same-biopsy crucible (`42` additional zero-cosine scripts, `0/42` cosine violations, `6/6` audit waves independently recomputed; [`v3_same_biopsy_crucible/`](v3_same_biopsy_crucible/)) tested directly whether tumor lipids detect and identify active intracellular infections inside the **exact same biopsy**:
+
+1. **Lethal Tumor-Intrinsic Progenitor–Peroxisomal Attractor (`ST005107` ↔ `GSE242315/339353` HCC, `n = 84` pairs):**
+   - The `20/84` `VLCFA-CE+` (`panel6 ≥ 3`) HCC subset shows median OS **`20.5 vs. 78.0 months`** (`p = 9.34 × 10⁻⁵`, multivariable Cox **`HR = 4.31, p = 6.93 × 10⁻³`**; microbe-controlled `HR = 4.02–4.94`).
+   - Driven by tumor-intrinsic **`SPTSSB` (`AUC = 0.923, q = 0.0004`), `ELOVL4` (`AUC = 0.880, q = 0.0017`), `KRT19`, `EPCAM`, `FAR2`, `SOAT1`, `IL4I1`** (`0/103` adjacent-normal field effect; `HBV`/cirrhosis/steatosis/`SPP1`/`PLIN2` foam-TAM NULL; survives enzyme-stripped `KRT19 + EPCAM` non-circularity `dR² = 0.194 / 0.181`), with relative `BRCA1` deficit per unit `MKI67` (`partial rho = -0.371 / -0.424`) and sterile `cGAS/STING/IL4I1` alarm (`R² = 0.800`).
+2. **Calibration-Free 3-Lipid Scale-Invariant Cross-Ratio Moment Invariant (`Paper-1 Ω = 4·AA·BB / AB²`) Predicts Human Survival:**
+   - On `100%`-observed `PC 16:0|18:2` (`scale_err = 4.44 × 10⁻¹⁵`), `Ω` jumps **`+4.9×`** (`TP–NT p = 1.41 × 10⁻¹¹`, `p6 ≥ 3 AUC = 0.849`) and independently predicts HCC overall survival (**uni `HR = 2.40, p = 1.37 × 10⁻⁵, C = 0.732`; multi `HR = 2.06, p = 1.88 × 10⁻³, C = 0.768`**).
+3. **Honest Assay-Boundary Falsifications:**
+   - Across `4.92M` raw unfiltered ENA reads (`76/76` matched HCC libraries on flowcell `HKTT7DSXY` + NCBI `core_nt` BLAST, live HBV `p = 2.49 × 10⁻¹¹` & non-poly-A HCV `p = 1.30 × 10⁻⁴` sensitivity), active `≥ 47.1 RPM` viral/Mollicute/bacterial RNA infection is **refuted** (`0/76` Mollicutes/protozoa/non-HBV-HCV viruses; bacteria numerically lower `22.3 vs. 41.2 RPM`, all kitome); same-biopsy CRC (`Zenodo:7326674`, `80` pairs) yields `0/2,915` partial FDR `< 0.10`.
+   - **`0/134` obligate microbial lipids** exist in standard mammalian Lipotype panels (`ST005107`), and strict Leave-One-Study-Out 4-kingdom classification across `13` host-lipidome studies (`N = 294`) collapses to chance (`bAcc = 0.224` vs. leaked 5-fold `AUC = 1.000`).
+4. **Cell-Line Sterility Blind Spot & Coccoid/L-Form Pharmacology:**
+   - **`4/11` random `"WT/Control HeLa"` labs (`50%` of Total-RNA labs)** on ENA carried `100%`-BLAST-verified covert *Mesomycoplasma hyorhinis* or *Mycoplasmopsis pulmonis* (up to **`5.84%` of cellular RNA = `125×` `HPV-18`**), while pure *M. mycoides* (`ST003251`) packs `39–45%` CEs and surges `CE 24:1` `400×` under stress.
+   - Integrates **Sadeghloo *Virulence* 2025** (`amoxicillin`/`fluoroquinolones` trigger ROS → `AapA1/IsoA1` coccoid VBNC escape, matching `ciprofloxacin` `+0.202` PRISM LFC, whereas `doxycycline`/`rifampicin` do not) + **Liang *Int J Cancer* 2025** (Gram-positive cocci `TLR2↑/TLR4↓` & membrane `Lysyl-PG`/`anteiso-C15/C17` L-form markers) + Errington L-form blockers (`manidipine`/`flunarizine` `2×` control CCBs in PRISM).
+
+![Same-Biopsy 4-Layer HCC Crucible, Paper-1 Omega Survival & HeLa QC Audit](figures/fig7_same_biopsy_crucible_and_hela_qc.png)
+
+---
+
 ## Start Here (Pick Your Role)
 
 | If you are a… | Open this first | Time needed |
@@ -77,15 +97,20 @@ We publish our negative controls and failed models alongside our positive findin
      - **`ST003051` Erratum:** Our earlier v1 note citing `443× CE(24:1)` in 7-day fulvestrant breast cells was driven by `7` Plasma QC samples mislabeled `"Hormone treatment:No"` in study metadata; comparing true `T47D` fulvestrant vs. vehicle shows acute 7d DTPs *deplete* CEs (`0.21–0.58×`), while chronic 12-week adapted PDAC cells (`ST003760`) markedly accumulate `CE 26:1 (17.6×)` and `CE 24:1 (12.0×)`.
      - **`SOAT1` Tissue Compartment:** Single-cell `INVADEseq` shows `SOAT1` is down in acute bacteria-invaded OSCC epithelial cells (`-0.09***`) and tracks myeloid/stromal composition in bulk biopsies, whereas `MCL1`, `SLC7A11`, `GPX4` (`7/7` patients), `ELOVL1`, `FA2H`, `ABCD1`, and `SERPINE1` are true epithelial-intrinsic targets.
      - **Pan-ICI Resistance Falsified:** Across `8` real anti-PD-1/PD-L1 cohorts (`N = 800`), `TumorLipid5` does *not* drive ICI failure (`adj OS HR = 0.923`, `0/9` paired escape genes) — instead, it selectively associates with worse survival on **targeted/cytotoxic therapy** (`CheckMate-025 Everolimus adj HR = 1.29, p = 0.017`, `1,000×` perm `p = 0.015`).
+  5. **Rule-2 Self-Corrections & Assay Boundaries (v3.0):**
+     - **Same-Biopsy Active Infection Refuted Above `47.1 RPM` in HCC & CRC:** Across `4.92M` raw ENA reads (`76/76` matched `ST005107`/`GSE242315` HCC libraries on flowcell `HKTT7DSXY` + NCBI `core_nt` BLAST, live HBV `p = 2.49 × 10⁻¹¹` & non-poly-A HCV `p = 1.30 × 10⁻⁴` positive controls), active `≥ 47.1 RPM` Mollicutes/protozoa/non-HBV-HCV viruses scored `0/76` and bacteria were numerically lower (`22.3 vs. 41.2 RPM`, all kitome); same-biopsy CRC (`Zenodo:7326674`, `80` pairs) gave `0/2,915` partial FDR `< 0.10`. The lethal `VLCFA-CE+` HCC state is driven by a **tumor-intrinsic `SPTSSB`/`ELOVL4`/`KRT19`/`EPCAM` progenitor–peroxisomal attractor** (multivariable OS `HR = 4.31, p = 6.93 × 10⁻³`), while ultra-low-biomass `< 15 RPM` DNA-only / dormant non-poly-A coccoids remain open scope.
+     - **Standard Mammalian Lipid Panels Cannot Classify Pathogen Kingdom (`0/134` Obligate Microbial Lipids Measured):** Strict Leave-One-Study-Out 4-kingdom classification across `13` host-lipidome studies (`N = 294`) collapses to chance (`bAcc = 0.224` vs. leaked 5-fold `AUC = 1.000`).
+     - **Two Upstream Artifacts Caught & Disqualified:** (a) `ST005107` odd-chain CEs proved to be a total-CE mass/LOD artifact (`AUC = 0.561, p = 0.502` CE-matched); (b) upstream CRC dataset `KRCA_metabolomics_data_anon.xlsx` exhibited inverted sample labels and was disqualified from inference.
 
 ---
 
 ## Repository Contents
 
 - [`WET_LAB_QUICKSTART.md`](WET_LAB_QUICKSTART.md) — 1-page falsification checklist (LC-MS re-mining, 3D organoid drug checkmate, CRISPR synthetic lethality).
+- [`v3_same_biopsy_crucible/`](v3_same_biopsy_crucible/) — Sanitized v3.0 same-biopsy 4-layer HCC & CRC crucible synthesis (`SYNTHESIS_REPORT.md`), machine-readable falsification ledger (`falsification_ledger.json`), adversarial audit certificate (`ADVERSARIAL_AUDIT_CERTIFICATE.md`, `0/42` cosine violations, `6/6` waves verified), and meta-protocol audit (`FINAL_META_AUDIT.md`).
 - [`v2_oncology_shockwave/`](v2_oncology_shockwave/) — Full v2 audit reports & JSONs (`973`-patient ICI vs. Everolimus audit, `13`-study 7-therapy Universal DTP Convergence, `10,667`-cell & `55 µm` spatial SpotClean bleed-bound audit, and `22`-cancer `SKCM` UV audit).
 - [`wet_lab_protocols/`](wet_lab_protocols/) — Copy-paste Orbitrap/Q-TOF MS2 inclusion CSV, drug/CRISPR target panel CSV, and zero-dependency `Sig5`/4-Lock scorer.
-- [`manuscript/`](manuscript/) — Full manuscript Markdown, 10-point Hostile Reviewer FAQ & Limitations, and Publication Audit Certificate (`0` cosine violations).
-- [`figures/`](figures/) — All 6 publication figures (`300 DPI` PNG; vector `.svg` + full 17-page compiled PDF archived on Zenodo [`10.5281/zenodo.24730454`](https://doi.org/10.5281/zenodo.24730454)).
+- [`manuscript/`](manuscript/) — Full v3.0 manuscript Markdown, 12-point Hostile Reviewer FAQ & Limitations, and Publication Audit Certificate (`0` cosine violations).
+- [`figures/`](figures/) — All 7 publication figures (`300 DPI` PNG + `Fig. 7` vector `.svg`; full compiled PDFs & archival bundle on Zenodo [`10.5281/zenodo.24730453`](https://doi.org/10.5281/zenodo.24730453)).
 - [`tables/`](tables/) — Supplementary Tables S1–S4 (`1,027` machine-readable CSV rows + formatted Markdown).
 - [`scripts/`](scripts/) — Zero-cosine figure/table generators, package verifier, and clamping-free `CellGemma` Stage-1 CRISPR audit script.
