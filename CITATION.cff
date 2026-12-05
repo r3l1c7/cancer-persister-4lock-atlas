@@ -1,28 +1,28 @@
 cff-version: 1.2.0
-message: "This work is dedicated to the public domain (CC0-1.0). Attribution is optional, but if you want to link the permanent archive, use the Zenodo DOI below."
-title: "A Zero-Cosine Pan-Cancer Metabolomic, Genomic, and Therapeutic Atlas Links Cell-Wall-Less Intracellular Bacterial Persisters to a Four-Lock Metastatic Cancer Stem Cell Axis"
+message: "This work is dedicated to the public domain (CC0-1.0). Attribution is optional; use the Zenodo Concept DOI below to link the latest version of the archive."
+title: "Phospholipid Acyl-Chain Order Collapse, Compensatory Sphingolipid Escape, and Cross-Omic Microbiome Detection Limits in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24855307
-version: "4.1"
+doi: 10.5281/zenodo.24730453
+version: "5.0"
 url: "https://zenodo.org/records/24855307"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 keywords:
-  - cancer-stem-cells
-  - metastasis
+  - cancer-metabolism
+  - phospholipid-remodeling
   - lipidomics
-  - VLCFA-CE
-  - 1-deoxyceramide
-  - SOAT1
-  - ELOVL1
-  - ABCD1
+  - membrane-order
+  - LPCAT1
+  - ETNK2
+  - MBOAT7
+  - SPTSSB
+  - MBTPS1
+  - statin-resistance
   - intratumoral-bacteria
-  - N-formylmethionine
+  - L-form-persisters
+  - immunopeptidomics
+  - protein-A-contamination
   - mass-spectrometry
-  - metabolomics
-  - drug-repurposing
-  - pitavastatin
-  - salinomycin
 authors:
   - alias: "r3l1c"
 date-released: "2026-12-05"

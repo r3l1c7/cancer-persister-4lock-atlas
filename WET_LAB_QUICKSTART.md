@@ -1,86 +1,68 @@
-# 1-Page Wet-Lab Quickstart: 3 Fast Ways to Test (or Falsify) This Axis
+# Wet-Lab Quickstart: Four Practical Ways to Test These Findings
 
-> **License: CC0-1.0 Public Domain.** Take any protocol, ion list, or target pair here and run it in your lab — no credit, co-authorship, or permission needed.  
-> **Full preprint v4.0, Standalone Papers A & B PDFs & raw audit:** https://doi.org/10.5281/zenodo.24853261 (All versions: https://doi.org/10.5281/zenodo.24730453)
+> **License: Public Domain (`CC0-1.0`).** Every mass-spec transition, target pair, quality-control gate, and protocol below is free to use without permission, license fees, or co-authorship.  
+> **Companion Papers & Permanent Archive:** [Zenodo All-Versions Concept DOI (`10.5281/zenodo.24730453`)](https://doi.org/10.5281/zenodo.24730453)
 
-If you only have **1 afternoon** (mass-spec data already on disk) or **2 weeks** (3D organoids/spheroids), these are the **3 cheapest, cleanest falsification experiments**.
+This guide summarizes the four fastest, cleanest experiments a laboratory can run to verify or falsify our two companion papers—spanning **1 afternoon** on existing mass-spectrometry files to **2 weeks** in 3D organoids or fresh-frozen biopsies.
 
 ---
 
-## Test 1 (Zero Bench Cost, 1 Afternoon): Re-Mine Your Existing Tumor LC-MS `.mzML` Files
+## Test 1 (1 Afternoon, Zero Bench Cost): Check Membrane Order (`Ω`) and Hidden Lipids in Existing `.mzML` Files
 
-Standard lipidomics pipelines systematically miss two of the strongest signals in solid tumors because of two concrete MS2 blind spots. You do **not** need new samples to check this — open any paired tumor vs. adjacent-normal `.mzML` cohort you already own and check our exact transitions in [`wet_lab_protocols/targeted_ms2_inclusion_list.csv`](wet_lab_protocols/targeted_ms2_inclusion_list.csv):
+If your lab already has paired tumor and adjacent-normal lipidomics data, you can test **Companion Paper 1** directly without collecting a single new sample (full ion list in [`wet_lab_protocols/targeted_ms2_inclusion_list.csv`](wet_lab_protocols/targeted_ms2_inclusion_list.csv)).
 
-| What to look for | Exact $m/z$ / MS2 signature | Why standard search misses it | Built-in control |
+### A. Calibration-Free Phospholipid Order (`log₂ Ω`) and 4-Enzyme Fingerprinting
+For any two fatty-acyl chains $A$ and $B$ within a phospholipid class (`PC`, `PE`, `PG`, or `PI`), compute:
+
+$$\log_2 \Omega(A|B) = 2 + \log_2[\mathrm{AA}] + \log_2[\mathrm{BB}] - 2\log_2[\mathrm{AB}]$$
+
+* **What to expect in solid tumors:** Healthy organs sit far from zero on opposite sides (brain +5.23, lung +3.56; liver -7.33, oral mucosa -3.12, thyroid `PE -8.02`). Tumors move inward toward random pairing (`|log₂ Ω| → 0`), tracking grade (glioma Grade 2 → 3 → GBM → metastasis, $\rho = -0.729$) and survival (HCC `PC + PI + PG` combined $C = 0.825$).
+* **Four classes read four separate enzymes:** `PC 16:0|18:2` tracks **`LPCAT1` / `SCD`**, `PE 16:0|18:1` tracks **`ETNK2` / `PCYT2`**, `PG 18:1|20:4` tracks **`FADS1` / `FADS2`**, and `PI 18:1|20:3` tracks **`MBOAT7`**.
+* **Three required quality checks:**
+  1. **Use true negative-ion fatty-acyl MS2**, not MS1 sum compositions (`PC/PE 36:4` and `36:2` are 83–97% contaminated by `16:0/20:4` and `18:0/18:2`, which erases diagnostic accuracy).
+  2. **Check the isobar purity gate (`r < 0.80`):** Correlate `18:2_18:2` against `16:0_20:4` (and `18:1_18:1` against `18:0_18:2`) across samples. If $r \ge 0.80$, the table contains duplicated sum-composition peaks rather than true acyl-resolved measurements.
+  3. **Use organ-specific reference ranges and a heavy-isotope standard quartet** when comparing across different mass spectrometers (ion-efficiency differences shift baselines by `~1.2 log₂` across instruments, whereas matched protocols stay within `0.09 log₂`). Do **not** use blood plasma `Ω` alone to distinguish cancer from benign pancreatitis (`AUC = 0.48–0.57`) or BPH (`AUC = 0.47`).
+
+### B. Two Frequently Missed Tumor Lipid Transitions
+| Target class | Exact $m/z$ & MS2 signature | Why standard pipelines miss it | Built-in control |
 |---|---|---|---|
-| **Sodiated `VLCFA-CE` (`CE 22:5`, `22:4`, `24:1`, `24:4`)** | `[M+Na]+` (`721.5894`, `723.6051`, `757.6833`, `751.6364`) → **neutral loss `-368.3443 Da`** (acyl+Na fragment; near-zero `m/z 369.3516`) | Standard sterol filters demand `m/z 369.3516`. In `[M+Na]+`, charge inverts onto the fatty acyl chain, hiding ~91% of sodiated CEs | Normalize to **`CE(18:2)`** (`671.5738`), which stays flat (~1.0–1.1×) |
-| **Unannotated `1-Deoxyceramides`** | `[M+H]+` `620.6340` (`m18:1/23:0`), `622.6497` (`m18:0/23:0`), `634.6497` (`m18:1/24:0`) → **fragment `m/z 266.2842`** (`m18:1` deoxy base) + `354.3727` (`C23:0`) | Standard sphingosine filters look for `m/z 264.2686` and GNPS/MS-DIAL have 0 library hits for these odd-chain `1-deoxyCer`s | Compare to canonical **`Cer(d18:1/24:1)`** (`648.6289 → 264.2686`), which stays flat (~0.95×) |
-| **Polar bacterial/host triad + Serine drop** | Negative mode: **`fMet`** (`176.0387 → 128.0355 / 98.0249` + `34S` at `178.0346`), **`4-HPLA`** (`181.0506`), **`ILA`** (`204.0666`); Positive HILIC: **`L-Ala / L-Ser`** (`90.055 / 106.050`) + **`Putrescine`** (`89.107`) | Missed in lipid-only extractions | **Cell-wall negative controls:** check **`MurNAc` (`292.1038`)**, **`Kdo` (`237.0616`)**, **`3-OH-C14:0` (`243.1966`)** — should be **absent** in tumors despite positive `fMet`/`VLCFA-CE` |
-
-- **How this gets falsified:** If paired human solid tumors (especially high-grade lung, liver HCC, thyroid, GBM/brain mets, or iCCA) show flat `CE(22:5)/CE(18:2)` and flat `m/z 266.284` `1-deoxyceramides` in properly extracted `[M+Na]+` / `[M+H]+` lipidomics, the sterol/deoxyCer branch is false in that tumor type.
-- **Bonus check (D/L chirality):** Run chiral LC on `ILA` (`204.0666`) and `4-HPLA` (`181.0506`) to separate microbial D-isomers from host `GOT1`/`IL4I1` L-isomers.
+| **Sodiated `VLCFA-CE` (`CE 22:5`, `22:4`, `24:1`, `24:4`)** | `[M+Na]+` (721.5894, 723.6051, 757.6833, 751.6364) → neutral loss **-368.3443 Da** | Standard sterol filters look for `m/z 369.3516`; in `[M+Na]+`, the charge stays on the fatty acyl chain | Normalize to **`CE(18:2)`** (671.5738), which stays near 1.0–1.1× |
+| **Odd-chain `1-Deoxyceramides`** | `[M+H]+` 620.6340 (`m18:1/23:0`), 622.6497 (`m18:0/23:0`) → fragment **`m/z 266.2842`** | Standard ceramide filters look for canonical sphingosine `m/z 264.2686` | Compare to **`Cer(d18:1/24:1)`** (`648.6289 → 264.2686`) |
+| **Polar bacterial/host metabolites** | Neg mode: **`fMet`** (176.0387), **`4-HPLA`** (181.0506), **`ILA`** (204.0666); HILIC pos: **`L-Ala / L-Ser`** | Omitted in nonpolar lipid extractions | Check cell-wall controls **`MurNAc`** (292.1038) and **`Kdo`** (237.0616) in parallel; chiral LC on `ILA`/`4-HPLA` separates microbial D- from host L-isomers |
 
 ---
 
-## Test 2 (2 Weeks, 3D Organoids or Spheroids): Drug Checkmate + Mandatory Cell-Wall Negative Controls
+## Test 2 (2 Weeks, 3D Organoids or Spheroids): Break Compensatory Statin Escape
 
-**Critical design rule:** Do **not** run a 24-hour sterile 2D monolayer assay. Intracellular bacterial persisters and lipid-buffered CSCs take **7–14 days in 3D spheroids or patient-derived organoids** (ideally stratified into `Sig5`-high vs. `Sig5`-low using [`wet_lab_protocols/sig5_patient_scoring_formula.py`](wet_lab_protocols/sig5_patient_scoring_formula.py)).
+Our clinical trial (`GSE63427`), `TCGA (N = 4,648)`, `DepMap (n = 910)`, pharmacokinetic, and `CellGemma` analyses show **why statin monotherapy fails in solid tumors**:
+1. Oral atorvastatin drops `SOAT1`, `ELOVL1`, and `ABCD1` in pharmacodynamically engaged breast tumors (`GSE63427`), but tumors immediately upregulate a **compensatory sphingolipid shield (`SPTSSB`, `FA2H`, `ELOVL4`)**.
+2. **`SPTSSB` backs up its paralog `SPTSSA`** (`DepMap p = 3.3 × 10⁻¹²`; independently reproduced in `CellGemma`, where single `SPTSSB` knockout triggered `SPTSSA` upregulation +0.105).
+3. Standard oral **pitavastatin (4 mg/day)** reaches 650–2,100× lower free blood concentrations than needed outside `SLCO1B1`-expressing liver tumors, and kills mesenchymal (`CSC_EMT`) rather than epithelial (`LipidLock_Epi5`) cells.
 
-Run the exact arms in [`wet_lab_protocols/therapeutic_and_crispr_panel.csv`](wet_lab_protocols/therapeutic_and_crispr_panel.csv):
+### Priority Perturbations to Test in 3D Cultures (7–14 days, Stratified by `LipidLock_Epi5`)
+1. **Dual `SPTSSA + SPTSSB` knockdown** (or shared `SPTLC1/SPTLC2` catalytic-core blockade): Top emergent synergy pair in our 2-seed `CellGemma` HCC screen (`p = 0.044` vs. neutral olfactory controls; triggers strong `CDKN1A/p21` induction +0.389).
+2. **`MBTPS1` (Site-1 Protease / S1P) inhibition** (e.g., `PF-429242` or CRISPRi): Shuts down `SCD`, `HMGCS1`, `FASN`, `FADS2`, `SREBF2`, and `HMGCR` simultaneously while inducing the endogenous mTOR brake `DDIT4` (+0.216).
+3. **Clinically reachable epithelial comparators:** mTOR inhibitors (**everolimus / sirolimus / temsirolimus**), **MCL1 inhibitors** (pure ovarian cancer persisters expand 2.12× on chemotherapy, `p = 0.0049`), and **PARP-i + platinum** in proliferation-adjusted `NegHR_Core`-high tumors (`I-SPY 2 Veliparib+Carbo OR = 2.83, q = 0.0397`).
+4. **Intracellular persister comparison (in colonized 3D/in-vivo models only—not axenic 2D monolayers):** Compare cell-penetrant 50S/30S ribosomal inhibitors (**azithromycin, clindamycin, rifampicin, doxycycline**) against mandatory **cell-wall-targeting negative controls (vancomycin, amoxicillin)**, which were completely inactive across 556 `PRISM` lines (`q = 0.20–0.94`).
 
-1. **Host lipid-axis arm:** **Pitavastatin** (lipophilic statin; `#1/4,686` selective killer of `Sig5`-high & CSC/EMT lines in PRISM, `q = 2.4e-6`) — or **Avasimibe** (`SOAT1` inhibitor) / **HMPSNE** (`3-MST` inhibitor that restores `L-Serine` 2.16×).
-2. **Intracellular persister arm:** **Clindamycin**, **Azithromycin**, **Linezolid**, or **Tigecycline** (cell-penetrant 50S/30S inhibitors active against cell-wall-less persisters; all 3 inverted live *M. hominis* in 12d 3D CRC `GSE304081`, `p < 0.01`), or low-dose **Salinomycin** (`p = 1.2e-253` EMT reversal + DNA-repair restoration).
-3. **Combination arm:** **Pitavastatin + Clindamycin (or Tigecycline / low-dose Salinomycin)** — cutting off the host cholesterol/VLCFA supply *while* clearing intracellular persisters.
-4. **MANDATORY Negative Controls (in parallel):**
-   - **Cell-wall antibiotics:** **Vancomycin** or **Amoxicillin** (100% null in PRISM across 556 lines, `q = 0.20–0.94`).
-   - **Standard-of-care comparator:** **5-FU** (or carboplatin/paclitaxel), which fails to drop `Sig5`.
-
-- **Readouts at Day 7 & Day 14:** 3D viability / secondary sphere formation, `Sig5` (`SOAT1`, `ELOVL1`, `IL4I1`, `FPR1`, `PHGDH`) + `VIM/CDH1/MCL1/GPX4/BRCA2/ATM` qPCR, and `CE(22:5)/CE(18:2)` + `fMet` LC-MS.
-- **How this gets falsified:** If Vancomycin/Amoxicillin kills equally well, or if Pitavastatin + Clindamycin shows no selective advantage in `Sig5`-high over `Sig5`-low 3D organoids, the cell-wall-less persister drug model is falsified.
-
----
-
-## Test 3 (2 Weeks, CRISPRi / siRNA): Synthetic-Lethal Dual-Drain Collapse (`SOAT1 + ABCD1`, `ELOVL1`, `FA2H`)
-
-In our in-domain `CellGemma` (`HepG2`) virtual CRISPR screen on real human `AURORA` distant metastases (verified clamping-free Stage-1 residuals, Section 16 of the atlas) combined with DepMap `18,000`-gene CRISPR dependencies:
-
-| Perturbation | Predicted effect on metastatic CSCs | Escape route to watch / pair against |
-|---|---|---|
-| **`SOAT1 + ABCD1` Double KD** *(Top synthetic-lethal pair, synergy `+0.0326`)* | Seals both VLCFA-CE drains (lipid droplet `SOAT1` + peroxisomal importer `ABCD1` `#6/18,000` DepMap) → emergent collapse of **both `MCL1` (`-0.50`) AND `GPX4` (`-0.09`)**, which neither single KD touches alone | Read out apoptosis (`cleaved PARP` / `MCL1`) + ferroptosis (`BODIPY-C11` / `GPX4`) |
-| **`ELOVL1` Single KD** *(`#2/16`; TCGA `ATM Z = -24.28`)* | Strongest single-gene `MCL1` (`-0.59`) + `SCD` (`-0.28`) collapse AND the only single target lifting `TP53` (`+0.05`) | Triggers compensatory `GPX4` (`+0.15`) rebound |
-| **`FA2H` Single KD** *(`#3/16`)* | Simultaneously drops `MCL1` (`-0.30`), `SCD` (`-0.24`), **and `GPX4` (`-0.10`)** without `GPX4` rebound | Measure `2-OH-FA(24:0)` & `DeoxyCer(m18:1/23:0)` depletion |
-| **`SOAT1 + SCD` or `BCAP31 + NFE2L1` Double KD** | Collapses `SCD`, `CD44`, `LOXL2` (druggable via Avasimibe + SCD1 inhibitor) | `BCAP31 + NFE2L1` eliminates `NFKB1` escape seen with `BCAP31` alone |
-| **WARNING — Do NOT target `HACL1` alone** | Blocking peroxisomal α-oxidation (`HACL1`) is strongly **pro-EMT** (`CD44 +0.73`, `SNAI2 +0.47`, `SERPINE1 +0.29`) | Use `HACL1` KD only as a mechanistic specificity control |
-
-- **How this gets falsified:** If `SOAT1 + ABCD1` dual knockdown in `Sig5`-high metastatic lines/organoids fails to beat single `SOAT1` or `ABCD1` knockdown on `MCL1`/`GPX4` depletion and viability, the dual-drain synthetic lethality hypothesis is falsified.
+*Note on timing:* Acute drug-tolerant persisters (6–14 days) initially turn *down* de novo lipogenesis (`SCD`, `FADS1`, `HMGCR`) and import exogenous lipids (`CD36`, `ACSL4`, `ABCD1`), whereas chronic 12-week adapted outgrowth and established tumors accumulate `VLCFA-CE` (`CE 24:1`, `CE 26:1`) and `1-deoxyceramides`.
 
 ---
 
-## v2 Mechanistic Updates (Timing & Clinical Context — Read Before Designing Assays)
+## Test 3 (Avoiding Technical Artifacts): Clean Detection of Low-Biomass Intracellular Microbes
 
-1. **Two-Phase Lipid Timing Matters (Do NOT Misread Day 7 vs. Week 12):**
-   - **Phase 1 (Acute Quiescent DTPs, 6–14 days):** Across `13` independent human DTP studies (`7` therapy classes), acute persisters **shut off de novo lipogenesis (`SCD`, `FADS1/2`, `HMGCR`, `ELOVL1`)** and deplete bulk CEs (`0.21–0.58×`) while **upregulating exogenous import (`CD36`, `ACSL4`, `ABCD1`)** against flat basal `GPX4` — creating acute ferroptosis vulnerability (`Hangauer Nature 2017`) and **100% (`13/13`) `MSH2`/`BRCA1`/`BRCA2`/`PARP1` repair shutdown**.
-   - **Phase 2 (Chronic 12-Week Adapted Outgrowth & Established Tumors):** Chronic chemo-adapted cells (`ST003760` PDAC) and established solid tumors strongly accumulate **`VLCFA-CE` (`CE 26:1 17.6×`, `CE 24:1 12.0×`, `AUC = 1.00`)** and **`1-deoxyceramides`**. Measure `CD36/ACSL4/ABCD1` + `GPX4` sensitivity in acute DTPs, and `VLCFA-CE`/`1-deoxyCer` in chronic outgrowth / patient biopsies.
-2. **Epithelial vs. Myeloid/Stromal Separation:** Single-cell `INVADEseq` indicates `MCL1`, `SLC7A11`, `GPX4` (`7/7` OSCC patients), `ELOVL1`, `FA2H`, `ABCD1`, and `SERPINE1` are **epithelial-intrinsic**, whereas `SOAT1` in bulk biopsies tracks **myeloid/stromal composition** (and chronic adaptation).
-3. **Therapy-Class Context (`973`-Patient Real Clinical Trial Audit):** `TumorLipid5` associates with worse survival under **targeted/cytotoxic therapy** (e.g., `CheckMate-025` Everolimus mTORi `adj HR = 1.29, p = 0.017`, `1,000×` perm `p = 0.015`; `5-FU` moves *with* the 13-study DTP consensus `ρ = +0.410, p = 0.0067`), whereas **anti-PD-1/PD-L1 immunotherapy largely neutralizes this hazard (`N = 800`, `adj OS HR = 0.893, p = 0.020`)**. Prioritize persister-reversing combinations (`Azithromycin`, `Clindamycin`, `Salinomycin`, `Pitavastatin`, `SOAT1 + ABCD1`) in **chemo- and targeted-therapy-resistant** models!
+**Companion Paper 2** shows why routine bulk omics routinely either miss rare intracellular bacteria or generate false positives. Follow these five rules in any tumor-microbiome assay:
 
----
-
-## v3.0 Crucible Updates (Same-Biopsy Biomarker, Direct Non-Mammalian MS & Cell-Line QC)
-
-1. **Calibration-Free 3-Lipid Survival Ratio (`Paper-1 Ω`):** If you have acyl-resolved `PC` lipidomics (`PC 16:0_16:0`, `PC 16:0_18:2`, `PC 18:2_18:2`), compute **`Ω = 4 · AA · BB / AB²`** — exact scale invariance (`err = 4.4 × 10⁻¹⁵`, zero internal standard needed). In paired human HCC (`ST005107`, `n = 80`), `Ω(PC 16:0|18:2)` jumps `+4.9×` (`p = 1.4 × 10⁻¹¹`) and independently predicts overall survival (**uni `HR = 2.40, p = 1.4 × 10⁻⁵, C = 0.732`; multi `HR = 2.06, p = 1.9 × 10⁻³, C = 0.768`**).
-2. **Do NOT Expect Standard Mammalian Lipid Panels to ID Microbes:** Standard Lipotype panels (`ST005107`) measure **`0/134` obligate microbial lipids**, and canonical host lipidomes fail strict LOSO 4-kingdom classification (`bAcc = 0.224`). To prove or falsify an occult intracellular microbe inside a biopsy, explicitly target **non-mammalian lipids** (`CAG` cholesteryl α-glucosides for *H. pylori*; `Lysyl-PG`/`Alanyl-PG`/`iso`/`anteiso-C15/C17` for Gram-positive cocci/L-forms; cyclopropane/`3-OH` FAs) with `¹³C` pulse-chase + extraction blanks, paired with **host-DNA-depleted WGS / rRNA-depleted total RNA** (not poly-A) targeting `HP0315`/`AapA1`/`Csd3` + **`Rpf` resuscitation** (`Sadeghloo Virulence 2025`) and a **`0.22 µm` cytoplast split (`amoxicillin` vs. liposomal `Nano-Mupirocin`/`rifampicin`)**.
-3. **Avoid Bactericidal Coccoid-Escape Triggers & Verify Flask Sterility by RNA-Seq:** Bactericidal β-lactams (`amoxicillin`) and fluoroquinolones (`ciprofloxacin` PRISM LFC `+0.202`, `80%` *Mycoplasma* cure failure) actively induce ROS → `AapA1` + `AmiA`/`GM-dipeptide` (`NOD1`/`IL-8`-silent) + `spoT`/`ppGpp` (RNA-silent) coccoid/VBNC persistence (`Sadeghloo 2025`; `Gladyshev 2020`; `Chaput 2006`); use non-`AapA1`-inducing **`doxycycline`/`rifampicin`/`clindamycin`** paired with **L-form membrane disruptors (`pitavastatin`, `manidipine`/`flunarizine`, `salinomycin`)**. Always QC cell lines by **ribo-depleted RNA-seq** (4/11 random `"WT HeLa"` labs on ENA carried `100%`-BLAST-verified covert *M. hyorhinis* or *M. pulmonis*, up to `5.84%` of cellular RNA).
-4. **Decisive "Phase-2 Unkilled L-Form vs. Phase-3 Autopilot" & Archival Russell-Body Tests:** Never equate `amoxicillin`/`ciprofloxacin` failure or `osimertinib`/`imatinib` DTP survival with proven cytoplasmic sterility (`API2::MALT1` alone fails to induce lymphoma in transgenic mice without antigenic stimulation, `PMID: 17145608`). Assay eradication-failed `t(11;18)+` MALT lymphomas and TKI-surviving DTP cytoplasm directly by deep WGS + `16S/23S` FISH + `GM-dipeptide`/`Lysyl-PG`/`anteiso-C15:0` PRM-HRMS2 before/after anti-coccoid/L-form clearance—and run 1-afternoon **FFPE LMD-LC-MS/MS proteomics + lipidomics** on Ig-negative tissue Russell-body cores (`0` PubMed MS studies to date; `Hsu 1982`, `Gasparoni 2005`).
-5. **Avoid the Three Proven Sequencing Traps & Target Metastatic Seeding (`v3.1` 12.8M-Read Crucible):** Never use (a) **poly-A RNA-seq** (`0/18` CRC liver mets at `38K` reads vs. `2/3` positive for BLAST-verified `Fusobacterium animalis`/`Prevotella melaninogenica`/`Porphyromonas` in **ribo-depleted** `PRJDB16094`), (b) **`10 pg` single-cell SMART-seq2** (`1`-cell `CTC` vs. `1`-cell `WBC` `AUC = 0.499, p = 1.00` due to `~10,000 RPM` water kitome), or (c) **FFPE blocks** (`20–28%` environmental/mold RNA vs. `0–48 RPM` in fresh-frozen brain mets `PRJNA1152884`). Always use **fresh-frozen ribo-depleted Total RNA / deep DNA + `16S` FISH + non-mammalian L-form lipids** with same-batch negative controls—and score **metastatic colonization & `CTC` survival** (`Fu Cell 2022`), not primary bulk shrinkage alone.
+1. **HLA-I immunopeptidomics — NEVER delete Protein A (`SPA_STAA8`) from the search database:** W6/32 magnetic immunoprecipitation beads leach *S. aureus* Protein A into both tumor and sterile cell-line pulldowns (`62:0`, $p = 2.17 \times 10^{-19}$). Deleting `SPA_STAA8` without removing its spectra causes a secondary mass-degenerate collision (`V+G = 156.090 Da` vs. `R = 156.101 Da`) that reassigns leached Protein A onto *Fusobacterium nucleatum* (`NRLEAQKNL`) and *Peptostreptococcus anaerobius* (`NVLGEALDQK`). Keep `SPA_STAA8`, `SBI`, Protein G, and IgG in the database as explicitly flagged reagent traps, include bead-only and sterile cell-line IPs, and compete candidate microbial peptides 1:1 against biologically impossible deep-sea extremophiles.
+2. **Lipidomics — use targeted PRM/MRM with heavy standards, not untargeted DDA:** Standard Top-N Orbitrap DDA yielded 0 / 636,673 tumor MS2 hits for bacterial `Lysyl-PG` and ornithine lipids while MS1 hits failed shifted-mass decoy FDR (0.125–1.000) due to human `PC/SM` (184.0731) and brain ether-lipid (307.2993) isobars.
+3. **Sequencing — use fresh-frozen tissue and ribo-depleted total RNA (not poly-A, FFPE, or 10 pg SMART-seq2):** Poly-A selection misses ~95% of bacterial transcripts (0/18 shallow liver metastases vs. 2/3 positive in ribo-depleted `PRJDB16094`), 10 pg single-cell SMART-seq2 saturates at ~10,000 RPM water kitome (`CTC` vs. `WBC AUC = 0.499`), and FFPE blocks inflate microbial reads to 20–28% (>5,000× above fresh-frozen tissue). Verify all non-human hits against NCBI `core_nt` BLAST.
+4. **Cell-line sterility QC:** Check lab cell lines by ribo-depleted RNA-seq (4/11 random wild-type HeLa cohorts carried covert *Mycoplasma*, compared to 0/216 clinical human tumors).
 
 ---
 
-## v4.0 Clinical Translation & Forensic Decontamination Updates (Read Before Clinical/MS Studies)
+## Test 4 (Direct Causal Test): Resolving the Open L-Form Persister & Russell-Body Question
 
-1. **Retire Bulk `Sig5` for Epithelial Stratification — Use `LipidLock_Epi5` & `NegHR_Core`:** Living-human RCT (`I-SPY 2`, `N = 987` + `736` LCM-RPPA) and serial MRD audits proved bulk `Sig5` tracks myeloid/immune `PD-L1` infiltration (`q = 6.3 × 10⁻⁶`). Stratify epithelial cohorts with **`LipidLock_Epi5` (`ELOVL1`, `FA2H`, `ABCD1`, `SPTSSB`, `ELOVL4`)**—which tracks pure-epithelial `pS6 S240/244` (`q = 0.012`), `p4E-BP1 T70` (`q = 0.013`), and `ERα` loss (`q = 0.014`)—and use **`NegHR_Core`** (proliferation-orthogonal HR loss) to test **PARP-i + platinum** combinations (`I-SPY 2 Veliparib+Carbo OR = 2.83, q9 = 0.0397`; single-agent PARP-i fails in 2D WT).
-2. **Match Drugs to Lineage & Clinical Unbound PK:**
-   - **Pitavastatin** (`#4/4,686` on bulk `Sig5`) selectively kills **mesenchymal/`CSC_EMT` cells**, NOT epithelial `LipidLock_Epi5` (`#3,591`), and faces a **`650–2,100×` systemic unbound PK chasm** (`4 mg QD Cmax,u = 0.6–1.5 nM` vs. `975–1,270 nM IC50`) outside `SLCO1B1+` hepatobiliary tumors. Moreover, oral atorvastatin monotherapy in humans (`GSE63427`) drops `SOAT1`/`ELOVL1`/`ABCD1` in PD-engaged tumors but immediately fires a **compensatory `SPTSSB`/`FA2H`/`ELOVL4` rebound**—requiring co-blockade rather than statin monotherapy.
-   - **Epithelial `LipidLock_Epi5` Drug & CRISPR Priorities:** Test **`Sirolimus`** (`#5`, `78.6 nM`), **VDR agonists** (`paricalcitol #1 q = 0.0105`), **EGFR/HER2 TKIs** (`poziotinib 116.4 nM`), **`MCL1` inhibitors** (pure EOC persisters double `2.12×, p = 0.0049` on chemo), and **spliceosome/`MPDU1` CRISPR KOs (`q ≤ 0.0045`)**. Do **not** test `Doxycycline` in axenic 2D monolayers (`null`, `#1,628`)—only in colonized 3D/in-vivo models.
-3. **Three Mandatory Firewalls for `Paper-1 Ω` Clinical Lipidomics (`standalone_papers/PAPER_A_OMEGA_THERMODYNAMIC_COLLAPSE.md`):** Use **organ-specific baselines** (`Brain +5.23`, `Lung +3.56` collapse down toward `0`; `Oral −3.12`, `Liver −7.33`, `Thyroid −8.02` rise toward `0`), **spike a SIL heavy quartet** to cancel inter-instrument ionization drift (`+1.18 log2` across platforms vs. `0.090 log2` within UHPSFC), enforce the **MS2 Isobar Purity Gate (`r < 0.80`)** to block `83–97%` `16:0/20:4` & `18:0/18:2` bleed, and do **not** use unassisted blood plasma `Ω` against benign pancreatitis (`AUC = 0.48–0.57`) or BPH (`AUC = 0.47`).
-4. **Enforce the 7-Point Cross-Omic Decontamination Checklist (`standalone_papers/PAPER_B_PROTEINA_TRAP_AND_MICROBIOME_ARTIFACT_ATLAS.md`):** In HLA-I immunopeptidomics, **NEVER delete `SPA_STAA8` Protein A from the FASTA**—deleting it triggers a **`VG` (`156.090 Da`) → `R` (`156.101 Da`) isobaric spillover** onto *F. nucleatum* (`NRLEAQKNL`) and *P. anaerobius* (`NVLGEALDQK`); keep affinity-bead proteins as explicitly flagged traps alongside `1:1` deep-sea extremophiles and axenic cell-line IPs. In lipidomics, replace untargeted DDA (`0/636,673` tumor MS2 hits) with **targeted PRM/MRM** against heavy standards.
+Because routine bulk public datasets hit the measurement limits documented in **Companion Paper 2**, they can neither prove nor rule out whether low-copy, cell-wall-deficient (L-form) intracellular bacteria help initiate or sustain the conserved membrane-order collapse (`log₂ Ω → 0`) and sphingolipid escape (`SPTSSB`) documented in **Companion Paper 1**. Two decisive bench experiments can settle this directly:
+
+1. **Direct L-form isolation / visualization + clearance reversal:** Pair **fresh-frozen tumor biopsies** with osmotic L-form preservation, `16S/23S` FISH, and targeted PRM/MRM mass spectrometry (`Lysyl-PG`, `anteiso-C15/C17`, `GM-dipeptide`, `CAG`) alongside sterile reagent blanks. Where intracellular persisters are confirmed, test whether clearing the microbe (comparing microbe-positive vs. microbe-cleared isogenic tumor cells, controlling for mitochondrial toxicity) reverses host `log₂ Ω` collapse, restores `LPCAT1`/`ETNK2`/`MBOAT7` balance, and suppresses `SPTSSB`.
+2. **Laser-microdissection proteomics and lipidomics of tissue Russell bodies:** Despite decades of electron microscopy and immunohistochemistry noting immunoglobulin-negative internal cores in human tissue Russell bodies, no published laser-microdissection LC-MS/MS proteomics study has yet profiled their contents. Profiling microdissected Russell-body cores against matched adjacent stroma with bead-free controls is a straightforward, high-clarity 1-afternoon mass-spectrometry experiment.
