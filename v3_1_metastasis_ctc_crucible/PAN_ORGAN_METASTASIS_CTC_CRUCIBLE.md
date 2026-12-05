@@ -1,0 +1,38 @@
+# Version 3.1 Pan-Organ Metastasis & `CTC` Raw-FASTQ Crucible (`12.8M` Raw Reads, `6` Official NCBI `core_nt` BLAST Runs)
+
+**Methodological Standard:** Strictly **Zero-Cosine** (`0` cosine violations across all scripts), raw unfiltered ENA `FASTQ` streaming against a `9,022,616` human-deduplicated `K=25` microbial index (including full *Fusobacterium nucleatum* genome `NC_003454.1`, `6` complete *Mycoplasma* genomes, *Staphylococcus*, *Streptococcus*, *Lactobacillus*, *Prevotella*, *Selenomonas*, *Bacteroides*, *Enterococcus*, *H. pylori*, and `13` human-verified universal bacterial `16S/23S` core motifs), exact Illumina flowcell extraction, and `100%` competition of candidate reads against **NCBI `core_nt` BLAST**.
+
+---
+
+## 1. Six-Cohort Raw-FASTQ & NCBI `core_nt` BLAST Scoreboard (`216` Human Libraries, `12.8M` Reads)
+
+| # | Cohort (Organ / Prep) | Runs / Reads | Official NCBI `core_nt` BLAST RID(s) | Verified Obligate Human Oral/Gut Anaerobes & Invasive Cocci | Rule-2 Artifact / Epistemic Boundary Caught |
+|---|---|---|---|---|---|
+| **1** | **Japan CRC → Liver Met** (`PRJDB16094`, **Ribo-Depleted `Inverse rRNA`**, identical flowcell `000000000-JKRN8`) | `6` runs (`419K` reads) | `H6K2WG7V014`, `H6K4TB3T016` | **`2/3` (`67%`) distant liver metastases positive at `70K` reads:** `JP_P2` (`DRR488186`) = **`Fusobacterium animalis` (`100.0%/75bp`, exact `Fna C2` clade)** + **`F. polymorphum` (`98.7%/76bp`)** + **`Streptococcus agalactiae` (`100.0%/75bp`)** + `S. aureus` (`100%/76bp`); `JP_P1` (`DRR488184`) = **`Prevotella melaninogenica` (`100.0%/76bp`)** + **`Porphyromonas sp. oral taxon 275` (`98.7%/74bp`)** + **`Actinomyces dentalis` (`100.0%/76bp`)** + `S. aureus` | Also contains aerobic skin/soil kitome (`Cutibacterium`, `Acinetobacter`, `Sphingomonas`, `Boletus`), clearly separable from strict human oral anaerobes |
+| **2** | **USA CRC → Liver Met** (`Bullman Science 2017 PRJNA362951`, **Total-RNA `RANDOM`**) | `28` runs (`1.91M` reads) | `H6K2WG7V014`, `H6K4TB3T016` | **`Bullman_P2` Liver Met (`SRR5216090`):** **`Porphyromonas gingivicanis` (`100.0%/101bp`, `14.3 RPM`)**; `12/13` Primary CRCs (`371–1,314 RPM`: `F. animalis`, `F. nucleatum`, `F. necrophorum`, `P. endodontalis`, `B. fragilis`) | Liver Mets & serial PDXs drop **`25–100×`** below Primary CRC even in Total-RNA `RANDOM` (`0/5` PDXs at `65K` reads) |
+| **3** | **Korea CRC Triplets** (`GSE50760`, **Poly-A**, identical flowcell `C19ATACXX`) | `54` runs + `3` deep mets (`2.59M` reads) | `H6EU6KY6016` | **`AMC_5` Liver Met (`SRR975589`, `4×` deep `163K` slice):** **`Peptostreptococcus anaerobius` (`98.02%/101bp`)** *(obligate anaerobic CRC Gram-positive coccus)* + `2× E. coli` (`100%/101bp`, `18.3 RPM`); Primaries carry `F. animalis`/`F. nucleatum` (`341 RPM`), `P. gingivalis`/`Prevotella`/`Parvimonas` | **`0/18`** Liver Mets at shallow `38K` depth (`<4.18 RPM` pooled); `1` `Bradyrhizobium` kitome hit in `AMC_23` deep met |
+| **4** | **Human Melanoma `CTCs` & Brain Mets** (`PRJNA866169`, **`RANDOM` Total RNA**, Marchetti Lab) | `13` runs (`908K` reads) | `H6M3VZCZ014`, `H6MVUDSC014` | **`Pt2212` Blood `CTCs` (`SRR20848473`):** **`Fusobacterium animalis` (`99.27%/137bp`)** + **`Streptococcus pneumoniae` (`98.05%/154bp`)**; **`Pt2227` Brain Met (`SRR20848481`):** **`Staphylococcus aureus` (`100%/130bp`)** + **`Neisseria flava` (`100%/108bp`)**; `9/9` human vs `4/4` controls `AUC = 1.000, p = 0.0069` | Low-input blood `CTCs` (`med 10,664 RPM`) heavily amplify water/skin kitome (`Cutibacterium`, `Brevundimonas`, `Paracoccus`, `Micrococcus`, `Aeromonas`) `500×` over high-input controls (`med 21 RPM`) |
+| **5** | **Human Brain Mets: FFPE (`PRJNA1030422`) vs. Fresh-Frozen (`PRJNA1152884`)** | `28` runs (`1.85M` reads) | `H6M3VZCZ014`, `H6MVUDSC014` | **`LUNBRM40-B` Lung-to-Brain Met (`SRR26455239`):** **`Fusobacterium animalis` (`100.0%/99bp`)** + `Fusobacterium sp.` (`100%/100bp`); `MELBRM13-B`: `Prevotella bivia` (`100%/98bp`); `BREBRM48-B`: `S. aureus` (`100%/99bp`); Fresh-Frozen `P1-3`: `Streptococcus sp.` (`100%/151bp`) | **FFPE Artifact:** Degraded FFPE brain mets (`MELBRM8-B/7-B`) explode to **`20.4%–27.7%` bacteria (`276,643 RPM`)** vs. **`0–48 RPM` in Fresh-Frozen `PRJNA1152884`** |
+| **6** | **Human Breast `CTCs` vs. `1`-Cell `WBCs`** (`GSE109761`, SMART-seq2) & **`TCGA-SKCM` WGS** | `86` runs (`5.06M` reads) + `320` WGS | `H6EUTR4D016` | `S. aureus` (`100%/76bp`), `S. pyogenes`, `S. agalactiae` appear equally in `CTCs` and `Matched WBCs` | **100% Kitome / Batch Wall:** `1`-cell `CTC` (`n=25`) vs. `1`-cell `WBC` (`n=17`) **`AUC = 0.499, p = 1.000`** (`~10,000 RPM` water kitome vs. `464 RPM` in clusters & `182 RPM` in `100`-cell `WBCs`); `6/6` *Mycoplasma* k-mers = `Comamonas`/`Rhizobacter`; `TCGA-SKCM` Met vs Blood WGS `p = 0.10–0.84` |
+
+---
+
+## 2. Host Trojan-Horse Program Escalates Into Liver Metastases & `CTC-Clusters` (Zero Cosine)
+
+- **`GSE50760` (`18` exact human CRC triplets, Normal Colon → Primary CRC → Distant Liver Metastasis, paired Wilcoxon):**
+  - `SERPINE1`: Primary `+1.61` (*p* = `5.3e-5`) → Liver Met **`+3.77`** (*p* = `2.3e-5`; **Met vs. Primary `+2.53`, *p* = `1.6e-3`**)
+  - `IL4I1`: Primary `+0.59` (*p* = `4.8e-3`) → Liver Met **`+0.89`** (*p* = `1.5e-5`; **Met vs. Primary `+0.93`, *p* = `4.0e-3`**)
+  - `TLR2`: Primary `+0.21` (*p* = `0.034`) → Liver Met **`+0.70`** (*p* = `1.9e-4`; **Met vs. Primary `+0.49`, *p* = `4.8e-3`**)
+  - `GPX4`: Primary `+0.26` (*p* = `0.043`) → Liver Met **`+0.64`** (*p* = `2.3e-5`; **Met vs. Primary `+0.47`, *p* = `0.016`**)
+  - `DIAPH1` (`RhoA` effector): Primary `+0.23` (*p* = `0.016`) → Liver Met **`+0.64`** (*p* = `1.5e-5`; **Met vs. Primary `+0.34`, *p* = `6.6e-3`**)
+  - `BIRC5` (survivin): **`+1.21`** (*p* = `8.4e-4`); MHC-I collapse: `HLA-A` (`-0.70, p=1.1e-3`), `HLA-B` (`-0.63`), `HLA-C` (`-0.87`), `B2M` (`-0.92, p=3.8e-5`).
+- **`GSE109761` (`108` strictly `origin: patient` human breast cancer cells, Aceto *Nature* 2019):**
+  - **`CTC-Clusters` (`n=26`) vs. `Single CTCs` (`n=57`):** `SERPINE1` (`AUC=0.672, p=4.4e-5`), `CD47` (`AUC=0.664, p=0.017`), `SPTSSB` (`+5.83 log2, p=0.021`), `DIAPH1` (`+1.43, p=0.024`), `RHOA` (`+0.60, p=0.049`), `SOAT1` (`+3.12, p=0.040`), `BIRC5` (`p=0.049`).
+  - **`CTCs` vs. `Matched WBCs`:** `HLA-A/B/C/B2M` (`AUC=0.153–0.214, p ≤ 1.5e-5`) and `TLR4` (`AUC=0.256, p=1.7e-7`) collapse; `SPTSSB` (`AUC=0.705, p=2.5e-4`) & `FA2H` (`AUC=0.687, p=4.2e-4`) surge.
+
+---
+
+## 3. Core Conclusions & Experimental Standard
+1. **Metastatic Passengers Are Low-Biomass Oral/Gut Anaerobes + Gram-Positive Cocci — NOT *Mycoplasma* (`0/216` BLAST-Verified Clinical *Mycoplasma*):** `Fusobacterium animalis` (`Fna C2`), `Peptostreptococcus anaerobius`, `Prevotella melaninogenica`, `Porphyromonas`, `Actinomyces dentalis`, `Streptococcus agalactiae`, `S. pneumoniae`, and `S. aureus` reach distant human liver and brain metastases at `~6–20 RPM`, whereas *Mycoplasma* is strictly a cell-culture contaminant (`4/11` random WT HeLa labs).
+2. **Three Technical Traps Proven Empirically:** (a) Poly-A RNA-seq hides `~95%` of metastatic anaerobes; (b) `10 pg` single-cell SMART-seq2 water kitome (`~10,000 RPM`) drowns intracellular passengers `500×`; (c) FFPE blocks inflate environmental/mold RNA to `20–28%` vs. `0–48 RPM` in fresh-frozen metastases.
+3. **Required Referee Stack:** **Fresh-frozen tissue / washed `EPCAM+ CD45−` `CTCs` + ribo-depleted Total RNA / deep host-depleted DNA + physical `16S` FISH + targeted non-mammalian L-form membrane lipids (`Lysyl-PG`, `anteiso-C15/C17`, `GM-dipeptide`)** paired with same-batch matched negative controls, measuring **metastatic seeding & relapse** (`Fu Cell 2022`) rather than primary bulk shrinkage alone.
