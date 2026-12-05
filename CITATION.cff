@@ -3,9 +3,9 @@ message: "This work is dedicated to the public domain (CC0-1.0). Attribution is 
 title: "Phospholipid Acyl-Chain Order Collapse, Compensatory Sphingolipid Escape, and Cross-Omic Microbiome Detection Limits in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24730453
+doi: 10.5281/zenodo.24858550
 version: "5.0"
-url: "https://zenodo.org/records/24855307"
+url: "https://zenodo.org/records/24858550"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 keywords:
   - cancer-metabolism
