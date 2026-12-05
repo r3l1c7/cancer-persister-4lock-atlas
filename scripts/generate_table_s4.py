@@ -11,8 +11,8 @@ import os
 import json
 import pandas as pd
 
-SRC = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\swarm_breakthrough\persister_drug"
-OUT = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\publication_package\figures_therapeutics"
+SRC = r".\swarm_breakthrough\persister_drug"
+OUT = r".\figures_therapeutics"
 os.makedirs(OUT, exist_ok=True)
 
 with open(os.path.join(SRC, "prism_ccle_561_sig5_csc_drug_audit.json"), "r", encoding="utf-8") as f:

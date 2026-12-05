@@ -5,8 +5,8 @@ import numpy as np
 from scipy.stats import spearmanr, mannwhitneyu
 from huggingface_hub import hf_hub_download
 
-BASE = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\cellgemma_virtual_screen"
-GEO_AUDIT = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\swarm_breakthrough\persister_drug\geo_8cohorts_4lock_perturbation_audit.json"
+BASE = r".\cellgemma_virtual_screen"
+GEO_AUDIT = r".\swarm_breakthrough\persister_drug\geo_8cohorts_4lock_perturbation_audit.json"
 
 res = json.load(open(os.path.join(BASE, "cellgemma_full_4lock_screen_results.json"), encoding="utf-8"))
 lfcs = json.load(open(os.path.join(BASE, "cellgemma_full_key_gene_lfcs.json"), encoding="utf-8"))

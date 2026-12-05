@@ -1,9 +1,9 @@
 # Publication-Readiness Audit Certificate
 
 **Auditor:** `verifier` (Independent Hostile Peer-Reviewer & Bug/Confounder Auditor)  
-**Audit Folder:** `C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\publication_package\verifier_audit\`  
-**Machine-Readable Audit JSON:** [`publication_package_audit.json`](file:///C:/Users/brent/.gemini/antigravity/scratch/bacterial_lipid_fingerprints/data_only_ms2_discovery/publication_package/verifier_audit/publication_package_audit.json)  
-**Verification Script:** [`verify_publication_package.py`](file:///C:/Users/brent/.gemini/antigravity/scratch/bacterial_lipid_fingerprints/data_only_ms2_discovery/publication_package/verifier_audit/verify_publication_package.py)  
+**Audit Folder:** `.\verifier_audit\`  
+**Machine-Readable Audit JSON:** [`publication_package_audit.json`](./publication_package_audit.json)  
+**Verification Script:** [`verify_publication_package.py`](./verify_publication_package.py)  
 **Final Certification Verdict:** **100% PASS — SUBMISSION-READY**
 
 ---
@@ -33,7 +33,7 @@ All **6 publication figures (`Fig 1–6`, 300 DPI PNG + vector SVG)**, **4 suppl
 ---
 
 ## Certified Package Root
-`C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\publication_package\`
+`.\`
 - `manuscript/MANUSCRIPT_INTRACELLULAR_BACTERIAL_AXIS.md`
 - `manuscript/HOSTILE_REVIEWER_FAQ_AND_LIMITATIONS.md`
 - `manuscript/fig6_unified_4lock_coccoid_persister_model.{png,svg}`

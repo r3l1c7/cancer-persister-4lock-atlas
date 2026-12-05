@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 import numpy as np
 
-BASE = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery"
+BASE = r"."
 OUT_DIR = os.path.join(BASE, "publication_package", "figures_chemistry")
 os.makedirs(OUT_DIR, exist_ok=True)
 

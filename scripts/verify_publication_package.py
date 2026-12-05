@@ -12,8 +12,8 @@ import os, re, glob, json
 import numpy as np
 from PIL import Image
 
-PKG = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\publication_package"
-ST2978 = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\pancancer_expansion\ST002978.mwtab.txt"
+PKG = r".\publication_package"
+ST2978 = r".\pancancer_expansion\ST002978.mwtab.txt"
 OUT_JSON = os.path.join(PKG, "verifier_audit", "publication_package_audit.json")
 
 res = {}

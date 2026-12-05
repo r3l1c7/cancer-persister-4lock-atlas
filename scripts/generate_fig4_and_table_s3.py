@@ -10,7 +10,7 @@ import matplotlib.gridspec as gridspec
 import matplotlib.patches as mpatches
 from matplotlib.colors import TwoSlopeNorm
 
-ROOT = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery"
+ROOT = r"."
 OUT_DIR = os.path.join(ROOT, "publication_package", "figures_metastasis")
 os.makedirs(OUT_DIR, exist_ok=True)
 

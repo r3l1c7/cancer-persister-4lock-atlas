@@ -136,6 +136,6 @@
     "waves_passed": ["Wave 1A CRC/KRCA (#56,#63)", "Wave 1B HCC Crosswalk (#57)", "Wave 2A Multi-Kingdom Lipid Chem (#61)", "Wave 2B HCC Anti-SMT/Omega/INT-004 (#63)", "Wave 2C Unmapped-Hunter BLAST (#73)", "Wave 3 Final 5/6-Arm Decomposition (#75)", "Final Director Synthesis & Ledger (#78)"],
     "pending_final_gate": [],
     "passed": true,
-    "certificate_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\same_biopsy_lipid_microbe_crucible\\audit\\ADVERSARIAL_AUDIT_CERTIFICATE.md"
+    "certificate_path": "./ADVERSARIAL_AUDIT_CERTIFICATE.md"
   }
 }

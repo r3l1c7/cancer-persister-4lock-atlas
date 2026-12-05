@@ -22,9 +22,9 @@ from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 
 # Paths
-SRC = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\swarm_breakthrough\persister_drug"
-CACHE = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\depmap_prism_cache"
-OUT = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\publication_package\figures_therapeutics"
+SRC = r".\swarm_breakthrough\persister_drug"
+CACHE = r".\depmap_prism_cache"
+OUT = r".\figures_therapeutics"
 os.makedirs(OUT, exist_ok=True)
 
 # Global Nature/Cell typography & styling
@@ -427,7 +427,7 @@ csc_as_fc = ala_ser["CSCs_HMPSNE"]["mean"] / ala_ser["CSCs_Control"]["mean"]
 wt_as_fc = ala_ser["WT_HMPSNE"]["mean"] / ala_ser["WT_Control"]["mean"]
 
 # Dynamically compute exact WT HMPSNE FC for PI 18:0_18:2 directly from ST004921.mwtab.txt (zero hardcoding!)
-mw49_path = r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery\pancancer_expansion\ST004921.mwtab.txt"
+mw49_path = r".\pancancer_expansion\ST004921.mwtab.txt"
 pi_wt_ctrl, pi_wt_hmp = [], []
 with open(mw49_path, "r", encoding="utf-8", errors="ignore") as f:
     in_b, hdr = False, None

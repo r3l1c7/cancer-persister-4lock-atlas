@@ -24,7 +24,7 @@ import matplotlib.gridspec as gridspec
 from matplotlib.lines import Line2D
 import numpy as np
 
-BASE = Path(r"C:\Users\brent\.gemini\antigravity\scratch\bacterial_lipid_fingerprints\data_only_ms2_discovery")
+BASE = Path(r".")
 MUT_DIR = BASE / "swarm_breakthrough" / "mutsig_hunter"
 TCGA_DIR = BASE / "tcga_microbiome_crossjoin"
 OUT_DIR = BASE / "publication_package" / "figures_genomics"
