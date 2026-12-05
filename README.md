@@ -1,6 +1,7 @@
 # Membrane Lipid Order Collapse, Four-Peak Pancreatic Cancer Blood Diagnostics, Microbiome Detection Limits, and Statin-Escape Vulnerabilities in Human Cancer
 
-[![All Versions DOI](https://img.shields.io/badge/Zenodo%20Archive-10.5281%2Fzenodo.24730453-blue)](https://doi.org/10.5281/zenodo.24730453)
+[![Zenodo v6.0 DOI](https://img.shields.io/badge/Zenodo%20v6.0-10.5281%2Fzenodo.24868352-blue)](https://doi.org/10.5281/zenodo.24868352)
+[![All Versions DOI](https://img.shields.io/badge/All%20Versions-10.5281%2Fzenodo.24730453-blue)](https://doi.org/10.5281/zenodo.24730453)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0%20Public%20Domain-lightgrey.svg)](LICENSE)
 
 > **Public Domain (`CC0-1.0`):** Every manuscript, figure, mass-spectrometry transition, gene target, and analysis script in this repository is dedicated to the public domain. Use, reproduce, critique, or test any part in your lab without permission or co-authorship.

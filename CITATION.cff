@@ -3,9 +3,9 @@ message: "This work is dedicated to the public domain (CC0-1.0). Attribution is 
 title: "Membrane Phospholipid Order Collapse, Four-Peak Pancreatic Cancer Blood Diagnostics, Cross-Omic Microbiome Detection Limits, and Statin-Escape Vulnerabilities in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24730453
+doi: 10.5281/zenodo.24868352
 version: "6.0"
-url: "https://doi.org/10.5281/zenodo.24730453"
+url: "https://zenodo.org/records/24868352"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 keywords:
   - cancer-metabolism
