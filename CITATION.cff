@@ -1,28 +1,31 @@
 cff-version: 1.2.0
 message: "This work is dedicated to the public domain (CC0-1.0). Attribution is optional; use the Zenodo Concept DOI below to link the latest version of the archive."
-title: "Phospholipid Acyl-Chain Order Collapse, Compensatory Sphingolipid Escape, and Cross-Omic Microbiome Detection Limits in Human Solid Tumors"
+title: "Membrane Phospholipid Order Collapse, Four-Peak Pancreatic Cancer Blood Diagnostics, Cross-Omic Microbiome Detection Limits, and Statin-Escape Vulnerabilities in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24858550
-version: "5.0"
-url: "https://zenodo.org/records/24858550"
+doi: 10.5281/zenodo.24730453
+version: "6.0"
+url: "https://doi.org/10.5281/zenodo.24730453"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 keywords:
   - cancer-metabolism
   - phospholipid-remodeling
   - lipidomics
-  - membrane-order
+  - membrane-phase-transition
+  - pancreatic-cancer-blood-test
+  - CA19-9-negative-PDAC
   - LPCAT1
   - ETNK2
   - MBOAT7
   - SPTSSB
-  - MBTPS1
-  - statin-resistance
+  - FDFT1
+  - DHCR7
+  - onvansertib
+  - carmofur
+  - deucravacitinib
   - intratumoral-bacteria
-  - L-form-persisters
-  - immunopeptidomics
   - protein-A-contamination
-  - mass-spectrometry
+  - immunopeptidomics
 authors:
   - alias: "r3l1c"
 date-released: "2026-12-05"
