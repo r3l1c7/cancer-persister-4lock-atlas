@@ -1,13 +1,13 @@
 # Pan-Cancer 4-Lock Metastatic Persister Atlas (Public Domain `CC0-1.0`)
 
-[![DOI](https://img.shields.io/badge/Zenodo%20v3.0%20DOI-10.5281%2Fzenodo.24778046-blue)](https://doi.org/10.5281/zenodo.24778046)
+[![DOI](https://img.shields.io/badge/Zenodo%20v3.1%20DOI-10.5281%2Fzenodo.24850435-blue)](https://doi.org/10.5281/zenodo.24850435)
 [![Concept DOI](https://img.shields.io/badge/All%20Versions-10.5281%2Fzenodo.24730453-blue)](https://doi.org/10.5281/zenodo.24730453)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0%20Public%20Domain-lightgrey.svg)](LICENSE)
 [![Zero Cosine](https://img.shields.io/badge/Cosine%20Similarity-0%20Violations%20Verified-brightgreen)](manuscript/PUBLICATION_AUDIT_CERTIFICATE.md)
 
 > **Public Domain (`CC0-1.0`):** Use any mass-spec transition, target pair, drug panel, table, or script here freely — no permission, license fee, or credit needed. The only goal is getting these falsifiable predictions tested in real wet labs to help make metastatic cancer treatable.
 
-**Permanent Zenodo Preprint v3.0 (23-page PDF w/ Figs. 1–7 + 7-page 12-Objection Hostile Reviewer FAQ + full 42-file ZIP):** https://doi.org/10.5281/zenodo.24778046 (All-versions Concept DOI: https://doi.org/10.5281/zenodo.24730453)
+**Permanent Zenodo Preprint v3.1 (24-page PDF w/ Figs. 1–7 + 7-page 13-Objection Hostile Reviewer FAQ + full 43-file ZIP):** https://doi.org/10.5281/zenodo.24850435 (All-versions Concept DOI: https://doi.org/10.5281/zenodo.24730453)
 
 ---
 
