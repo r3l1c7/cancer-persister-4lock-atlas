@@ -3,9 +3,9 @@ message: "This work is dedicated to the public domain (CC0-1.0). Attribution is 
 title: "A Zero-Cosine Pan-Cancer Metabolomic, Genomic, and Therapeutic Atlas Links Cell-Wall-Less Intracellular Bacterial Persisters to a Four-Lock Metastatic Cancer Stem Cell Axis"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24853261
-version: "4.0"
-url: "https://zenodo.org/records/24853261"
+doi: 10.5281/zenodo.24855307
+version: "4.1"
+url: "https://zenodo.org/records/24855307"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 keywords:
   - cancer-stem-cells
