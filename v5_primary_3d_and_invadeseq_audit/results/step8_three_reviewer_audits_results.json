@@ -1,0 +1,354 @@
+{
+  "runtime_sec": 27.3,
+  "audit1_2a_birc3_malt1": {
+    "HiC_Only_GM12878": {
+      "raw_pct": 93.34,
+      "kr_pct": 92.25,
+      "kr_len_pct": 89.63,
+      "vc_pct": 92.25,
+      "raw_contacts": 154.0,
+      "kr_val": 0.071607
+    },
+    "HiC_Only_HMEC": {
+      "raw_pct": 81.83,
+      "kr_pct": 78.54,
+      "kr_len_pct": 74.5,
+      "vc_pct": 78.54,
+      "raw_contacts": 9.0,
+      "kr_val": 0.016875
+    },
+    "HiC_Only_IMR90": {
+      "raw_pct": 87.83,
+      "kr_pct": 87.38,
+      "kr_len_pct": 85.19,
+      "vc_pct": 87.38,
+      "raw_contacts": 19.0,
+      "kr_val": 0.02578
+    },
+    "Matched_Gastric_RNA_x_HMEC_Epi_KR_MLmax": {
+      "val": 0.000886,
+      "all_pct": 84.57,
+      "len_matched_pct": 83.99
+    },
+    "Matched_Gastric_RNA_x_IMR90_KR_MLmax": {
+      "val": 0.001354,
+      "all_pct": 86.47,
+      "len_matched_pct": 87.02
+    },
+    "Matched_Native_B_NSM_x_GM12878_KR_MLmax": {
+      "val": 0.017018,
+      "all_pct": 99.43,
+      "len_matched_pct": 99.79
+    },
+    "Matched_Native_B_NSM_x_GM12878_KR_MLsum": {
+      "val": 1.449376,
+      "all_pct": 98.45,
+      "len_matched_pct": 99.68
+    },
+    "Matched_Native_B_SM_x_GM12878_KR_MLmax": {
+      "val": 0.015661,
+      "all_pct": 99.34,
+      "len_matched_pct": 99.79
+    },
+    "Matched_Native_CD4_Tcell_x_GM12878_KR_ML": {
+      "val": 0.031209,
+      "all_pct": 99.94,
+      "len_matched_pct": 99.99
+    },
+    "AnalyticLaw_Gastric_x_HMEC_Epi_KR": {
+      "val": 0.001684,
+      "all_pct": 66.22,
+      "len_matched_pct": 67.57
+    },
+    "AnalyticLaw_Native_B_NSM_x_GM12878_KR": {
+      "val": 0.944812,
+      "all_pct": 96.69,
+      "len_matched_pct": 98.19
+    },
+    "AnalyticLaw_Native_B_SM_x_GM12878_KR": {
+      "val": 0.718466,
+      "all_pct": 96.09,
+      "len_matched_pct": 97.54
+    }
+  },
+  "audit2b_9fusion_panel": [
+    {
+      "fusion": "BIRC3-MALT1",
+      "chroms": "chr11xchr18",
+      "kind": "inter",
+      "role": "MALT_t11_18 (Non-AID RRM2 Stress)",
+      "hic_kr_gm12878_pct": 92.08,
+      "hic_kr_hmec_pct": 78.56,
+      "score_3d_bcell_nsm_pct": 95.84,
+      "score_3d_gastric_hmec_pct": 62.1
+    },
+    {
+      "fusion": "BCL10-IGH",
+      "chroms": "chr1xchr14",
+      "kind": "inter",
+      "role": "MALT_t1_14  (AID + B-cell)",
+      "hic_kr_gm12878_pct": 4.0,
+      "hic_kr_hmec_pct": 0.0,
+      "score_3d_bcell_nsm_pct": 97.44,
+      "score_3d_gastric_hmec_pct": 0.0
+    },
+    {
+      "fusion": "IGH-MALT1",
+      "chroms": "chr14xchr18",
+      "kind": "inter",
+      "role": "MALT_t14_18 (AID + B-cell)",
+      "hic_kr_gm12878_pct": 60.64,
+      "hic_kr_hmec_pct": 0.0,
+      "score_3d_bcell_nsm_pct": 97.89,
+      "score_3d_gastric_hmec_pct": 0.0
+    },
+    {
+      "fusion": "FOXP1-IGH",
+      "chroms": "chr3xchr14",
+      "kind": "inter",
+      "role": "MALT_t3_14  (AID + B-cell)",
+      "hic_kr_gm12878_pct": 1.69,
+      "hic_kr_hmec_pct": 8.1,
+      "score_3d_bcell_nsm_pct": 99.31,
+      "score_3d_gastric_hmec_pct": 18.38
+    },
+    {
+      "fusion": "EWSR1-FLI1",
+      "chroms": "chr22xchr11",
+      "kind": "inter",
+      "role": "NegCtrl_Ewing_Sarcoma",
+      "hic_kr_gm12878_pct": 58.07,
+      "hic_kr_hmec_pct": 51.82,
+      "score_3d_bcell_nsm_pct": 97.08,
+      "score_3d_gastric_hmec_pct": 38.04
+    },
+    {
+      "fusion": "BCR-ABL1",
+      "chroms": "chr22xchr9",
+      "kind": "inter",
+      "role": "NegCtrl_CML_Myeloid",
+      "hic_kr_gm12878_pct": 90.01,
+      "hic_kr_hmec_pct": 60.5,
+      "score_3d_bcell_nsm_pct": 31.77,
+      "score_3d_gastric_hmec_pct": 66.83
+    },
+    {
+      "fusion": "TMPRSS2-ERG",
+      "chroms": "chr21xchr21",
+      "kind": "intra",
+      "role": "NegCtrl_Prostate_AR",
+      "hic_kr_gm12878_pct": 93.81,
+      "hic_kr_hmec_pct": 82.06,
+      "score_3d_bcell_nsm_pct": 4.7,
+      "score_3d_gastric_hmec_pct": 10.39
+    },
+    {
+      "fusion": "EML4-ALK",
+      "chroms": "chr2xchr2",
+      "kind": "intra",
+      "role": "NegCtrl_Lung_NSCLC",
+      "hic_kr_gm12878_pct": 34.62,
+      "hic_kr_hmec_pct": 12.77,
+      "score_3d_bcell_nsm_pct": 13.92,
+      "score_3d_gastric_hmec_pct": 8.21
+    },
+    {
+      "fusion": "RET-CCDC6",
+      "chroms": "chr10xchr10",
+      "kind": "intra",
+      "role": "NegCtrl_Thyroid",
+      "hic_kr_gm12878_pct": 67.79,
+      "hic_kr_hmec_pct": 78.72,
+      "score_3d_bcell_nsm_pct": 30.1,
+      "score_3d_gastric_hmec_pct": 28.96
+    }
+  ],
+  "audit3_okseq_rfd": {
+    "rfd_sign_check": {
+      "left_iz": -0.234,
+      "right_iz": 0.217,
+      "rfd_pos_is_rightward": true
+    },
+    "ho_vs_codir": {
+      "ho_mean_d5": 0.1636,
+      "cd_mean_d5": 0.1657,
+      "ho_hotspots_per_1k": 4.07,
+      "cd_hotspots_per_1k": 3.41,
+      "mwu_p": 0.03261953227618296,
+      "tz_mean_d5": 0.1648,
+      "iz_mean_d5": 0.1856,
+      "tz_hotspots_per_1k": 3.49,
+      "iz_hotspots_per_1k": 8.16,
+      "tz_iz_p": 5.513140461758314e-20,
+      "hi_crowd_ho_d5": 0.1946,
+      "hi_crowd_cd_d5": 0.1873,
+      "hi_crowd_ho_hotspots_1k": 8.41,
+      "hi_crowd_cd_hotspots_1k": 6.5,
+      "hi_crowd_p": 0.0019093759018711908
+    },
+    "loci_okseq": [
+      {
+        "gene": "ERBB2",
+        "chrom": "chr17",
+        "strand": "+",
+        "len_kb": 28.7,
+        "wt_lfc": -0.37,
+        "okseq_rfd_mean": 0.204,
+        "ho_orient_mean": -0.204,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 0.759,
+        "iz_frac": 0.241,
+        "peak_ho": 0.243,
+        "real_max_d5": 0.255
+      },
+      {
+        "gene": "TP53",
+        "chrom": "chr17",
+        "strand": "-",
+        "len_kb": 19.1,
+        "wt_lfc": 0.12,
+        "okseq_rfd_mean": 0.075,
+        "ho_orient_mean": 0.075,
+        "orientation": "MIXED/TZ-IZ",
+        "tz_frac": 1.0,
+        "iz_frac": 0.0,
+        "peak_ho": -0.074,
+        "real_max_d5": 0.614
+      },
+      {
+        "gene": "SMAD4",
+        "chrom": "chr18",
+        "strand": "+",
+        "len_kb": 54.8,
+        "wt_lfc": 0.48,
+        "okseq_rfd_mean": 0.58,
+        "ho_orient_mean": -0.58,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 1.0,
+        "iz_frac": 0.0,
+        "peak_ho": -0.816,
+        "real_max_d5": 0.853
+      },
+      {
+        "gene": "CDH1",
+        "chrom": "chr16",
+        "strand": "+",
+        "len_kb": 98.3,
+        "wt_lfc": 0.13,
+        "okseq_rfd_mean": 0.237,
+        "ho_orient_mean": -0.237,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 0.818,
+        "iz_frac": 0.182,
+        "peak_ho": -0.18,
+        "real_max_d5": 0.67
+      },
+      {
+        "gene": "MALT1",
+        "chrom": "chr18",
+        "strand": "+",
+        "len_kb": 78.8,
+        "wt_lfc": 0.31,
+        "okseq_rfd_mean": 0.51,
+        "ho_orient_mean": -0.51,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 0.963,
+        "iz_frac": 0.037,
+        "peak_ho": -0.532,
+        "real_max_d5": 0.7
+      },
+      {
+        "gene": "BIRC3",
+        "chrom": "chr11",
+        "strand": "+",
+        "len_kb": 22.0,
+        "wt_lfc": 3.88,
+        "okseq_rfd_mean": 0.434,
+        "ho_orient_mean": -0.434,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 0.957,
+        "iz_frac": 0.043,
+        "peak_ho": -0.07,
+        "real_max_d5": 0.456
+      },
+      {
+        "gene": "ATM",
+        "chrom": "chr11",
+        "strand": "+",
+        "len_kb": 146.3,
+        "wt_lfc": 0.72,
+        "okseq_rfd_mean": -0.278,
+        "ho_orient_mean": 0.271,
+        "orientation": "HEAD-ON",
+        "tz_frac": 1.0,
+        "iz_frac": 0.0,
+        "peak_ho": 0.6,
+        "real_max_d5": 0.52
+      },
+      {
+        "gene": "WWOX",
+        "chrom": "chr16",
+        "strand": "+",
+        "len_kb": 1113.3,
+        "wt_lfc": -0.43,
+        "okseq_rfd_mean": 0.057,
+        "ho_orient_mean": -0.057,
+        "orientation": "MIXED/TZ-IZ",
+        "tz_frac": 0.8,
+        "iz_frac": 0.012,
+        "peak_ho": -0.175,
+        "real_max_d5": 0.743
+      },
+      {
+        "gene": "MACROD2",
+        "chrom": "chr20",
+        "strand": "+",
+        "len_kb": 2057.7,
+        "wt_lfc": 0.32,
+        "okseq_rfd_mean": 0.059,
+        "ho_orient_mean": -0.059,
+        "orientation": "MIXED/TZ-IZ",
+        "tz_frac": 0.982,
+        "iz_frac": 0.018,
+        "peak_ho": -0.181,
+        "real_max_d5": 0.781
+      },
+      {
+        "gene": "BCL10",
+        "chrom": "chr1",
+        "strand": "-",
+        "len_kb": 11.1,
+        "wt_lfc": 0.88,
+        "okseq_rfd_mean": -0.655,
+        "ho_orient_mean": -0.655,
+        "orientation": "CO-DIRECT",
+        "tz_frac": 0.5,
+        "iz_frac": 0.5,
+        "peak_ho": -0.646,
+        "real_max_d5": 0.495
+      },
+      {
+        "gene": "TNFAIP3",
+        "chrom": "chr6",
+        "strand": "+",
+        "len_kb": 16.1,
+        "wt_lfc": 0.48,
+        "okseq_rfd_mean": -0.089,
+        "ho_orient_mean": 0.089,
+        "orientation": "MIXED/TZ-IZ",
+        "tz_frac": 1.0,
+        "iz_frac": 0.0,
+        "peak_ho": -0.064,
+        "real_max_d5": 0.49
+      }
+    ],
+    "analytic_plus_okseq": {
+      "beta_ho": 0.0,
+      "gamma_tz": 0.0,
+      "base_auroc": 0.6714,
+      "aug_auroc": 0.6714,
+      "base_auprc": 0.02764,
+      "aug_auprc": 0.02764
+    }
+  }
+}

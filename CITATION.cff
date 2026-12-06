@@ -30,6 +30,11 @@ keywords:
   - intratumoral-bacteria
   - protein-A-contamination
   - immunopeptidomics
+  - 3D-genome
+  - Hi-C
+  - BIRC3-MALT1
+  - INVADEseq
+  - single-cell-microbiome
 authors:
   - alias: "r3l1c"
 date-released: "2026-12-05"

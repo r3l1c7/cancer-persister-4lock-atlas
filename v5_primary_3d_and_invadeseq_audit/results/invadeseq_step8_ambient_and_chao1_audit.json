@@ -1,0 +1,362 @@
+{
+  "lineages": {
+    "OSCC_11": {
+      "T_NK": {
+        "n": 1855,
+        "med_umi": 3077.0,
+        "bac1_pct": 28.84,
+        "bac_ge1_pct": 65.98,
+        "bac_ge2_pct": 37.14,
+        "bac_ge5_pct": 8.36,
+        "med_bac_pos": 2.0,
+        "f1": 535,
+        "f2": 326
+      },
+      "B_Plas": {
+        "n": 344,
+        "med_umi": 3356.5,
+        "bac1_pct": 25.58,
+        "bac_ge1_pct": 62.79,
+        "bac_ge2_pct": 37.21,
+        "bac_ge5_pct": 11.05,
+        "med_bac_pos": 2.0,
+        "f1": 88,
+        "f2": 50
+      },
+      "Endo": {
+        "n": 140,
+        "med_umi": 8645.0,
+        "bac1_pct": 30.0,
+        "bac_ge1_pct": 72.86,
+        "bac_ge2_pct": 42.86,
+        "bac_ge5_pct": 11.43,
+        "med_bac_pos": 2.0,
+        "f1": 42,
+        "f2": 22
+      },
+      "Fibro": {
+        "n": 647,
+        "med_umi": 13418.0,
+        "bac1_pct": 20.4,
+        "bac_ge1_pct": 85.16,
+        "bac_ge2_pct": 64.76,
+        "bac_ge5_pct": 30.6,
+        "med_bac_pos": 3.0,
+        "f1": 132,
+        "f2": 104
+      },
+      "Epi": {
+        "n": 699,
+        "med_umi": 7661.0,
+        "bac1_pct": 13.3,
+        "bac_ge1_pct": 81.97,
+        "bac_ge2_pct": 68.67,
+        "bac_ge5_pct": 49.07,
+        "med_bac_pos": 7.0,
+        "f1": 93,
+        "f2": 59
+      },
+      "Myeloid": {
+        "n": 1753,
+        "med_umi": 4558.0,
+        "bac1_pct": 8.39,
+        "bac_ge1_pct": 90.87,
+        "bac_ge2_pct": 82.49,
+        "bac_ge5_pct": 67.43,
+        "med_bac_pos": 15.0,
+        "f1": 147,
+        "f2": 108
+      },
+      "Neutro": {
+        "n": 215,
+        "med_umi": 1934.0,
+        "bac1_pct": 8.84,
+        "bac_ge1_pct": 78.6,
+        "bac_ge2_pct": 69.77,
+        "bac_ge5_pct": 58.6,
+        "med_bac_pos": 12.0,
+        "f1": 19,
+        "f2": 11
+      }
+    },
+    "OSCC_12": {
+      "T_NK": {
+        "n": 245,
+        "med_umi": 1809.0,
+        "bac1_pct": 21.22,
+        "bac_ge1_pct": 46.94,
+        "bac_ge2_pct": 25.71,
+        "bac_ge5_pct": 14.29,
+        "med_bac_pos": 2.0,
+        "f1": 52,
+        "f2": 19
+      },
+      "Endo": {
+        "n": 285,
+        "med_umi": 4000.0,
+        "bac1_pct": 25.96,
+        "bac_ge1_pct": 52.63,
+        "bac_ge2_pct": 26.67,
+        "bac_ge5_pct": 10.88,
+        "med_bac_pos": 2.0,
+        "f1": 74,
+        "f2": 27
+      },
+      "Fibro": {
+        "n": 1225,
+        "med_umi": 4638.0,
+        "bac1_pct": 24.16,
+        "bac_ge1_pct": 59.92,
+        "bac_ge2_pct": 35.76,
+        "bac_ge5_pct": 14.78,
+        "med_bac_pos": 2.0,
+        "f1": 296,
+        "f2": 146
+      },
+      "Epi": {
+        "n": 1737,
+        "med_umi": 10447.0,
+        "bac1_pct": 21.01,
+        "bac_ge1_pct": 65.17,
+        "bac_ge2_pct": 44.16,
+        "bac_ge5_pct": 18.19,
+        "med_bac_pos": 2.0,
+        "f1": 365,
+        "f2": 217
+      },
+      "Myeloid": {
+        "n": 342,
+        "med_umi": 2875.5,
+        "bac1_pct": 16.37,
+        "bac_ge1_pct": 69.01,
+        "bac_ge2_pct": 52.63,
+        "bac_ge5_pct": 31.87,
+        "med_bac_pos": 4.0,
+        "f1": 56,
+        "f2": 35
+      },
+      "Neutro": {
+        "n": 125,
+        "med_umi": 1285.0,
+        "bac1_pct": 15.2,
+        "bac_ge1_pct": 57.6,
+        "bac_ge2_pct": 42.4,
+        "bac_ge5_pct": 26.4,
+        "med_bac_pos": 4.0,
+        "f1": 19,
+        "f2": 8
+      }
+    },
+    "OSCC_13_T": {
+      "T_NK": {
+        "n": 791,
+        "med_umi": 840.0,
+        "bac1_pct": 3.41,
+        "bac_ge1_pct": 4.68,
+        "bac_ge2_pct": 1.26,
+        "bac_ge5_pct": 0.51,
+        "med_bac_pos": 1.0,
+        "f1": 27,
+        "f2": 4
+      },
+      "B_Plas": {
+        "n": 26,
+        "med_umi": 1150.5,
+        "bac1_pct": 3.85,
+        "bac_ge1_pct": 3.85,
+        "bac_ge2_pct": 0.0,
+        "bac_ge5_pct": 0.0,
+        "med_bac_pos": 1.0,
+        "f1": 1,
+        "f2": 0
+      },
+      "Endo": {
+        "n": 127,
+        "med_umi": 2409.0,
+        "bac1_pct": 3.94,
+        "bac_ge1_pct": 7.87,
+        "bac_ge2_pct": 3.94,
+        "bac_ge5_pct": 2.36,
+        "med_bac_pos": 1.5,
+        "f1": 5,
+        "f2": 1
+      },
+      "Fibro": {
+        "n": 5622,
+        "med_umi": 2601.5,
+        "bac1_pct": 6.95,
+        "bac_ge1_pct": 10.76,
+        "bac_ge2_pct": 3.81,
+        "bac_ge5_pct": 1.76,
+        "med_bac_pos": 1.0,
+        "f1": 391,
+        "f2": 65
+      },
+      "Epi": {
+        "n": 2878,
+        "med_umi": 3958.0,
+        "bac1_pct": 9.07,
+        "bac_ge1_pct": 13.69,
+        "bac_ge2_pct": 4.62,
+        "bac_ge5_pct": 1.53,
+        "med_bac_pos": 1.0,
+        "f1": 261,
+        "f2": 57
+      },
+      "Myeloid": {
+        "n": 195,
+        "med_umi": 1567.0,
+        "bac1_pct": 14.36,
+        "bac_ge1_pct": 52.82,
+        "bac_ge2_pct": 38.46,
+        "bac_ge5_pct": 28.72,
+        "med_bac_pos": 5.0,
+        "f1": 28,
+        "f2": 7
+      },
+      "Neutro": {
+        "n": 15,
+        "med_umi": 767.0,
+        "bac1_pct": 0.0,
+        "bac_ge1_pct": 26.67,
+        "bac_ge2_pct": 26.67,
+        "bac_ge5_pct": 26.67,
+        "med_bac_pos": 13.5,
+        "f1": 0,
+        "f2": 0
+      }
+    },
+    "OSCC_14_T": {
+      "T_NK": {
+        "n": 5787,
+        "med_umi": 1298.0,
+        "bac1_pct": 5.93,
+        "bac_ge1_pct": 6.58,
+        "bac_ge2_pct": 0.66,
+        "bac_ge5_pct": 0.05,
+        "med_bac_pos": 1.0,
+        "f1": 343,
+        "f2": 29
+      },
+      "B_Plas": {
+        "n": 208,
+        "med_umi": 1186.5,
+        "bac1_pct": 7.21,
+        "bac_ge1_pct": 14.42,
+        "bac_ge2_pct": 7.21,
+        "bac_ge5_pct": 5.29,
+        "med_bac_pos": 1.5,
+        "f1": 15,
+        "f2": 4
+      },
+      "Endo": {
+        "n": 60,
+        "med_umi": 1423.5,
+        "bac1_pct": 15.0,
+        "bac_ge1_pct": 18.33,
+        "bac_ge2_pct": 3.33,
+        "bac_ge5_pct": 0.0,
+        "med_bac_pos": 1.0,
+        "f1": 9,
+        "f2": 2
+      },
+      "Fibro": {
+        "n": 950,
+        "med_umi": 906.5,
+        "bac1_pct": 8.42,
+        "bac_ge1_pct": 10.95,
+        "bac_ge2_pct": 2.53,
+        "bac_ge5_pct": 0.21,
+        "med_bac_pos": 1.0,
+        "f1": 80,
+        "f2": 21
+      },
+      "Epi": {
+        "n": 981,
+        "med_umi": 1780.0,
+        "bac1_pct": 10.5,
+        "bac_ge1_pct": 16.62,
+        "bac_ge2_pct": 6.12,
+        "bac_ge5_pct": 0.41,
+        "med_bac_pos": 1.0,
+        "f1": 103,
+        "f2": 32
+      },
+      "Myeloid": {
+        "n": 1558,
+        "med_umi": 894.5,
+        "bac1_pct": 10.14,
+        "bac_ge1_pct": 17.01,
+        "bac_ge2_pct": 6.87,
+        "bac_ge5_pct": 2.95,
+        "med_bac_pos": 1.0,
+        "f1": 158,
+        "f2": 34
+      },
+      "Neutro": {
+        "n": 58,
+        "med_umi": 683.5,
+        "bac1_pct": 6.9,
+        "bac_ge1_pct": 20.69,
+        "bac_ge2_pct": 13.79,
+        "bac_ge5_pct": 3.45,
+        "med_bac_pos": 2.0,
+        "f1": 4,
+        "f2": 3
+      }
+    }
+  },
+  "chao1_hct116": {
+    "5_HCT_116_GEX": {
+      "obs_bac": 43,
+      "f1": 42,
+      "f2": 1,
+      "chao1_f0": 882.0,
+      "fn_pct": 95.35
+    },
+    "6_MOI_100_GEX": {
+      "obs_bac": 1590,
+      "f1": 652,
+      "f2": 272,
+      "chao1_f0": 781.4,
+      "fn_pct": 32.95
+    },
+    "7_MOI_500_GEX": {
+      "obs_bac": 4297,
+      "f1": 605,
+      "f2": 470,
+      "chao1_f0": 389.4,
+      "fn_pct": 8.31
+    }
+  },
+  "chao1_oscc": {
+    "OSCC_11": {
+      "obs_bac": 4976,
+      "f1": 1284,
+      "f2": 810,
+      "chao1_f0": 1017.7,
+      "fn_pct": 16.98
+    },
+    "OSCC_12": {
+      "obs_bac": 2688,
+      "f1": 968,
+      "f2": 481,
+      "chao1_f0": 974.0,
+      "fn_pct": 26.6
+    },
+    "OSCC_13_T": {
+      "obs_bac": 1215,
+      "f1": 753,
+      "f2": 136,
+      "chao1_f0": 2084.6,
+      "fn_pct": 63.18
+    },
+    "OSCC_14_T": {
+      "obs_bac": 1051,
+      "f1": 782,
+      "f2": 131,
+      "chao1_f0": 2334.1,
+      "fn_pct": 68.95
+    }
+  }
+}

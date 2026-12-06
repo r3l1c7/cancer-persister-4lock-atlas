@@ -1,0 +1,343 @@
+{
+  "targets": {
+    "1kb_Exact_Top0.1pct": {
+      "Pooled_Full_Aug50": {
+        "n_bins": 922454,
+        "n_pos": 1086,
+        "prevalence": 0.001177,
+        "auroc": 0.6527,
+        "auprc": 0.00499,
+        "fold_over_rand": 4.24,
+        "top01_lift": 24.87,
+        "top1_recall": 0.1059,
+        "null_max": 0.00217,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime1_Hardware_Traps": {
+        "n_bins": 102230,
+        "n_pos": 228,
+        "prevalence": 0.00223,
+        "auroc": 0.7598,
+        "auprc": 0.01629,
+        "fold_over_rand": 7.3,
+        "top01_lift": 35.17,
+        "top1_recall": 0.1491,
+        "null_max": 0.00381,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime2_Genic_Collisions": {
+        "n_bins": 361837,
+        "n_pos": 337,
+        "prevalence": 0.000931,
+        "auroc": 0.6044,
+        "auprc": 0.0014,
+        "fold_over_rand": 1.5,
+        "top01_lift": 2.97,
+        "top1_recall": 0.0178,
+        "null_max": 0.00125,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime2_top_gain": [
+        [
+          "dnase_x_drip",
+          200.0
+        ],
+        [
+          "n_poly15",
+          184.4
+        ],
+        [
+          "cpg_oe",
+          172.8
+        ],
+        [
+          "E094_H3K4me3",
+          168.1
+        ],
+        [
+          "repli_timing",
+          156.1
+        ],
+        [
+          "hp_polyAT_late_stress",
+          150.5
+        ],
+        [
+          "atdin_5kb",
+          145.7
+        ],
+        [
+          "exon_frac",
+          145.6
+        ],
+        [
+          "k4_5kb",
+          143.2
+        ],
+        [
+          "crowding_x_repli",
+          143.2
+        ]
+      ],
+      "Portable_CrossSpecies_26feat": {
+        "n_bins": 922454,
+        "n_pos": 1086,
+        "prevalence": 0.001177,
+        "auroc": 0.6363,
+        "auprc": 0.00511,
+        "fold_over_rand": 4.34,
+        "top01_lift": 28.56,
+        "top1_recall": 0.0902,
+        "null_max": 0.00137,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Portable_Regime2_Genic": {
+        "n_bins": 361837,
+        "n_pos": 337,
+        "prevalence": 0.000931,
+        "auroc": 0.5822,
+        "auprc": 0.00133,
+        "fold_over_rand": 1.43,
+        "top01_lift": 0.0,
+        "top1_recall": 0.0267,
+        "null_max": 0.00119,
+        "circ_shift_emp_p": 0.0066
+      }
+    },
+    "5kb_Smoothed_Top0.2pct": {
+      "Pooled_Full_Aug50": {
+        "n_bins": 922454,
+        "n_pos": 1379,
+        "prevalence": 0.001495,
+        "auroc": 0.7489,
+        "auprc": 0.02249,
+        "fold_over_rand": 15.05,
+        "top01_lift": 65.3,
+        "top1_recall": 0.1798,
+        "null_max": 0.00168,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime1_Hardware_Traps": {
+        "n_bins": 102230,
+        "n_pos": 243,
+        "prevalence": 0.002377,
+        "auroc": 0.7251,
+        "auprc": 0.01252,
+        "fold_over_rand": 5.27,
+        "top01_lift": 20.62,
+        "top1_recall": 0.1235,
+        "null_max": 0.00378,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime2_Genic_Collisions": {
+        "n_bins": 361837,
+        "n_pos": 632,
+        "prevalence": 0.001747,
+        "auroc": 0.7286,
+        "auprc": 0.02765,
+        "fold_over_rand": 15.83,
+        "top01_lift": 65.02,
+        "top1_recall": 0.1883,
+        "null_max": 0.00239,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Regime2_top_gain": [
+        [
+          "basal_crowding",
+          721.2
+        ],
+        [
+          "short_active_expr",
+          430.5
+        ],
+        [
+          "dnase_5kb",
+          275.4
+        ],
+        [
+          "atdin_5kb",
+          240.5
+        ],
+        [
+          "k4_5kb",
+          224.5
+        ],
+        [
+          "tes_2kb_expr",
+          209.4
+        ],
+        [
+          "hp_wt_lfc",
+          208.1
+        ],
+        [
+          "dist_tss",
+          200.8
+        ],
+        [
+          "hp_tss_surge",
+          196.2
+        ],
+        [
+          "log10_glen",
+          188.7
+        ]
+      ],
+      "Portable_CrossSpecies_26feat": {
+        "n_bins": 922454,
+        "n_pos": 1379,
+        "prevalence": 0.001495,
+        "auroc": 0.7225,
+        "auprc": 0.02261,
+        "fold_over_rand": 15.13,
+        "top01_lift": 58.77,
+        "top1_recall": 0.1719,
+        "null_max": 0.00166,
+        "circ_shift_emp_p": 0.0066
+      },
+      "Portable_Regime2_Genic": {
+        "n_bins": 361837,
+        "n_pos": 632,
+        "prevalence": 0.001747,
+        "auroc": 0.6934,
+        "auprc": 0.02962,
+        "fold_over_rand": 16.96,
+        "top01_lift": 66.61,
+        "top1_recall": 0.1867,
+        "null_max": 0.00234,
+        "circ_shift_emp_p": 0.0066
+      },
+      "regime2_clinical_loci": [
+        {
+          "gene": "TP53",
+          "chrom": "chr17",
+          "len_kb": 19.1,
+          "real5kb_global_pct": 92.3,
+          "real5kb_matched_pct": 93.1,
+          "pooled_global_pct": 50.3,
+          "regime2_global_pct": 50.1,
+          "regime2_matched_pct": 32.2
+        },
+        {
+          "gene": "SMAD4",
+          "chrom": "chr18",
+          "len_kb": 54.8,
+          "real5kb_global_pct": 98.7,
+          "real5kb_matched_pct": 99.1,
+          "pooled_global_pct": 73.7,
+          "regime2_global_pct": 90.8,
+          "regime2_matched_pct": 86.3
+        },
+        {
+          "gene": "CDH1",
+          "chrom": "chr16",
+          "len_kb": 98.3,
+          "real5kb_global_pct": 95.5,
+          "real5kb_matched_pct": 92.5,
+          "pooled_global_pct": 77.1,
+          "regime2_global_pct": 45.2,
+          "regime2_matched_pct": 26.3
+        },
+        {
+          "gene": "MALT1",
+          "chrom": "chr18",
+          "len_kb": 78.8,
+          "real5kb_global_pct": 96.6,
+          "real5kb_matched_pct": 95.6,
+          "pooled_global_pct": 60.7,
+          "regime2_global_pct": 68.6,
+          "regime2_matched_pct": 58.0
+        },
+        {
+          "gene": "WWOX",
+          "chrom": "chr16",
+          "len_kb": 1113.3,
+          "real5kb_global_pct": 97.4,
+          "real5kb_matched_pct": null,
+          "pooled_global_pct": 91.9,
+          "regime2_global_pct": 92.1,
+          "regime2_matched_pct": null
+        },
+        {
+          "gene": "MACROD2",
+          "chrom": "chr20",
+          "len_kb": 2057.7,
+          "real5kb_global_pct": 98.1,
+          "real5kb_matched_pct": null,
+          "pooled_global_pct": 99.7,
+          "regime2_global_pct": 91.5,
+          "regime2_matched_pct": null
+        },
+        {
+          "gene": "ATM",
+          "chrom": "chr11",
+          "len_kb": 146.3,
+          "real5kb_global_pct": 81.5,
+          "real5kb_matched_pct": 58.2,
+          "pooled_global_pct": 89.8,
+          "regime2_global_pct": 89.2,
+          "regime2_matched_pct": 94.6
+        },
+        {
+          "gene": "BRCA2",
+          "chrom": "chr13",
+          "len_kb": 84.2,
+          "real5kb_global_pct": 83.3,
+          "real5kb_matched_pct": 68.7,
+          "pooled_global_pct": 31.1,
+          "regime2_global_pct": 39.9,
+          "regime2_matched_pct": 16.9
+        },
+        {
+          "gene": "BIRC3",
+          "chrom": "chr11",
+          "len_kb": 22.0,
+          "real5kb_global_pct": 68.4,
+          "real5kb_matched_pct": 75.4,
+          "pooled_global_pct": 94.3,
+          "regime2_global_pct": 81.0,
+          "regime2_matched_pct": 83.0
+        },
+        {
+          "gene": "ERBB2",
+          "chrom": "chr17",
+          "len_kb": 28.7,
+          "real5kb_global_pct": 20.7,
+          "real5kb_matched_pct": 3.9,
+          "pooled_global_pct": 58.7,
+          "regime2_global_pct": 85.8,
+          "regime2_matched_pct": 72.6
+        }
+      ]
+    }
+  },
+  "portable_features": [
+    "gc_frac",
+    "cpg_oe",
+    "at_skew",
+    "gc_skew",
+    "repeat_frac",
+    "max_polyat",
+    "n_poly15",
+    "n_poly20",
+    "max_atdin",
+    "n_at12",
+    "n_g4p",
+    "n_g4m",
+    "n_nfkb",
+    "in_gene",
+    "log10_glen",
+    "exon_frac",
+    "dist_tss",
+    "ags_base_expr",
+    "basal_crowding",
+    "rel_gene_pos",
+    "dist_tes",
+    "short_active_expr",
+    "tss_2kb_expr",
+    "tes_2kb_expr",
+    "polyat_5kb",
+    "atdin_5kb"
+  ],
+  "runtime_sec": 152.5
+}
