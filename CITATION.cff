@@ -3,9 +3,9 @@ message: "This work is dedicated to the public domain (CC0-1.0). Attribution is 
 title: "Disruption of Phospholipid Acyl-Chain Pairing Order, Four-Peak Pancreatic Cancer Blood Diagnostics, Cross-Omic Microbiome Artifacts, and Statin-Response Vulnerabilities in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24878323
-version: "8.0"
-url: "https://zenodo.org/records/24878323"
+doi: 10.5281/zenodo.24918226
+version: "9.0"
+url: "https://zenodo.org/records/24918226"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 identifiers:
   - type: doi

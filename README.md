@@ -1,6 +1,6 @@
 # Membrane Lipid Order Collapse, Four-Peak Pancreatic Cancer Blood Diagnostics, Microbiome Detection Limits, and Statin-Escape Vulnerabilities in Human Cancer
 
-[![Zenodo v8.0 DOI](https://img.shields.io/badge/Zenodo%20v8.0-10.5281%2Fzenodo.24878323-blue)](https://doi.org/10.5281/zenodo.24878323)
+[![Zenodo v9.0 DOI](https://img.shields.io/badge/Zenodo%20v9.0-10.5281%2Fzenodo.24918226-blue)](https://doi.org/10.5281/zenodo.24918226)
 [![All Versions DOI](https://img.shields.io/badge/All%20Versions-10.5281%2Fzenodo.24730453-blue)](https://doi.org/10.5281/zenodo.24730453)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0%20Public%20Domain-lightgrey.svg)](LICENSE)
 
@@ -76,7 +76,7 @@ Across 25+ human surgical tissue and blood lipidomics cohorts, 15 human immunoth
 
 ---
 
-## Connected Cross-Cancer Archive (v1–v8.0 Continuity)
+## Connected Cross-Cancer Archive (v1–v9.0 Continuity)
 
 All earlier multi-omic datasets, positive intracellular-persister findings, and negative controls remain fully preserved and cross-linked in this repository:
 * **16-Cancer Metabolite & Sterol Atlas (`tables/`, `figures/`, `manuscript/`):** Sodiated `[M+Na]+ VLCFA-CE` neutral loss (`-368.3443 Da`, `CE 22:5/18:2` up 90.8×), `L-Serine` depletion → odd-chain `1-deoxyceramides` (`m/z 266.284`, up 215×), `fMet` (2.4–3.9×), `4-HPLA`, `ILA`, and polyamines with `0/12` peptidoglycan and `0/14` LPS despite `5/9` bacterial culture recovery.
