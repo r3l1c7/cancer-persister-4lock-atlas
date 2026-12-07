@@ -35,6 +35,12 @@ keywords:
   - BIRC3-MALT1
   - INVADEseq
   - single-cell-microbiome
+  - cell-wall-deficient-bacteria
+  - L-form-bacteria
+  - metatranscriptomics
+  - HLA-II-immunopeptidomics
+  - structural-ncRNA
+  - Metamycoplasma-salivarium
 authors:
   - alias: "r3l1c"
-date-released: "2026-12-05"
+date-released: "2026-12-06"
