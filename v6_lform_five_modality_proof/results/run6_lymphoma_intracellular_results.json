@@ -1,0 +1,5224 @@
+{
+  "run": "Run 6: Wall-Less & Obligate Intracellular Lymphoma Pathogen + Stereotyped IGHV & TLR9/Sterol Audit",
+  "zero_cosine_strict": true,
+  "index_calibration": {
+    "group_names": [
+      "Neoehrlichia_mikurensis",
+      "Coxiella_burnetii",
+      "Chlamydia_psittaci",
+      "Chlamydia_pneumoniae",
+      "Anaplasma_phagocytophilum",
+      "Ehrlichia_chaffeensis",
+      "Bartonella_henselae",
+      "Borrelia_spp",
+      "Helicobacter_spp"
+    ],
+    "raw_counts": {
+      "Neoehrlichia_mikurensis": {
+        "bp": 3336887,
+        "complex_unique_25mers": 1052251
+      },
+      "Coxiella_burnetii": {
+        "bp": 2032807,
+        "complex_unique_25mers": 1958288
+      },
+      "Chlamydia_psittaci": {
+        "bp": 1171660,
+        "complex_unique_25mers": 1155459
+      },
+      "Chlamydia_pneumoniae": {
+        "bp": 1230230,
+        "complex_unique_25mers": 1210885
+      },
+      "Anaplasma_phagocytophilum": {
+        "bp": 1471282,
+        "complex_unique_25mers": 1355573
+      },
+      "Ehrlichia_chaffeensis": {
+        "bp": 1176248,
+        "complex_unique_25mers": 1119997
+      },
+      "Bartonella_henselae": {
+        "bp": 1931047,
+        "complex_unique_25mers": 1803453
+      },
+      "Borrelia_spp": {
+        "bp": 2720364,
+        "complex_unique_25mers": 2093790
+      },
+      "Helicobacter_spp": {
+        "bp": 3338391,
+        "complex_unique_25mers": 3120395
+      }
+    },
+    "human_phix_masked_kmers": 770,
+    "commensal_kitome_masked_kmers": 3470,
+    "commensal_genomes_masked": 25,
+    "surviving_species_specific_kmers": 14844338,
+    "surviving_intra_pathogen_shared_kmers": 9160,
+    "total_indexed_kmers": 14853498,
+    "calibration": {
+      "Neoehrlichia_mikurensis": {
+        "surviving_unique_kmers": 1048437,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Coxiella_burnetii": {
+        "surviving_unique_kmers": 1956852,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Chlamydia_psittaci": {
+        "surviving_unique_kmers": 1149754,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Chlamydia_pneumoniae": {
+        "surviving_unique_kmers": 1205254,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Anaplasma_phagocytophilum": {
+        "surviving_unique_kmers": 1353250,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Ehrlichia_chaffeensis": {
+        "surviving_unique_kmers": 1116450,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Bartonella_henselae": {
+        "surviving_unique_kmers": 1802200,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      },
+      "Borrelia_spp": {
+        "surviving_unique_kmers": 2092731,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 99,
+        "recall_centersnp_100bp_k10": 99,
+        "median_kmer_hits_exact": 74
+      },
+      "Helicobacter_spp": {
+        "surviving_unique_kmers": 3119410,
+        "recall_exact_100bp_k10": 100,
+        "recall_1snp_100bp_k10": 100,
+        "recall_centersnp_100bp_k10": 100,
+        "median_kmer_hits_exact": 76
+      }
+    },
+    "negative_control_reads": 700,
+    "negative_control_fp_k10": 0,
+    "negative_control_fp_k3": 0,
+    "ighv_meta": {
+      "n_ighv_genes": 60,
+      "genes": [
+        "IGHV1-18",
+        "IGHV1-2",
+        "IGHV1-24",
+        "IGHV1-3",
+        "IGHV1-45",
+        "IGHV1-46",
+        "IGHV1-58",
+        "IGHV1-69",
+        "IGHV1-69-2",
+        "IGHV1-69D",
+        "IGHV1OR15-1",
+        "IGHV1OR15-9",
+        "IGHV1OR21-1",
+        "IGHV2-26",
+        "IGHV2-5",
+        "IGHV2-70",
+        "IGHV2-70D",
+        "IGHV2OR16-5",
+        "IGHV3-11",
+        "IGHV3-13",
+        "IGHV3-15",
+        "IGHV3-16",
+        "IGHV3-20",
+        "IGHV3-21",
+        "IGHV3-23",
+        "IGHV3-30",
+        "IGHV3-33",
+        "IGHV3-35",
+        "IGHV3-38",
+        "IGHV3-43",
+        "IGHV3-48",
+        "IGHV3-49",
+        "IGHV3-53",
+        "IGHV3-64",
+        "IGHV3-64D",
+        "IGHV3-66",
+        "IGHV3-7",
+        "IGHV3-72",
+        "IGHV3-73",
+        "IGHV3-74",
+        "IGHV3OR15-7",
+        "IGHV3OR16-10",
+        "IGHV3OR16-12",
+        "IGHV3OR16-13",
+        "IGHV3OR16-8",
+        "IGHV3OR16-9",
+        "IGHV4-28",
+        "IGHV4-31",
+        "IGHV4-34",
+        "IGHV4-39",
+        "IGHV4-4",
+        "IGHV4-59",
+        "IGHV4-61",
+        "IGHV4OR15-8",
+        "IGHV5-10-1",
+        "IGHV5-51",
+        "IGHV6-1",
+        "IGHV7-4-1",
+        "IGHV7-81",
+        "IGHV8-51-1"
+      ],
+      "total_unique_kmers": 12317,
+      "wenneras_2023_locked_genes": {
+        "IGHV1-2": 191,
+        "IGHV1-69": 53,
+        "IGHV3-15": 257,
+        "IGHV3-21": 208,
+        "IGHV3-23": 213,
+        "IGHV4-34": 173,
+        "IGHV1-8": 0,
+        "IGHV3-7": 157
+      }
+    },
+    "elapsed_sec": 123.2
+  },
+  "negative_control_hct116": {
+    "srr": "SRR26592433",
+    "description": "Sterile uninfected HCT116 total RNA-seq (GSE246616)",
+    "reads_scanned": 250000,
+    "raw_hits_total": 0,
+    "elapsed_sec": 6.0
+  },
+  "blast_rids": [
+    "HCJAC619014",
+    "HCJCG25S016",
+    "HCK5P86M014",
+    "HCK5TR4M014",
+    "HCK5VYJS014",
+    "HCK6HNDG014",
+    "HCK6RBBD014",
+    "HCK6M23C014",
+    "HCK7CR62014",
+    "HCK7VBGN014",
+    "HCK7J3D2014"
+  ],
+  "total_unique_candidates_blasted": 862,
+  "cohort_summary": {
+    "GSE145842_RiboZero_BNHL": {
+      "chemistry": "ribo_depleted_total_RNA",
+      "n_runs": 29,
+      "total_reads_scanned": 58000000,
+      "raw_candidate_reads": 225,
+      "blast_verified_target_reads": 0,
+      "blast_human_fp_reads": 0,
+      "blast_other_bacteria_reads": 121,
+      "verified_hits_by_genus": {},
+      "per_run_verified": []
+    },
+    "GSE159808_Nordic_MCL": {
+      "chemistry": "ribo_depleted_total_RNA",
+      "n_runs": 20,
+      "total_reads_scanned": 40000000,
+      "raw_candidate_reads": 200,
+      "blast_verified_target_reads": 36,
+      "blast_human_fp_reads": 0,
+      "blast_other_bacteria_reads": 57,
+      "verified_hits_by_genus": {
+        "rickettsia": 23,
+        "rickettsia_endosymbiont": 5,
+        "tisiphia_endosymbiont": 8
+      },
+      "per_run_verified": [
+        {
+          "srr": "SRR12868823",
+          "title": "MCL-6",
+          "reads": 2000000,
+          "hits": {
+            "rickettsia": 22,
+            "rickettsia_endosymbiont": 5,
+            "tisiphia_endosymbiont": 8
+          }
+        },
+        {
+          "srr": "SRR12868837",
+          "title": "Healthy-NBC12",
+          "reads": 2000000,
+          "hits": {
+            "rickettsia": 1
+          }
+        }
+      ]
+    },
+    "GSE216340_Ocular_MALT": {
+      "chemistry": "polyA_positive_screen_only",
+      "n_runs": 24,
+      "total_reads_scanned": 24000000,
+      "raw_candidate_reads": 339,
+      "blast_verified_target_reads": 0,
+      "blast_human_fp_reads": 0,
+      "blast_other_bacteria_reads": 95,
+      "verified_hits_by_genus": {},
+      "per_run_verified": []
+    },
+    "GSE227833_SMZL_5p_scRNA": {
+      "chemistry": "10x_5prime_polyA_positive_screen_only",
+      "n_runs": 8,
+      "total_reads_scanned": 8000000,
+      "raw_candidate_reads": 5,
+      "blast_verified_target_reads": 0,
+      "blast_human_fp_reads": 0,
+      "blast_other_bacteria_reads": 3,
+      "verified_hits_by_genus": {},
+      "per_run_verified": []
+    },
+    "GSE276421_Orbital_MALT": {
+      "chemistry": "polyA_positive_screen_only",
+      "n_runs": 13,
+      "total_reads_scanned": 26000000,
+      "raw_candidate_reads": 262,
+      "blast_verified_target_reads": 0,
+      "blast_human_fp_reads": 0,
+      "blast_other_bacteria_reads": 218,
+      "verified_hits_by_genus": {},
+      "per_run_verified": []
+    }
+  },
+  "ribo_depleted_poisson_95_upper_bounds": {
+    "GSE159808_Nordic_MCL": {
+      "tumor_runs": 14,
+      "tumor_reads": 28000000,
+      "control_runs": 6,
+      "control_reads": 12000000,
+      "verified_neoehrlichia_reads": 0,
+      "verified_coxiella_reads": 0,
+      "verified_chlamydia_reads": 0,
+      "pooled_tumor_95pct_poisson_upper_rpm_if_zero": 0.107,
+      "per_run_95pct_poisson_upper_rpm_if_zero": 1.4979
+    },
+    "GSE145842_RiboZero_BNHL": {
+      "tumor_runs": 23,
+      "tumor_reads": 46000000,
+      "control_runs": 6,
+      "control_reads": 12000000,
+      "verified_neoehrlichia_reads": 0,
+      "verified_coxiella_reads": 0,
+      "verified_chlamydia_reads": 0,
+      "pooled_tumor_95pct_poisson_upper_rpm_if_zero": 0.0651,
+      "per_run_95pct_poisson_upper_rpm_if_zero": 1.4979
+    }
+  },
+  "verified_target_hits": [
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "Rickettsia sibirica isolate UEruemqi_58 16S ribosomal RNA gene, partial sequence",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "MAG: Rickettsia endosymbiont of Ixodes persulcatus IA1 DNA, nearly complete genome",
+      "rid": "HCK6M23C014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "Uncultured Rickettsia sp. clone Ric.TE_KE.36 16S ribosomal RNA gene, partial sequence",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 96,
+      "evalue": 1.43568e-40,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 96,
+      "evalue": 1.43568e-40,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii S1-2 DNA, complete genome",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii NT5-2 DNA, complete genome",
+      "rid": "HCK7CR62014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "Candidatus Rickettsia tarasevichiae clone AVC67 16S ribosomal RNA gene, partial sequence",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "Rickettsia felis clone GxRaRi66 16S ribosomal RNA gene, partial sequence",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 97.03,
+      "aln_len": 101,
+      "evalue": 8.64059e-38,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "MAG: Rickettsia endosymbiont of Ixodes persulcatus IA1 DNA, nearly complete genome",
+      "rid": "HCK6HNDG014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "Rickettsia endosymbiont of Lasioglossum villosulum isolate 54739 genome assembly, chromosome: 1",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 98.99,
+      "aln_len": 99,
+      "evalue": 1.43568e-40,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii S1-2 DNA, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 70,
+      "evalue": 4.07736e-26,
+      "top_def": "Rickettsia sp. clone 118spc 23S ribosomal RNA gene, partial sequence",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 98.61,
+      "aln_len": 72,
+      "evalue": 1.46648e-25,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii S1-2 DNA, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 98.98,
+      "aln_len": 98,
+      "evalue": 5.16364e-40,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 99.0,
+      "aln_len": 100,
+      "evalue": 3.99174e-41,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "MAG: uncultured Rickettsiaceae bacterium isolate 015-DE-14.bin.c.28 genome assembly, chromosome: 1",
+      "rid": "HCK6M23C014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii S1-2 DNA, complete genome",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 99,
+      "evalue": 3.0858e-42,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii NV2-2 DNA, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 96,
+      "evalue": 1.43568e-40,
+      "top_def": "Rickettsia endosymbiont of Lasioglossum villosulum isolate 54739 genome assembly, chromosome: 1",
+      "rid": "HCK7VBGN014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "Rickettsia sp. rMd chromosome, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 99.0,
+      "aln_len": 100,
+      "evalue": 3.99174e-41,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii S1-2 DNA, complete genome",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 97.98,
+      "aln_len": 99,
+      "evalue": 2.40241e-38,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 98.89,
+      "aln_len": 90,
+      "evalue": 1.44588e-35,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 99.0,
+      "aln_len": 100,
+      "evalue": 1.43568e-40,
+      "top_def": "Uncultured Rickettsia sp. clone OTU88 16S ribosomal RNA gene, partial sequence",
+      "rid": "HCJCG25S016"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 98,
+      "evalue": 1.10985e-41,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii NT5-2 DNA, complete genome",
+      "rid": "HCK7CR62014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "MAG: Rickettsia conorii subsp. raoultii NT5-2 DNA, complete genome",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "rickettsia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 97,
+      "evalue": 3.99174e-41,
+      "top_def": "Rickettsia endosymbiont of Lasioglossum villosulum isolate 54739 genome assembly, chromosome: 1",
+      "rid": "HCK7J3D2014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868823",
+      "title": "MCL-6",
+      "tag": "tisiphia_endosymbiont",
+      "pident": 100.0,
+      "aln_len": 100,
+      "evalue": 8.57968e-43,
+      "top_def": "Candidatus Tisiphia endosymbiont of Micropterix aruncella isolate 54741 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    },
+    {
+      "cohort": "GSE159808_Nordic_MCL",
+      "srr": "SRR12868837",
+      "title": "Healthy-NBC12",
+      "tag": "rickettsia",
+      "pident": 96.84,
+      "aln_len": 95,
+      "evalue": 5.2003e-35,
+      "top_def": "MAG: uncultured Rickettsiales bacterium isolate 071-HK-01.bin.c.22 genome assembly, chromosome: 1",
+      "rid": "HCJAC619014"
+    }
+  ],
+  "gse159808_nordic_mcl_ighv": {
+    "n_mcl": 14,
+    "n_ctrl": 6,
+    "mcl_top1_median_pct": 47.59,
+    "ctrl_top1_median_pct": 20.5,
+    "mcl_wenneras_5_dominant_count": 4,
+    "per_sample": [
+      {
+        "srr": "SRR12868820",
+        "title": "MCL-1",
+        "is_mcl": true,
+        "ighv_total_reads": 300,
+        "top_ighv": "IGHV5-51",
+        "top_pct": 79.33,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV5-51",
+            238,
+            79.33
+          ],
+          [
+            "IGHV1OR15-1",
+            13,
+            4.33
+          ],
+          [
+            "IGHV4-39",
+            9,
+            3.0
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868821",
+        "title": "MCL-3",
+        "is_mcl": true,
+        "ighv_total_reads": 248,
+        "top_ighv": "IGHV3-30",
+        "top_pct": 53.63,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV3-30",
+            133,
+            53.63
+          ],
+          [
+            "IGHV3-7",
+            14,
+            5.65
+          ],
+          [
+            "IGHV1OR15-1",
+            13,
+            5.24
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868822",
+        "title": "MCL-5",
+        "is_mcl": true,
+        "ighv_total_reads": 311,
+        "top_ighv": "IGHV4-31",
+        "top_pct": 22.51,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV4-31",
+            70,
+            22.51
+          ],
+          [
+            "IGHV3-23",
+            49,
+            15.76
+          ],
+          [
+            "IGHV4-34",
+            31,
+            9.97
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868823",
+        "title": "MCL-6",
+        "is_mcl": true,
+        "ighv_total_reads": 597,
+        "top_ighv": "IGHV3-23",
+        "top_pct": 61.64,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-23",
+            368,
+            61.64
+          ],
+          [
+            "IGHV3-21",
+            41,
+            6.87
+          ],
+          [
+            "IGHV3-7",
+            15,
+            2.51
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868824",
+        "title": "MCL-7",
+        "is_mcl": true,
+        "ighv_total_reads": 1137,
+        "top_ighv": "IGHV1-3",
+        "top_pct": 24.89,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV1-3",
+            283,
+            24.89
+          ],
+          [
+            "IGHV3-23",
+            130,
+            11.43
+          ],
+          [
+            "IGHV3-15",
+            92,
+            8.09
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868825",
+        "title": "MCL-8",
+        "is_mcl": true,
+        "ighv_total_reads": 348,
+        "top_ighv": "IGHV4-34",
+        "top_pct": 34.77,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV4-34",
+            121,
+            34.77
+          ],
+          [
+            "IGHV3-7",
+            21,
+            6.03
+          ],
+          [
+            "IGHV3-53",
+            19,
+            5.46
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868826",
+        "title": "MCL-9",
+        "is_mcl": true,
+        "ighv_total_reads": 318,
+        "top_ighv": "IGHV3-21",
+        "top_pct": 82.39,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-21",
+            262,
+            82.39
+          ],
+          [
+            "IGHV3-23",
+            11,
+            3.46
+          ],
+          [
+            "IGHV1-24",
+            5,
+            1.57
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868827",
+        "title": "MCL-12",
+        "is_mcl": true,
+        "ighv_total_reads": 810,
+        "top_ighv": "IGHV3-23",
+        "top_pct": 10.74,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-23",
+            87,
+            10.74
+          ],
+          [
+            "IGHV3-7",
+            69,
+            8.52
+          ],
+          [
+            "IGHV2-70",
+            68,
+            8.4
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868828",
+        "title": "MCL-13",
+        "is_mcl": true,
+        "ighv_total_reads": 165,
+        "top_ighv": "IGHV4-39",
+        "top_pct": 66.67,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV4-39",
+            110,
+            66.67
+          ],
+          [
+            "IGHV4OR15-8",
+            8,
+            4.85
+          ],
+          [
+            "IGHV1-46",
+            6,
+            3.64
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868829",
+        "title": "MCL-14",
+        "is_mcl": true,
+        "ighv_total_reads": 687,
+        "top_ighv": "IGHV2-70",
+        "top_pct": 10.77,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV2-70",
+            74,
+            10.77
+          ],
+          [
+            "IGHV3-23",
+            59,
+            8.59
+          ],
+          [
+            "IGHV3-7",
+            44,
+            6.4
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868830",
+        "title": "MCL-15",
+        "is_mcl": true,
+        "ighv_total_reads": 462,
+        "top_ighv": "IGHV5-51",
+        "top_pct": 41.56,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV5-51",
+            192,
+            41.56
+          ],
+          [
+            "IGHV3-7",
+            43,
+            9.31
+          ],
+          [
+            "IGHV1-18",
+            23,
+            4.98
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868831",
+        "title": "MCL-18",
+        "is_mcl": true,
+        "ighv_total_reads": 149,
+        "top_ighv": "IGHV4-59",
+        "top_pct": 38.93,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV4-59",
+            58,
+            38.93
+          ],
+          [
+            "IGHV1-18",
+            10,
+            6.71
+          ],
+          [
+            "IGHV4-31",
+            9,
+            6.04
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868832",
+        "title": "MCL-19",
+        "is_mcl": true,
+        "ighv_total_reads": 230,
+        "top_ighv": "IGHV3-21",
+        "top_pct": 92.61,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-21",
+            213,
+            92.61
+          ],
+          [
+            "IGHV4-31",
+            5,
+            2.17
+          ],
+          [
+            "IGHV3-23",
+            4,
+            1.74
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868833",
+        "title": "MCL-20",
+        "is_mcl": true,
+        "ighv_total_reads": 488,
+        "top_ighv": "IGHV7-4-1",
+        "top_pct": 57.38,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV7-4-1",
+            280,
+            57.38
+          ],
+          [
+            "IGHV3-23",
+            35,
+            7.17
+          ],
+          [
+            "IGHV1-3",
+            19,
+            3.89
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868834",
+        "title": "Healthy-Reactve-LN1",
+        "is_mcl": false,
+        "ighv_total_reads": 89,
+        "top_ighv": "IGHV3-7",
+        "top_pct": 21.35,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV3-7",
+            19,
+            21.35
+          ],
+          [
+            "IGHV3-21",
+            12,
+            13.48
+          ],
+          [
+            "IGHV3-23",
+            12,
+            13.48
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868835",
+        "title": "Healthy-Reactve-LN2",
+        "is_mcl": false,
+        "ighv_total_reads": 275,
+        "top_ighv": "IGHV3-53",
+        "top_pct": 19.64,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV3-53",
+            54,
+            19.64
+          ],
+          [
+            "IGHV3-15",
+            31,
+            11.27
+          ],
+          [
+            "IGHV3-23",
+            24,
+            8.73
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868836",
+        "title": "Healthy-NBC11",
+        "is_mcl": false,
+        "ighv_total_reads": 392,
+        "top_ighv": "IGHV1-18",
+        "top_pct": 13.27,
+        "in_wenneras_5": false,
+        "top3": [
+          [
+            "IGHV1-18",
+            52,
+            13.27
+          ],
+          [
+            "IGHV3-23",
+            41,
+            10.46
+          ],
+          [
+            "IGHV3-30",
+            34,
+            8.67
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868837",
+        "title": "Healthy-NBC12",
+        "is_mcl": false,
+        "ighv_total_reads": 454,
+        "top_ighv": "IGHV3-23",
+        "top_pct": 13.88,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-23",
+            63,
+            13.88
+          ],
+          [
+            "IGHV3-7",
+            58,
+            12.78
+          ],
+          [
+            "IGHV3-21",
+            33,
+            7.27
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868838",
+        "title": "Healthy-NBC21",
+        "is_mcl": false,
+        "ighv_total_reads": 283,
+        "top_ighv": "IGHV3-23",
+        "top_pct": 22.26,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-23",
+            63,
+            22.26
+          ],
+          [
+            "IGHV3-7",
+            40,
+            14.13
+          ],
+          [
+            "IGHV1-18",
+            30,
+            10.6
+          ]
+        ]
+      },
+      {
+        "srr": "SRR12868839",
+        "title": "Healthy-NBC24",
+        "is_mcl": false,
+        "ighv_total_reads": 233,
+        "top_ighv": "IGHV3-23",
+        "top_pct": 21.46,
+        "in_wenneras_5": true,
+        "top3": [
+          [
+            "IGHV3-23",
+            50,
+            21.46
+          ],
+          [
+            "IGHV1-3",
+            34,
+            14.59
+          ],
+          [
+            "IGHV1-18",
+            22,
+            9.44
+          ]
+        ]
+      }
+    ]
+  },
+  "host_cohorts_ighv_tlr9_sterol": {
+    "wenneras_2023_locked_ighv": [
+      "IGHV1-2",
+      "IGHV1-69",
+      "IGHV3-15",
+      "IGHV3-21",
+      "IGHV3-23"
+    ],
+    "gse227833_smzl": {
+      "celltype_counts": {
+        "HD1_pbmc": {
+          "B_cells": 689,
+          "CD4": 4185,
+          "CD8": 1000,
+          "Myeloids": 3317,
+          "NK": 204,
+          "T_cells": 240,
+          "gdT_g9": 32,
+          "gdT_gnon9": 14
+        },
+        "HD2_spleen": {
+          "B_cells": 98,
+          "CD4": 725,
+          "CD8": 339,
+          "Myeloids": 7,
+          "NK": 18,
+          "T_cells": 47,
+          "gdT_g9": 4,
+          "gdT_gnon9": 18
+        },
+        "SMZL1_pbmc": {
+          "B_cells": 9377,
+          "CD4": 195,
+          "CD8": 128,
+          "Myeloids": 272,
+          "NK": 13,
+          "T_cells": 28,
+          "gdT_g9": 9,
+          "gdT_gnon9": 2
+        },
+        "SMZL1_spleen": {
+          "B_cells": 1805,
+          "CD4": 10,
+          "CD8": 8,
+          "Myeloids": 1,
+          "NK": 2,
+          "T_cells": 2,
+          "gdT_g9": 0,
+          "gdT_gnon9": 0
+        },
+        "SMZL2_pbmc": {
+          "B_cells": 6954,
+          "CD4": 279,
+          "CD8": 222,
+          "Myeloids": 69,
+          "NK": 37,
+          "T_cells": 27,
+          "gdT_g9": 2,
+          "gdT_gnon9": 0
+        },
+        "SMZL2_spleen": {
+          "B_cells": 2057,
+          "CD4": 24,
+          "CD8": 48,
+          "Myeloids": 1,
+          "NK": 1,
+          "T_cells": 7,
+          "gdT_g9": 1,
+          "gdT_gnon9": 2
+        },
+        "SMZL3_pbmc": {
+          "B_cells": 7972,
+          "CD4": 421,
+          "CD8": 119,
+          "Myeloids": 220,
+          "NK": 9,
+          "T_cells": 66,
+          "gdT_g9": 7,
+          "gdT_gnon9": 12
+        },
+        "SMZL3_spleen": {
+          "B_cells": 1064,
+          "CD4": 203,
+          "CD8": 23,
+          "Myeloids": 2,
+          "NK": 2,
+          "T_cells": 14,
+          "gdT_g9": 5,
+          "gdT_gnon9": 2
+        }
+      },
+      "bcr_clonotypes": {
+        "HD1_pbmc": {
+          "n_bcr_cells": 689,
+          "top5_ighv": [
+            [
+              "IGHV3-33",
+              62,
+              9.0
+            ],
+            [
+              "IGHV3-23",
+              54,
+              7.84
+            ],
+            [
+              "nan",
+              51,
+              7.4
+            ],
+            [
+              "IGHV4-59",
+              39,
+              5.66
+            ],
+            [
+              "IGHV3-48",
+              31,
+              4.5
+            ]
+          ],
+          "top_clonotype": "IGKV1-5_IGKJ1_IGKC",
+          "top_clonotype_pct": 1.02,
+          "wenneras_5gene_pct": 15.67,
+          "wenneras_breakdown": {
+            "IGHV1-2": 2.32,
+            "IGHV3-15": 2.9,
+            "IGHV3-21": 2.61,
+            "IGHV3-23": 7.84
+          }
+        },
+        "HD2_spleen": {
+          "n_bcr_cells": 98,
+          "top5_ighv": [
+            [
+              "IGHV3-21",
+              9,
+              9.18
+            ],
+            [
+              "IGHV3-23",
+              9,
+              9.18
+            ],
+            [
+              "IGHV1-69D",
+              7,
+              7.14
+            ],
+            [
+              "IGHV5-51",
+              6,
+              6.12
+            ],
+            [
+              "IGHV4-34",
+              6,
+              6.12
+            ]
+          ],
+          "top_clonotype": "IGHV5-51_IGHJ6_IGHM_IGKV1-5_IGKJ1_IGKC",
+          "top_clonotype_pct": 1.02,
+          "wenneras_5gene_pct": 26.53,
+          "wenneras_breakdown": {
+            "IGHV1-2": 4.08,
+            "IGHV1-69": 1.02,
+            "IGHV3-15": 3.06,
+            "IGHV3-21": 9.18,
+            "IGHV3-23": 9.18
+          }
+        },
+        "SMZL1_pbmc": {
+          "n_bcr_cells": 9377,
+          "top5_ighv": [
+            [
+              "IGHV4-4",
+              9223,
+              98.36
+            ],
+            [
+              "IGLV7-43",
+              81,
+              0.86
+            ],
+            [
+              "nan",
+              59,
+              0.63
+            ],
+            [
+              "IGHV3-23",
+              3,
+              0.03
+            ],
+            [
+              "IGHV3-21",
+              2,
+              0.02
+            ]
+          ],
+          "top_clonotype": "IGHV4-4_IGHD6-19_IGHJ3_IGHM_IGLV7-43_IGLJ3_IGLC2",
+          "top_clonotype_pct": 96.56,
+          "wenneras_5gene_pct": 0.06,
+          "wenneras_breakdown": {
+            "IGHV1-2": 0.01,
+            "IGHV3-21": 0.02,
+            "IGHV3-23": 0.03
+          }
+        },
+        "SMZL1_spleen": {
+          "n_bcr_cells": 1805,
+          "top5_ighv": [
+            [
+              "IGHV4-4",
+              1795,
+              99.45
+            ],
+            [
+              "IGLV7-43",
+              6,
+              0.33
+            ],
+            [
+              "IGHV3-66",
+              1,
+              0.06
+            ],
+            [
+              "IGHV4-61",
+              1,
+              0.06
+            ],
+            [
+              "IGHV4-34",
+              1,
+              0.06
+            ]
+          ],
+          "top_clonotype": "IGHV4-4_IGHJ3_IGHM_IGLV7-43_IGLJ3_IGLC2",
+          "top_clonotype_pct": 97.89,
+          "wenneras_5gene_pct": 0.0,
+          "wenneras_breakdown": {}
+        },
+        "SMZL2_pbmc": {
+          "n_bcr_cells": 6954,
+          "top5_ighv": [
+            [
+              "IGHV4-39",
+              5088,
+              73.17
+            ],
+            [
+              "IGKV4-1",
+              1770,
+              25.45
+            ],
+            [
+              "nan",
+              95,
+              1.37
+            ],
+            [
+              "IGHV5-51",
+              1,
+              0.01
+            ]
+          ],
+          "top_clonotype": "IGHV4-39_IGHJ5_IGHM_IGKV4-1_IGKJ4_IGKC",
+          "top_clonotype_pct": 70.77,
+          "wenneras_5gene_pct": 0.0,
+          "wenneras_breakdown": {}
+        },
+        "SMZL2_spleen": {
+          "n_bcr_cells": 2057,
+          "top5_ighv": [
+            [
+              "IGHV4-39",
+              2036,
+              98.98
+            ],
+            [
+              "IGKV4-1",
+              19,
+              0.92
+            ],
+            [
+              "IGHV3-23",
+              1,
+              0.05
+            ],
+            [
+              "IGHV3-7",
+              1,
+              0.05
+            ]
+          ],
+          "top_clonotype": "IGHV4-39_IGHJ5_IGHM_IGKV4-1_IGKJ4_IGKC",
+          "top_clonotype_pct": 98.01,
+          "wenneras_5gene_pct": 0.05,
+          "wenneras_breakdown": {
+            "IGHV3-23": 0.05
+          }
+        },
+        "SMZL3_pbmc": {
+          "n_bcr_cells": 7972,
+          "top5_ighv": [
+            [
+              "IGHV5-51",
+              7851,
+              98.48
+            ],
+            [
+              "nan",
+              61,
+              0.77
+            ],
+            [
+              "IGLV1-51",
+              49,
+              0.61
+            ],
+            [
+              "IGHV4-34",
+              4,
+              0.05
+            ],
+            [
+              "IGHV1-24",
+              1,
+              0.01
+            ]
+          ],
+          "top_clonotype": "IGHV5-51_IGHJ4_IGHM_IGLV1-51_IGLJ2_IGLC2",
+          "top_clonotype_pct": 98.02,
+          "wenneras_5gene_pct": 0.01,
+          "wenneras_breakdown": {
+            "IGHV3-23": 0.01
+          }
+        },
+        "SMZL3_spleen": {
+          "n_bcr_cells": 1064,
+          "top5_ighv": [
+            [
+              "IGHV5-51",
+              1042,
+              97.93
+            ],
+            [
+              "nan",
+              12,
+              1.13
+            ],
+            [
+              "IGLV1-51",
+              6,
+              0.56
+            ],
+            [
+              "IGHV4-59",
+              1,
+              0.09
+            ],
+            [
+              "IGHV3-7",
+              1,
+              0.09
+            ]
+          ],
+          "top_clonotype": "IGHV5-51_IGHJ4_IGHM_IGLV1-51_IGLJ2_IGLC2",
+          "top_clonotype_pct": 95.11,
+          "wenneras_5gene_pct": 0.0,
+          "wenneras_breakdown": {}
+        }
+      },
+      "gex_summary": {
+        "n_cells_matched": 33268,
+        "spleen_B_smzl_vs_hd": {
+          "n_a": 4926,
+          "n_b": 98,
+          "genes": {
+            "NOD1": {
+              "mean_a": 0.0325,
+              "mean_b": 0.1123,
+              "pct_pos_a": 3.21,
+              "pct_pos_b": 7.14,
+              "diff_mean": -0.0797,
+              "p": 0.0229236483112526
+            },
+            "NOD2": {
+              "mean_a": 0.0021,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.2,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0021,
+              "p": 0.6556145066685756
+            },
+            "TLR4": {
+              "mean_a": 0.0103,
+              "mean_b": 0.0104,
+              "pct_pos_a": 1.08,
+              "pct_pos_b": 1.02,
+              "diff_mean": -0.0001,
+              "p": 0.9597992664122764
+            },
+            "TLR2": {
+              "mean_a": 0.0089,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.93,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0089,
+              "p": 0.33669342779367706
+            },
+            "TLR9": {
+              "mean_a": 0.1482,
+              "mean_b": 0.0629,
+              "pct_pos_a": 13.09,
+              "pct_pos_b": 4.08,
+              "diff_mean": 0.0853,
+              "p": 0.011603810916575245
+            },
+            "TLR7": {
+              "mean_a": 0.0367,
+              "mean_b": 0.0,
+              "pct_pos_a": 3.67,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0367,
+              "p": 0.053359267373825826
+            },
+            "TMEM173": {
+              "mean_a": 0.0007,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.08,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0007,
+              "p": 0.7783578402863234
+            },
+            "MYD88": {
+              "mean_a": 0.1898,
+              "mean_b": 0.0973,
+              "pct_pos_a": 17.97,
+              "pct_pos_b": 7.14,
+              "diff_mean": 0.0925,
+              "p": 0.01036337355099952
+            },
+            "BIRC3": {
+              "mean_a": 1.0704,
+              "mean_b": 1.0381,
+              "pct_pos_a": 63.82,
+              "pct_pos_b": 58.16,
+              "diff_mean": 0.0323,
+              "p": 0.8094532396639035
+            },
+            "MALT1": {
+              "mean_a": 0.1006,
+              "mean_b": 0.15,
+              "pct_pos_a": 9.2,
+              "pct_pos_b": 10.2,
+              "diff_mean": -0.0494,
+              "p": 0.5885174581044399
+            },
+            "BCL10": {
+              "mean_a": 0.178,
+              "mean_b": 0.0676,
+              "pct_pos_a": 16.38,
+              "pct_pos_b": 4.08,
+              "diff_mean": 0.1104,
+              "p": 0.001940459858372806
+            },
+            "NFKB1": {
+              "mean_a": 0.0679,
+              "mean_b": 0.1735,
+              "pct_pos_a": 6.8,
+              "pct_pos_b": 13.27,
+              "diff_mean": -0.1056,
+              "p": 0.007402497259336564
+            },
+            "NFKB2": {
+              "mean_a": 0.2312,
+              "mean_b": 0.3445,
+              "pct_pos_a": 21.01,
+              "pct_pos_b": 22.45,
+              "diff_mean": -0.1132,
+              "p": 0.25783778327618767
+            },
+            "TNFAIP3": {
+              "mean_a": 0.2205,
+              "mean_b": 0.335,
+              "pct_pos_a": 18.35,
+              "pct_pos_b": 20.41,
+              "diff_mean": -0.1144,
+              "p": 0.273831413399385
+            },
+            "AICDA": {
+              "mean_a": 0.0007,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.06,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0007,
+              "p": 0.8076032139191951
+            },
+            "MYC": {
+              "mean_a": 0.8917,
+              "mean_b": 0.5607,
+              "pct_pos_a": 53.51,
+              "pct_pos_b": 35.71,
+              "diff_mean": 0.331,
+              "p": 0.0006065955877380689
+            },
+            "RRM2": {
+              "mean_a": 0.0046,
+              "mean_b": 0.0179,
+              "pct_pos_a": 0.41,
+              "pct_pos_b": 1.02,
+              "diff_mean": -0.0133,
+              "p": 0.34850762973744
+            },
+            "IL3RA": {
+              "mean_a": 0.001,
+              "mean_b": 0.0169,
+              "pct_pos_a": 0.1,
+              "pct_pos_b": 1.02,
+              "diff_mean": -0.016,
+              "p": 0.009050603179088361
+            },
+            "LILRA4": {
+              "mean_a": 0.714,
+              "mean_b": 0.0456,
+              "pct_pos_a": 47.67,
+              "pct_pos_b": 3.06,
+              "diff_mean": 0.6685,
+              "p": 2.3115017116810444e-16
+            },
+            "CLEC4C": {
+              "mean_a": 0.0016,
+              "mean_b": 0.0249,
+              "pct_pos_a": 0.16,
+              "pct_pos_b": 2.04,
+              "diff_mean": -0.0233,
+              "p": 3.536118350921877e-05
+            },
+            "IL10": {
+              "mean_a": 0.0033,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.3,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0033,
+              "p": 0.5846088310298234
+            },
+            "CD68": {
+              "mean_a": 0.1516,
+              "mean_b": 0.0273,
+              "pct_pos_a": 13.82,
+              "pct_pos_b": 2.04,
+              "diff_mean": 0.1243,
+              "p": 0.0009294453504565334
+            },
+            "CD163": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "LDLR": {
+              "mean_a": 0.0082,
+              "mean_b": 0.0329,
+              "pct_pos_a": 0.87,
+              "pct_pos_b": 2.04,
+              "diff_mean": -0.0247,
+              "p": 0.21795368819514715
+            },
+            "SCARB1": {
+              "mean_a": 0.0203,
+              "mean_b": 0.01,
+              "pct_pos_a": 2.01,
+              "pct_pos_b": 1.02,
+              "diff_mean": 0.0103,
+              "p": 0.4864509363556121
+            },
+            "NPC1": {
+              "mean_a": 0.0299,
+              "mean_b": 0.0133,
+              "pct_pos_a": 2.84,
+              "pct_pos_b": 1.02,
+              "diff_mean": 0.0166,
+              "p": 0.28495719738062375
+            },
+            "NPC2": {
+              "mean_a": 0.5955,
+              "mean_b": 0.5533,
+              "pct_pos_a": 47.1,
+              "pct_pos_b": 34.69,
+              "diff_mean": 0.0423,
+              "p": 0.5048807752386335
+            },
+            "SREBF2": {
+              "mean_a": 0.1537,
+              "mean_b": 0.2281,
+              "pct_pos_a": 14.68,
+              "pct_pos_b": 15.31,
+              "diff_mean": -0.0743,
+              "p": 0.5413080520877173
+            },
+            "HMGCR": {
+              "mean_a": 0.0392,
+              "mean_b": 0.0182,
+              "pct_pos_a": 3.84,
+              "pct_pos_b": 1.02,
+              "diff_mean": 0.0211,
+              "p": 0.15365217550162516
+            },
+            "FDPS": {
+              "mean_a": 0.2346,
+              "mean_b": 0.2784,
+              "pct_pos_a": 22.19,
+              "pct_pos_b": 17.35,
+              "diff_mean": -0.0439,
+              "p": 0.7205725187852001
+            },
+            "FDFT1": {
+              "mean_a": 0.5515,
+              "mean_b": 0.3994,
+              "pct_pos_a": 44.74,
+              "pct_pos_b": 25.51,
+              "diff_mean": 0.1521,
+              "p": 0.011791095548113022
+            },
+            "SQLE": {
+              "mean_a": 0.1616,
+              "mean_b": 0.0264,
+              "pct_pos_a": 14.88,
+              "pct_pos_b": 1.02,
+              "diff_mean": 0.1352,
+              "p": 0.00015168701172094037
+            },
+            "DHCR7": {
+              "mean_a": 0.0355,
+              "mean_b": 0.0108,
+              "pct_pos_a": 3.71,
+              "pct_pos_b": 1.02,
+              "diff_mean": 0.0247,
+              "p": 0.16219554243811052
+            },
+            "SOAT1": {
+              "mean_a": 0.0472,
+              "mean_b": 0.0395,
+              "pct_pos_a": 4.51,
+              "pct_pos_b": 3.06,
+              "diff_mean": 0.0076,
+              "p": 0.5165071532798641
+            },
+            "SPTSSB": {
+              "mean_a": 0.0002,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.02,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0002,
+              "p": 0.888969417905261
+            },
+            "LPCAT1": {
+              "mean_a": 0.0963,
+              "mean_b": 0.0833,
+              "pct_pos_a": 8.71,
+              "pct_pos_b": 6.12,
+              "diff_mean": 0.013,
+              "p": 0.4035320697382485
+            },
+            "GPX4": {
+              "mean_a": 0.9968,
+              "mean_b": 0.8704,
+              "pct_pos_a": 69.77,
+              "pct_pos_b": 50.0,
+              "diff_mean": 0.1265,
+              "p": 0.3145910555443424
+            },
+            "MS4A1": {
+              "mean_a": 2.5187,
+              "mean_b": 2.7708,
+              "pct_pos_a": 98.44,
+              "pct_pos_b": 94.9,
+              "diff_mean": -0.2521,
+              "p": 2.817006472702362e-06
+            },
+            "CD19": {
+              "mean_a": 1.0397,
+              "mean_b": 1.2508,
+              "pct_pos_a": 70.42,
+              "pct_pos_b": 66.33,
+              "diff_mean": -0.2111,
+              "p": 0.001156141737547539
+            }
+          }
+        },
+        "pbmc_B_smzl_vs_hd": {
+          "n_a": 24303,
+          "n_b": 0,
+          "genes": {
+            "NOD1": {
+              "mean_a": 0.0169,
+              "mean_b": NaN,
+              "pct_pos_a": 1.42,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "NOD2": {
+              "mean_a": 0.0052,
+              "mean_b": NaN,
+              "pct_pos_a": 0.44,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TLR4": {
+              "mean_a": 0.0016,
+              "mean_b": NaN,
+              "pct_pos_a": 0.14,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TLR2": {
+              "mean_a": 0.0048,
+              "mean_b": NaN,
+              "pct_pos_a": 0.39,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TLR9": {
+              "mean_a": 0.0536,
+              "mean_b": NaN,
+              "pct_pos_a": 4.6,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TLR7": {
+              "mean_a": 0.0242,
+              "mean_b": NaN,
+              "pct_pos_a": 2.07,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TMEM173": {
+              "mean_a": 0.002,
+              "mean_b": NaN,
+              "pct_pos_a": 0.17,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "MYD88": {
+              "mean_a": 0.0939,
+              "mean_b": NaN,
+              "pct_pos_a": 7.9,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "BIRC3": {
+              "mean_a": 0.4755,
+              "mean_b": NaN,
+              "pct_pos_a": 32.27,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "MALT1": {
+              "mean_a": 0.1442,
+              "mean_b": NaN,
+              "pct_pos_a": 11.45,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "BCL10": {
+              "mean_a": 0.3159,
+              "mean_b": NaN,
+              "pct_pos_a": 24.37,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "NFKB1": {
+              "mean_a": 0.0732,
+              "mean_b": NaN,
+              "pct_pos_a": 6.01,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "NFKB2": {
+              "mean_a": 0.1903,
+              "mean_b": NaN,
+              "pct_pos_a": 14.87,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "TNFAIP3": {
+              "mean_a": 0.1097,
+              "mean_b": NaN,
+              "pct_pos_a": 8.64,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "AICDA": {
+              "mean_a": 0.0002,
+              "mean_b": NaN,
+              "pct_pos_a": 0.02,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "MYC": {
+              "mean_a": 0.5678,
+              "mean_b": NaN,
+              "pct_pos_a": 35.57,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "RRM2": {
+              "mean_a": 0.0003,
+              "mean_b": NaN,
+              "pct_pos_a": 0.03,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "IL3RA": {
+              "mean_a": 0.003,
+              "mean_b": NaN,
+              "pct_pos_a": 0.24,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "LILRA4": {
+              "mean_a": 0.1463,
+              "mean_b": NaN,
+              "pct_pos_a": 11.04,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "CLEC4C": {
+              "mean_a": 0.0018,
+              "mean_b": NaN,
+              "pct_pos_a": 0.15,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "IL10": {
+              "mean_a": 0.0005,
+              "mean_b": NaN,
+              "pct_pos_a": 0.05,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "CD68": {
+              "mean_a": 0.0926,
+              "mean_b": NaN,
+              "pct_pos_a": 7.78,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "CD163": {
+              "mean_a": 0.0001,
+              "mean_b": NaN,
+              "pct_pos_a": 0.01,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "LDLR": {
+              "mean_a": 0.0081,
+              "mean_b": NaN,
+              "pct_pos_a": 0.72,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "SCARB1": {
+              "mean_a": 0.0135,
+              "mean_b": NaN,
+              "pct_pos_a": 1.2,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "NPC1": {
+              "mean_a": 0.0222,
+              "mean_b": NaN,
+              "pct_pos_a": 1.84,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "NPC2": {
+              "mean_a": 0.8526,
+              "mean_b": NaN,
+              "pct_pos_a": 55.45,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "SREBF2": {
+              "mean_a": 0.1828,
+              "mean_b": NaN,
+              "pct_pos_a": 14.5,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "HMGCR": {
+              "mean_a": 0.0423,
+              "mean_b": NaN,
+              "pct_pos_a": 3.55,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "FDPS": {
+              "mean_a": 0.1713,
+              "mean_b": NaN,
+              "pct_pos_a": 13.98,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "FDFT1": {
+              "mean_a": 0.4711,
+              "mean_b": NaN,
+              "pct_pos_a": 34.83,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "SQLE": {
+              "mean_a": 0.1221,
+              "mean_b": NaN,
+              "pct_pos_a": 9.88,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "DHCR7": {
+              "mean_a": 0.0269,
+              "mean_b": NaN,
+              "pct_pos_a": 2.23,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "SOAT1": {
+              "mean_a": 0.0423,
+              "mean_b": NaN,
+              "pct_pos_a": 3.5,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "SPTSSB": {
+              "mean_a": 0.0001,
+              "mean_b": NaN,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "LPCAT1": {
+              "mean_a": 0.0558,
+              "mean_b": NaN,
+              "pct_pos_a": 4.49,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "GPX4": {
+              "mean_a": 1.0943,
+              "mean_b": NaN,
+              "pct_pos_a": 67.16,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "MS4A1": {
+              "mean_a": 2.236,
+              "mean_b": NaN,
+              "pct_pos_a": 92.15,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            },
+            "CD19": {
+              "mean_a": 0.6563,
+              "mean_b": NaN,
+              "pct_pos_a": 43.56,
+              "pct_pos_b": NaN,
+              "diff_mean": NaN,
+              "p": NaN
+            }
+          }
+        },
+        "spleen_myeloid_smzl_vs_hd": {
+          "n_a": 4,
+          "n_b": 7,
+          "genes": {
+            "NOD1": {
+              "mean_a": 0.3181,
+              "mean_b": 0.0,
+              "pct_pos_a": 25.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.3181,
+              "p": 0.25683925795785656
+            },
+            "NOD2": {
+              "mean_a": 0.0,
+              "mean_b": 0.2305,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.2305,
+              "p": 0.5707503880581739
+            },
+            "TLR4": {
+              "mean_a": 0.7037,
+              "mean_b": 0.0,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.7037,
+              "p": 0.06845669882557134
+            },
+            "TLR2": {
+              "mean_a": 0.3197,
+              "mean_b": 0.4048,
+              "pct_pos_a": 25.0,
+              "pct_pos_b": 28.57,
+              "diff_mean": -0.085,
+              "p": 0.8100508950264579
+            },
+            "TLR9": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "TLR7": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "TMEM173": {
+              "mean_a": 0.316,
+              "mean_b": 0.0,
+              "pct_pos_a": 25.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.316,
+              "p": 0.25683925795785656
+            },
+            "MYD88": {
+              "mean_a": 0.6378,
+              "mean_b": 0.1962,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": 0.4416,
+              "p": 0.40020156146604347
+            },
+            "BIRC3": {
+              "mean_a": 1.0894,
+              "mean_b": 0.2517,
+              "pct_pos_a": 75.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": 0.8377,
+              "p": 0.1006695408561744
+            },
+            "MALT1": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "BCL10": {
+              "mean_a": 0.0,
+              "mean_b": 0.2086,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.2086,
+              "p": 0.5707503880581739
+            },
+            "NFKB1": {
+              "mean_a": 0.0,
+              "mean_b": 0.2305,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.2305,
+              "p": 0.5707503880581739
+            },
+            "NFKB2": {
+              "mean_a": 0.6341,
+              "mean_b": 0.2517,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": 0.3824,
+              "p": 0.40020156146604347
+            },
+            "TNFAIP3": {
+              "mean_a": 0.2525,
+              "mean_b": 2.0219,
+              "pct_pos_a": 25.0,
+              "pct_pos_b": 85.71,
+              "diff_mean": -1.7695,
+              "p": 0.03335994528868356
+            },
+            "AICDA": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "MYC": {
+              "mean_a": 0.9088,
+              "mean_b": 0.2086,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": 0.7002,
+              "p": 0.18617412643888498
+            },
+            "RRM2": {
+              "mean_a": 0.0,
+              "mean_b": 0.1924,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.1924,
+              "p": 0.5707503880581739
+            },
+            "IL3RA": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "LILRA4": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "CLEC4C": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "IL10": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "CD68": {
+              "mean_a": 2.5544,
+              "mean_b": 1.6342,
+              "pct_pos_a": 100.0,
+              "pct_pos_b": 71.43,
+              "diff_mean": 0.9202,
+              "p": 0.15543334455717792
+            },
+            "CD163": {
+              "mean_a": 0.7037,
+              "mean_b": 0.8399,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 42.86,
+              "diff_mean": -0.1362,
+              "p": 0.9179292256556592
+            },
+            "LDLR": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "SCARB1": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "NPC1": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "NPC2": {
+              "mean_a": 2.0632,
+              "mean_b": 1.7044,
+              "pct_pos_a": 100.0,
+              "pct_pos_b": 85.71,
+              "diff_mean": 0.3588,
+              "p": 0.7878787878787878
+            },
+            "SREBF2": {
+              "mean_a": 0.0,
+              "mean_b": 0.1505,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.1505,
+              "p": 0.5707503880581739
+            },
+            "HMGCR": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "FDPS": {
+              "mean_a": 0.0,
+              "mean_b": 0.3429,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 28.57,
+              "diff_mean": -0.3429,
+              "p": 0.32655780733082995
+            },
+            "FDFT1": {
+              "mean_a": 0.5685,
+              "mean_b": 0.1505,
+              "pct_pos_a": 50.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": 0.418,
+              "p": 0.2794206663336726
+            },
+            "SQLE": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "DHCR7": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "SOAT1": {
+              "mean_a": 0.0,
+              "mean_b": 0.1924,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 14.29,
+              "diff_mean": -0.1924,
+              "p": 0.5707503880581739
+            },
+            "SPTSSB": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "LPCAT1": {
+              "mean_a": 0.3181,
+              "mean_b": 0.0,
+              "pct_pos_a": 25.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.3181,
+              "p": 0.25683925795785656
+            },
+            "GPX4": {
+              "mean_a": 1.5115,
+              "mean_b": 2.0213,
+              "pct_pos_a": 75.0,
+              "pct_pos_b": 100.0,
+              "diff_mean": -0.5097,
+              "p": 0.7878787878787878
+            },
+            "MS4A1": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            },
+            "CD19": {
+              "mean_a": 0.0,
+              "mean_b": 0.0,
+              "pct_pos_a": 0.0,
+              "pct_pos_b": 0.0,
+              "diff_mean": 0.0,
+              "p": 1.0
+            }
+          }
+        },
+        "per_patient_spleen_B_means": {
+          "SMZL1": {
+            "TLR9": 0.1073,
+            "NOD1": 0.0398,
+            "TLR4": 0.0231,
+            "BIRC3": 0.9361,
+            "MALT1": 0.0727,
+            "NFKB2": 0.3146,
+            "IL10": 0.0068,
+            "LDLR": 0.0206,
+            "FDFT1": 0.4608,
+            "DHCR7": 0.0676,
+            "LPCAT1": 0.0433,
+            "GPX4": 1.1035
+          },
+          "SMZL2": {
+            "TLR9": 0.0769,
+            "NOD1": 0.032,
+            "TLR4": 0.0024,
+            "BIRC3": 1.5429,
+            "MALT1": 0.0579,
+            "NFKB2": 0.2454,
+            "IL10": 0.0006,
+            "LDLR": 0.001,
+            "FDFT1": 0.5633,
+            "DHCR7": 0.02,
+            "LPCAT1": 0.1497,
+            "GPX4": 0.9924
+          },
+          "SMZL3": {
+            "TLR9": 0.3554,
+            "NOD1": 0.0212,
+            "TLR4": 0.0039,
+            "BIRC3": 0.3848,
+            "MALT1": 0.2305,
+            "NFKB2": 0.0623,
+            "IL10": 0.0028,
+            "LDLR": 0.0011,
+            "FDFT1": 0.6826,
+            "DHCR7": 0.0111,
+            "LPCAT1": 0.0829,
+            "GPX4": 0.8244
+          },
+          "HD2": {
+            "TLR9": 0.0629,
+            "NOD1": 0.1123,
+            "TLR4": 0.0104,
+            "BIRC3": 1.0381,
+            "MALT1": 0.15,
+            "NFKB2": 0.3445,
+            "IL10": 0.0,
+            "LDLR": 0.0329,
+            "FDFT1": 0.3994,
+            "DHCR7": 0.0108,
+            "LPCAT1": 0.0833,
+            "GPX4": 0.8704
+          }
+        },
+        "per_patient_spleen_B_detailed": {
+          "SMZL1": {
+            "TLR9": {
+              "mean": 0.1073,
+              "pct_pos": 12.3
+            },
+            "NOD1": {
+              "mean": 0.0398,
+              "pct_pos": 4.4
+            },
+            "TLR4": {
+              "mean": 0.0231,
+              "pct_pos": 2.5
+            },
+            "BIRC3": {
+              "mean": 0.9361,
+              "pct_pos": 63.9
+            },
+            "MALT1": {
+              "mean": 0.0727,
+              "pct_pos": 8.4
+            },
+            "LILRA4": {
+              "mean": 0.748,
+              "pct_pos": 54.0
+            },
+            "IL3RA": {
+              "mean": 0.0026,
+              "pct_pos": 0.3
+            },
+            "SQLE": {
+              "mean": 0.2955,
+              "pct_pos": 28.1
+            },
+            "FDFT1": {
+              "mean": 0.4608,
+              "pct_pos": 43.8
+            },
+            "DHCR7": {
+              "mean": 0.0676,
+              "pct_pos": 7.6
+            },
+            "LDLR": {
+              "mean": 0.0206,
+              "pct_pos": 2.2
+            },
+            "LPCAT1": {
+              "mean": 0.0433,
+              "pct_pos": 5.2
+            },
+            "GPX4": {
+              "mean": 1.1035,
+              "pct_pos": 79.2
+            }
+          },
+          "SMZL2": {
+            "TLR9": {
+              "mean": 0.0769,
+              "pct_pos": 6.6
+            },
+            "NOD1": {
+              "mean": 0.032,
+              "pct_pos": 2.8
+            },
+            "TLR4": {
+              "mean": 0.0024,
+              "pct_pos": 0.2
+            },
+            "BIRC3": {
+              "mean": 1.5429,
+              "pct_pos": 82.4
+            },
+            "MALT1": {
+              "mean": 0.0579,
+              "pct_pos": 5.1
+            },
+            "LILRA4": {
+              "mean": 1.0374,
+              "pct_pos": 65.7
+            },
+            "IL3RA": {
+              "mean": 0.0,
+              "pct_pos": 0.0
+            },
+            "SQLE": {
+              "mean": 0.0798,
+              "pct_pos": 7.0
+            },
+            "FDFT1": {
+              "mean": 0.5633,
+              "pct_pos": 43.8
+            },
+            "DHCR7": {
+              "mean": 0.02,
+              "pct_pos": 1.8
+            },
+            "LDLR": {
+              "mean": 0.001,
+              "pct_pos": 0.1
+            },
+            "LPCAT1": {
+              "mean": 0.1497,
+              "pct_pos": 12.9
+            },
+            "GPX4": {
+              "mean": 0.9924,
+              "pct_pos": 68.2
+            }
+          },
+          "SMZL3": {
+            "TLR9": {
+              "mean": 0.3554,
+              "pct_pos": 27.0
+            },
+            "NOD1": {
+              "mean": 0.0212,
+              "pct_pos": 1.9
+            },
+            "TLR4": {
+              "mean": 0.0039,
+              "pct_pos": 0.3
+            },
+            "BIRC3": {
+              "mean": 0.3848,
+              "pct_pos": 27.7
+            },
+            "MALT1": {
+              "mean": 0.2305,
+              "pct_pos": 18.5
+            },
+            "LILRA4": {
+              "mean": 0.0312,
+              "pct_pos": 2.1
+            },
+            "IL3RA": {
+              "mean": 0.0,
+              "pct_pos": 0.0
+            },
+            "SQLE": {
+              "mean": 0.0925,
+              "pct_pos": 7.7
+            },
+            "FDFT1": {
+              "mean": 0.6826,
+              "pct_pos": 48.3
+            },
+            "DHCR7": {
+              "mean": 0.0111,
+              "pct_pos": 0.9
+            },
+            "LDLR": {
+              "mean": 0.0011,
+              "pct_pos": 0.1
+            },
+            "LPCAT1": {
+              "mean": 0.0829,
+              "pct_pos": 6.7
+            },
+            "GPX4": {
+              "mean": 0.8244,
+              "pct_pos": 56.8
+            }
+          },
+          "HD2": {
+            "TLR9": {
+              "mean": 0.0629,
+              "pct_pos": 4.1
+            },
+            "NOD1": {
+              "mean": 0.1123,
+              "pct_pos": 7.1
+            },
+            "TLR4": {
+              "mean": 0.0104,
+              "pct_pos": 1.0
+            },
+            "BIRC3": {
+              "mean": 1.0381,
+              "pct_pos": 58.2
+            },
+            "MALT1": {
+              "mean": 0.15,
+              "pct_pos": 10.2
+            },
+            "LILRA4": {
+              "mean": 0.0456,
+              "pct_pos": 3.1
+            },
+            "IL3RA": {
+              "mean": 0.0169,
+              "pct_pos": 1.0
+            },
+            "SQLE": {
+              "mean": 0.0264,
+              "pct_pos": 1.0
+            },
+            "FDFT1": {
+              "mean": 0.3994,
+              "pct_pos": 25.5
+            },
+            "DHCR7": {
+              "mean": 0.0108,
+              "pct_pos": 1.0
+            },
+            "LDLR": {
+              "mean": 0.0329,
+              "pct_pos": 2.0
+            },
+            "LPCAT1": {
+              "mean": 0.0833,
+              "pct_pos": 6.1
+            },
+            "GPX4": {
+              "mean": 0.8704,
+              "pct_pos": 50.0
+            }
+          }
+        },
+        "gdt_fraction_of_T": {
+          "HD2_spleen": {
+            "gdT": 22,
+            "total_T": 1133,
+            "gdT_pct_of_T": 1.94
+          },
+          "SMZL1_pbmc": {
+            "gdT": 11,
+            "total_T": 362,
+            "gdT_pct_of_T": 3.04
+          },
+          "SMZL1_spleen": {
+            "gdT": 0,
+            "total_T": 20,
+            "gdT_pct_of_T": 0.0
+          },
+          "SMZL2_pbmc": {
+            "gdT": 2,
+            "total_T": 530,
+            "gdT_pct_of_T": 0.38
+          },
+          "SMZL2_spleen": {
+            "gdT": 3,
+            "total_T": 82,
+            "gdT_pct_of_T": 3.66
+          },
+          "SMZL3_pbmc": {
+            "gdT": 19,
+            "total_T": 625,
+            "gdT_pct_of_T": 3.04
+          },
+          "SMZL3_spleen": {
+            "gdT": 7,
+            "total_T": 247,
+            "gdT_pct_of_T": 2.83
+          }
+        }
+      }
+    },
+    "gse216340_ocular_malt": {
+      "n_em_malt": 17,
+      "n_db_dlbcl": 3,
+      "n_lp_reactive": 6,
+      "n_oi_inflam": 4,
+      "n_ighv_genes_quantified": 111,
+      "malt_dominant_ighv": [
+        {
+          "sample": "EM_22_02",
+          "subtype": "MALT",
+          "top_ighv": "IGHV1-24",
+          "top_pct": 13.29,
+          "total_ighv_cpm": 1061.7,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_03",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-7",
+          "top_pct": 68.92,
+          "total_ighv_cpm": 623.7,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_04",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-11",
+          "top_pct": 48.78,
+          "total_ighv_cpm": 166.7,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_05",
+          "subtype": "MALT",
+          "top_ighv": "IGHV5-78",
+          "top_pct": 57.36,
+          "total_ighv_cpm": 18.6,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_07",
+          "subtype": "MALT",
+          "top_ighv": "IGHV4-59",
+          "top_pct": 97.07,
+          "total_ighv_cpm": 5852.2,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_09",
+          "subtype": "MALT",
+          "top_ighv": "IGHV1-46",
+          "top_pct": 68.73,
+          "total_ighv_cpm": 596.8,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_11",
+          "subtype": "MALT",
+          "top_ighv": "IGHV5-78",
+          "top_pct": 21.33,
+          "total_ighv_cpm": 92.8,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_12",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-33",
+          "top_pct": 88.25,
+          "total_ighv_cpm": 918.3,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_13",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-21",
+          "top_pct": 95.53,
+          "total_ighv_cpm": 2116.1,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "EM_22_14",
+          "subtype": "MALT",
+          "top_ighv": "IGHV4-34",
+          "top_pct": 74.35,
+          "total_ighv_cpm": 482.6,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_15",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 17.17,
+          "total_ighv_cpm": 59.0,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "EM_22_16",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-21",
+          "top_pct": 81.55,
+          "total_ighv_cpm": 760.8,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "EM_22_17",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-15",
+          "top_pct": 36.12,
+          "total_ighv_cpm": 405.3,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "EM_22_18",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-43",
+          "top_pct": 86.4,
+          "total_ighv_cpm": 1314.8,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_19",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-49",
+          "top_pct": 41.08,
+          "total_ighv_cpm": 221.0,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "EM_22_20",
+          "subtype": "MALT",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 72.43,
+          "total_ighv_cpm": 1953.5,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "EM_22_21",
+          "subtype": "MALT",
+          "top_ighv": "IGHV1-46",
+          "top_pct": 98.64,
+          "total_ighv_cpm": 3328.7,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DB_22_02",
+          "subtype": "DLBCL",
+          "top_ighv": "IGHV3-15",
+          "top_pct": 97.62,
+          "total_ighv_cpm": 323.5,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "DB_22_03",
+          "subtype": "DLBCL",
+          "top_ighv": "IGHV4-59",
+          "top_pct": 82.63,
+          "total_ighv_cpm": 57.3,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DB_22_04",
+          "subtype": "DLBCL",
+          "top_ighv": "IGHV4-34",
+          "top_pct": 43.88,
+          "total_ighv_cpm": 212.8,
+          "in_wenneras_5": false
+        }
+      ],
+      "malt_wenneras_5_dominant_count": 5,
+      "ctrl_top1_ighv_median_pct": 13.12,
+      "malt_top1_ighv_median_pct": 68.92,
+      "malt_vs_all_ctrl_log2cpm": {
+        "AICDA": {
+          "mean_a": 2.3658,
+          "mean_b": 3.3054,
+          "median_a": 1.6177,
+          "median_b": 4.2428,
+          "diff_mean": -0.9396,
+          "p": 0.4665891952838639
+        },
+        "BCL10": {
+          "mean_a": 5.2807,
+          "mean_b": 4.6049,
+          "median_a": 5.3288,
+          "median_b": 4.6602,
+          "diff_mean": 0.6758,
+          "p": 0.04200298197004258
+        },
+        "BIRC3": {
+          "mean_a": 7.7769,
+          "mean_b": 7.1727,
+          "median_a": 7.8874,
+          "median_b": 7.5579,
+          "diff_mean": 0.6042,
+          "p": 0.3033397977721557
+        },
+        "CD163": {
+          "mean_a": 2.8832,
+          "mean_b": 5.0031,
+          "median_a": 2.8499,
+          "median_b": 5.4328,
+          "diff_mean": -2.12,
+          "p": 0.0028129335881158213
+        },
+        "CD68": {
+          "mean_a": 0.1065,
+          "mean_b": 0.0801,
+          "median_a": 0.0,
+          "median_b": 0.0372,
+          "diff_mean": 0.0264,
+          "p": 0.8286525519032762
+        },
+        "CGAS": {
+          "mean_a": 4.8048,
+          "mean_b": 4.4507,
+          "median_a": 4.8169,
+          "median_b": 4.6035,
+          "diff_mean": 0.3541,
+          "p": 0.08323213264168458
+        },
+        "CLEC4C": {
+          "mean_a": 0.8016,
+          "mean_b": 0.9414,
+          "median_a": 0.6568,
+          "median_b": 0.6586,
+          "diff_mean": -0.1398,
+          "p": 0.8211380598838613
+        },
+        "DHCR7": {
+          "mean_a": 3.5329,
+          "mean_b": 3.7826,
+          "median_a": 3.6911,
+          "median_b": 3.8738,
+          "diff_mean": -0.2497,
+          "p": 0.11374004541200786
+        },
+        "FDFT1": {
+          "mean_a": 6.3326,
+          "mean_b": 6.1796,
+          "median_a": 6.3886,
+          "median_b": 6.1831,
+          "diff_mean": 0.153,
+          "p": 0.20042349914255297
+        },
+        "FDPS": {
+          "mean_a": 4.7679,
+          "mean_b": 4.7722,
+          "median_a": 4.8158,
+          "median_b": 4.8129,
+          "diff_mean": -0.0043,
+          "p": 1.0
+        },
+        "GPX4": {
+          "mean_a": 8.0645,
+          "mean_b": 8.2729,
+          "median_a": 7.9945,
+          "median_b": 8.3451,
+          "diff_mean": -0.2085,
+          "p": 0.2380293908461294
+        },
+        "HMGCR": {
+          "mean_a": 4.4381,
+          "mean_b": 4.2765,
+          "median_a": 4.3308,
+          "median_b": 4.5103,
+          "diff_mean": 0.1616,
+          "p": 0.3795808914251254
+        },
+        "IL10": {
+          "mean_a": 0.8576,
+          "mean_b": 0.6475,
+          "median_a": 0.7373,
+          "median_b": 0.6817,
+          "diff_mean": 0.2101,
+          "p": 0.49656220790745753
+        },
+        "IL3RA": {
+          "mean_a": 4.1384,
+          "mean_b": 4.9947,
+          "median_a": 4.0286,
+          "median_b": 4.8735,
+          "diff_mean": -0.8563,
+          "p": 0.006211063309669213
+        },
+        "LDLR": {
+          "mean_a": 2.5936,
+          "mean_b": 3.6977,
+          "median_a": 2.3675,
+          "median_b": 3.2718,
+          "diff_mean": -1.1041,
+          "p": 0.022339883486320666
+        },
+        "LILRA4": {
+          "mean_a": 1.6762,
+          "mean_b": 2.6221,
+          "median_a": 1.7988,
+          "median_b": 2.6944,
+          "diff_mean": -0.9459,
+          "p": 0.0077789319009303505
+        },
+        "LPCAT1": {
+          "mean_a": 7.0617,
+          "mean_b": 6.5888,
+          "median_a": 7.0935,
+          "median_b": 6.7375,
+          "diff_mean": 0.4729,
+          "p": 0.05322741328150347
+        },
+        "MALT1": {
+          "mean_a": 6.4174,
+          "mean_b": 5.9007,
+          "median_a": 6.4013,
+          "median_b": 5.9277,
+          "diff_mean": 0.5167,
+          "p": 0.0925643622742617
+        },
+        "MYC": {
+          "mean_a": 5.2038,
+          "mean_b": 6.0867,
+          "median_a": 5.4909,
+          "median_b": 5.9926,
+          "diff_mean": -0.883,
+          "p": 0.04200298197004258
+        },
+        "MYD88": {
+          "mean_a": 6.0834,
+          "mean_b": 5.7735,
+          "median_a": 6.2397,
+          "median_b": 5.8165,
+          "diff_mean": 0.3099,
+          "p": 0.21864607217274712
+        },
+        "NFKB1": {
+          "mean_a": 6.2656,
+          "mean_b": 6.0569,
+          "median_a": 6.3249,
+          "median_b": 6.1606,
+          "diff_mean": 0.2087,
+          "p": 0.436421946107136
+        },
+        "NFKB2": {
+          "mean_a": 7.054,
+          "mean_b": 7.01,
+          "median_a": 7.1572,
+          "median_b": 7.0471,
+          "diff_mean": 0.044,
+          "p": 0.979971353786402
+        },
+        "NOD1": {
+          "mean_a": 3.6577,
+          "mean_b": 3.6673,
+          "median_a": 3.9731,
+          "median_b": 3.8866,
+          "diff_mean": -0.0096,
+          "p": 0.49787935977642617
+        },
+        "NOD2": {
+          "mean_a": 2.9067,
+          "mean_b": 3.1688,
+          "median_a": 2.9025,
+          "median_b": 3.4535,
+          "diff_mean": -0.2621,
+          "p": 0.1385574118261267
+        },
+        "NPC1": {
+          "mean_a": 4.4857,
+          "mean_b": 4.5121,
+          "median_a": 4.7021,
+          "median_b": 4.7269,
+          "diff_mean": -0.0264,
+          "p": 0.979971353786402
+        },
+        "NPC2": {
+          "mean_a": 7.3057,
+          "mean_b": 7.5245,
+          "median_a": 7.341,
+          "median_b": 7.6861,
+          "diff_mean": -0.2188,
+          "p": 0.047336055102535496
+        },
+        "RRM2": {
+          "mean_a": 4.1084,
+          "mean_b": 4.7263,
+          "median_a": 4.0102,
+          "median_b": 5.322,
+          "diff_mean": -0.6179,
+          "p": 0.0668543360307648
+        },
+        "SCARB1": {
+          "mean_a": 5.2802,
+          "mean_b": 5.9009,
+          "median_a": 5.3237,
+          "median_b": 5.9404,
+          "diff_mean": -0.6207,
+          "p": 0.012941415382236721
+        },
+        "SOAT1": {
+          "mean_a": 5.2701,
+          "mean_b": 5.2768,
+          "median_a": 5.218,
+          "median_b": 5.2962,
+          "diff_mean": -0.0067,
+          "p": 0.7824305201097079
+        },
+        "SPTSSB": {
+          "mean_a": 0.3532,
+          "mean_b": 0.8168,
+          "median_a": 0.2952,
+          "median_b": 0.6043,
+          "diff_mean": -0.4636,
+          "p": 0.09156853414126516
+        },
+        "SQLE": {
+          "mean_a": 4.1956,
+          "mean_b": 4.0065,
+          "median_a": 4.0854,
+          "median_b": 4.265,
+          "diff_mean": 0.189,
+          "p": 0.7441499629564898
+        },
+        "SREBF2": {
+          "mean_a": 6.8632,
+          "mean_b": 6.8453,
+          "median_a": 6.8767,
+          "median_b": 6.8697,
+          "diff_mean": 0.0179,
+          "p": 0.979971353786402
+        },
+        "TCF4": {
+          "mean_a": 7.653,
+          "mean_b": 6.6319,
+          "median_a": 7.5905,
+          "median_b": 6.5425,
+          "diff_mean": 1.0211,
+          "p": 0.0017004523772014813
+        },
+        "TLR2": {
+          "mean_a": 2.8097,
+          "mean_b": 3.4535,
+          "median_a": 2.8304,
+          "median_b": 3.373,
+          "diff_mean": -0.6439,
+          "p": 0.0925643622742617
+        },
+        "TLR4": {
+          "mean_a": 4.8045,
+          "mean_b": 4.9,
+          "median_a": 4.5561,
+          "median_b": 4.9034,
+          "diff_mean": -0.0955,
+          "p": 0.7064914510409575
+        },
+        "TLR7": {
+          "mean_a": 3.735,
+          "mean_b": 3.4533,
+          "median_a": 3.9307,
+          "median_b": 3.6165,
+          "diff_mean": 0.2817,
+          "p": 0.7441499629564898
+        },
+        "TLR9": {
+          "mean_a": 0.1482,
+          "mean_b": 0.1408,
+          "median_a": 0.0797,
+          "median_b": 0.0869,
+          "diff_mean": 0.0074,
+          "p": 0.7725363847014781
+        },
+        "TMEM173": {
+          "mean_a": 5.3977,
+          "mean_b": 6.2115,
+          "median_a": 5.4988,
+          "median_b": 6.2143,
+          "diff_mean": -0.8138,
+          "p": 0.005325838469837482
+        },
+        "TNFAIP3": {
+          "mean_a": 6.647,
+          "mean_b": 6.6799,
+          "median_a": 6.6139,
+          "median_b": 6.5977,
+          "diff_mean": -0.0328,
+          "p": 0.9399645113416611
+        }
+      },
+      "malt_vs_oi_log2cpm": {
+        "AICDA": {
+          "mean_a": 2.3658,
+          "mean_b": 3.1489,
+          "median_a": 1.6177,
+          "median_b": 3.5319,
+          "diff_mean": -0.783,
+          "p": 0.574436090225564
+        },
+        "BCL10": {
+          "mean_a": 5.2807,
+          "mean_b": 4.2585,
+          "median_a": 5.3288,
+          "median_b": 4.5082,
+          "diff_mean": 1.0222,
+          "p": 0.04043441938178781
+        },
+        "BIRC3": {
+          "mean_a": 7.7769,
+          "mean_b": 6.4122,
+          "median_a": 7.8874,
+          "median_b": 7.0747,
+          "diff_mean": 1.3647,
+          "p": 0.17176274018379284
+        },
+        "CD163": {
+          "mean_a": 2.8832,
+          "mean_b": 5.3723,
+          "median_a": 2.8499,
+          "median_b": 6.1674,
+          "diff_mean": -2.4891,
+          "p": 0.04043441938178781
+        },
+        "CD68": {
+          "mean_a": 0.1065,
+          "mean_b": 0.1045,
+          "median_a": 0.0,
+          "median_b": 0.0721,
+          "diff_mean": 0.002,
+          "p": 0.9614220656739616
+        },
+        "CGAS": {
+          "mean_a": 4.8048,
+          "mean_b": 4.3656,
+          "median_a": 4.8169,
+          "median_b": 4.7193,
+          "diff_mean": 0.4391,
+          "p": 0.5169590643274854
+        },
+        "CLEC4C": {
+          "mean_a": 0.8016,
+          "mean_b": 1.1996,
+          "median_a": 0.6568,
+          "median_b": 0.9726,
+          "diff_mean": -0.3979,
+          "p": 0.6541845623772776
+        },
+        "DHCR7": {
+          "mean_a": 3.5329,
+          "mean_b": 3.685,
+          "median_a": 3.6911,
+          "median_b": 3.7969,
+          "diff_mean": -0.1521,
+          "p": 0.574436090225564
+        },
+        "FDFT1": {
+          "mean_a": 6.3326,
+          "mean_b": 6.0632,
+          "median_a": 6.3886,
+          "median_b": 6.1262,
+          "diff_mean": 0.2695,
+          "p": 0.04043441938178781
+        },
+        "FDPS": {
+          "mean_a": 4.7679,
+          "mean_b": 4.8051,
+          "median_a": 4.8158,
+          "median_b": 4.8402,
+          "diff_mean": -0.0372,
+          "p": 0.8972431077694236
+        },
+        "GPX4": {
+          "mean_a": 8.0645,
+          "mean_b": 8.14,
+          "median_a": 7.9945,
+          "median_b": 8.1624,
+          "diff_mean": -0.0755,
+          "p": 0.7629072681704262
+        },
+        "HMGCR": {
+          "mean_a": 4.4381,
+          "mean_b": 3.9942,
+          "median_a": 4.3308,
+          "median_b": 4.2625,
+          "diff_mean": 0.4438,
+          "p": 0.3167919799498747
+        },
+        "IL10": {
+          "mean_a": 0.8576,
+          "mean_b": 0.5439,
+          "median_a": 0.7373,
+          "median_b": 0.6182,
+          "diff_mean": 0.3137,
+          "p": 0.4186935802933469
+        },
+        "IL3RA": {
+          "mean_a": 4.1384,
+          "mean_b": 5.032,
+          "median_a": 4.0286,
+          "median_b": 4.922,
+          "diff_mean": -0.8937,
+          "p": 0.023725981620718463
+        },
+        "LDLR": {
+          "mean_a": 2.5936,
+          "mean_b": 4.0335,
+          "median_a": 2.3675,
+          "median_b": 3.8372,
+          "diff_mean": -1.4399,
+          "p": 0.023725981620718463
+        },
+        "LILRA4": {
+          "mean_a": 1.6762,
+          "mean_b": 2.4983,
+          "median_a": 1.7988,
+          "median_b": 2.5162,
+          "diff_mean": -0.8221,
+          "p": 0.28233188669138953
+        },
+        "LPCAT1": {
+          "mean_a": 7.0617,
+          "mean_b": 6.1956,
+          "median_a": 7.0935,
+          "median_b": 6.4827,
+          "diff_mean": 0.8661,
+          "p": 0.03141186299081036
+        },
+        "MALT1": {
+          "mean_a": 6.4174,
+          "mean_b": 5.5298,
+          "median_a": 6.4013,
+          "median_b": 5.8593,
+          "diff_mean": 0.8876,
+          "p": 0.05179615705931496
+        },
+        "MYC": {
+          "mean_a": 5.2038,
+          "mean_b": 5.9569,
+          "median_a": 5.4909,
+          "median_b": 5.7725,
+          "diff_mean": -0.7532,
+          "p": 0.2025062656641604
+        },
+        "MYD88": {
+          "mean_a": 6.0834,
+          "mean_b": 5.6374,
+          "median_a": 6.2397,
+          "median_b": 5.6941,
+          "diff_mean": 0.4461,
+          "p": 0.36157059314954054
+        },
+        "NFKB1": {
+          "mean_a": 6.2656,
+          "mean_b": 5.6871,
+          "median_a": 6.3249,
+          "median_b": 5.9701,
+          "diff_mean": 0.5785,
+          "p": 0.2025062656641604
+        },
+        "NFKB2": {
+          "mean_a": 7.054,
+          "mean_b": 6.7027,
+          "median_a": 7.1572,
+          "median_b": 6.8092,
+          "diff_mean": 0.3513,
+          "p": 0.41035923141186303
+        },
+        "NOD1": {
+          "mean_a": 3.6577,
+          "mean_b": 3.5212,
+          "median_a": 3.9731,
+          "median_b": 3.3922,
+          "diff_mean": 0.1365,
+          "p": 0.5169590643274854
+        },
+        "NOD2": {
+          "mean_a": 2.9067,
+          "mean_b": 3.0132,
+          "median_a": 2.9025,
+          "median_b": 3.9053,
+          "diff_mean": -0.1065,
+          "p": 0.36157059314954054
+        },
+        "NPC1": {
+          "mean_a": 4.4857,
+          "mean_b": 4.4957,
+          "median_a": 4.7021,
+          "median_b": 4.3954,
+          "diff_mean": -0.01,
+          "p": 1.0
+        },
+        "NPC2": {
+          "mean_a": 7.3057,
+          "mean_b": 7.2312,
+          "median_a": 7.341,
+          "median_b": 7.481,
+          "diff_mean": 0.0744,
+          "p": 0.6977443609022558
+        },
+        "RRM2": {
+          "mean_a": 4.1084,
+          "mean_b": 4.5819,
+          "median_a": 4.0102,
+          "median_b": 5.7368,
+          "diff_mean": -0.4735,
+          "p": 0.23725981620718464
+        },
+        "SCARB1": {
+          "mean_a": 5.2802,
+          "mean_b": 5.6462,
+          "median_a": 5.3237,
+          "median_b": 5.4992,
+          "diff_mean": -0.3659,
+          "p": 0.4618212197159566
+        },
+        "SOAT1": {
+          "mean_a": 5.2701,
+          "mean_b": 5.2209,
+          "median_a": 5.218,
+          "median_b": 5.3675,
+          "diff_mean": 0.0492,
+          "p": 0.8972431077694236
+        },
+        "SPTSSB": {
+          "mean_a": 0.3532,
+          "mean_b": 0.9081,
+          "median_a": 0.2952,
+          "median_b": 0.5502,
+          "diff_mean": -0.5549,
+          "p": 0.472242341333599
+        },
+        "SQLE": {
+          "mean_a": 4.1956,
+          "mean_b": 4.078,
+          "median_a": 4.0854,
+          "median_b": 4.3709,
+          "diff_mean": 0.1175,
+          "p": 0.8290726817042607
+        },
+        "SREBF2": {
+          "mean_a": 6.8632,
+          "mean_b": 6.6676,
+          "median_a": 6.8767,
+          "median_b": 6.8435,
+          "diff_mean": 0.1956,
+          "p": 0.574436090225564
+        },
+        "TCF4": {
+          "mean_a": 7.653,
+          "mean_b": 6.5382,
+          "median_a": 7.5905,
+          "median_b": 6.5212,
+          "diff_mean": 1.1148,
+          "p": 0.0177109440267335
+        },
+        "TLR2": {
+          "mean_a": 2.8097,
+          "mean_b": 3.1949,
+          "median_a": 2.8304,
+          "median_b": 3.0246,
+          "diff_mean": -0.3852,
+          "p": 0.6977443609022558
+        },
+        "TLR4": {
+          "mean_a": 4.8045,
+          "mean_b": 4.8326,
+          "median_a": 4.5561,
+          "median_b": 4.8058,
+          "diff_mean": -0.028,
+          "p": 0.9654135338345865
+        },
+        "TLR7": {
+          "mean_a": 3.735,
+          "mean_b": 3.2254,
+          "median_a": 3.9307,
+          "median_b": 3.8848,
+          "diff_mean": 0.5096,
+          "p": 1.0
+        },
+        "TLR9": {
+          "mean_a": 0.1482,
+          "mean_b": 0.089,
+          "median_a": 0.0797,
+          "median_b": 0.0486,
+          "diff_mean": 0.0591,
+          "p": 0.8126883277219217
+        },
+        "TMEM173": {
+          "mean_a": 5.3977,
+          "mean_b": 6.234,
+          "median_a": 5.4988,
+          "median_b": 6.1441,
+          "diff_mean": -0.8364,
+          "p": 0.09857978279030911
+        },
+        "TNFAIP3": {
+          "mean_a": 6.647,
+          "mean_b": 6.2026,
+          "median_a": 6.6139,
+          "median_b": 5.8395,
+          "diff_mean": 0.4444,
+          "p": 0.23725981620718464
+        }
+      }
+    },
+    "gse276421_orbital_malt": {
+      "n_malt": 9,
+      "n_igg4": 11,
+      "n_ighv_genes": 49,
+      "malt_dominant_ighv": [
+        {
+          "sample": "MALT1",
+          "top_ighv": "IGHV3-48",
+          "top_pct": 51.13,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT2",
+          "top_ighv": "IGHV3-21",
+          "top_pct": 45.63,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "MALT3",
+          "top_ighv": "IGHV4-39",
+          "top_pct": 52.6,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT4",
+          "top_ighv": "IGHV4-59",
+          "top_pct": 89.23,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT5",
+          "top_ighv": "IGHV4-34",
+          "top_pct": 78.41,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT6",
+          "top_ighv": "IGHV3-11",
+          "top_pct": 14.63,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT7",
+          "top_ighv": "IGHV1-18",
+          "top_pct": 31.93,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "MALT8",
+          "top_ighv": "IGHV3-21",
+          "top_pct": 54.75,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "MALT9",
+          "top_ighv": "IGHV4-31",
+          "top_pct": 38.46,
+          "in_wenneras_5": false
+        }
+      ],
+      "malt_wenneras_5_dominant_count": 2,
+      "igg4_top1_ighv_median_pct": 12.21,
+      "malt_vs_igg4_log2tpm": {
+        "AICDA": {
+          "mean_a": 2.2242,
+          "mean_b": 3.9779,
+          "median_a": 1.7496,
+          "median_b": 4.1768,
+          "diff_mean": -1.7537,
+          "p": 0.022654494080089346
+        },
+        "BCL10": {
+          "mean_a": 4.3466,
+          "mean_b": 3.4326,
+          "median_a": 4.5626,
+          "median_b": 3.5026,
+          "diff_mean": 0.9139,
+          "p": 0.018513473775353916
+        },
+        "BIRC3": {
+          "mean_a": 6.9729,
+          "mean_b": 6.0468,
+          "median_a": 7.0644,
+          "median_b": 6.0793,
+          "diff_mean": 0.9261,
+          "p": 0.018513473775353916
+        },
+        "CD163": {
+          "mean_a": 2.1259,
+          "mean_b": 4.4478,
+          "median_a": 2.2625,
+          "median_b": 4.4664,
+          "diff_mean": -2.3218,
+          "p": 0.0008292462980650054
+        },
+        "CD68": {
+          "mean_a": 6.7761,
+          "mean_b": 7.3773,
+          "median_a": 7.248,
+          "median_b": 7.4555,
+          "diff_mean": -0.6012,
+          "p": 0.2874954188691684
+        },
+        "CGAS": {
+          "mean_a": 3.6066,
+          "mean_b": 3.098,
+          "median_a": 3.9703,
+          "median_b": 3.0463,
+          "diff_mean": 0.5085,
+          "p": 0.08056875653563067
+        },
+        "CLEC4C": {
+          "mean_a": 1.0147,
+          "mean_b": 1.3245,
+          "median_a": 1.0649,
+          "median_b": 1.5051,
+          "diff_mean": -0.3098,
+          "p": 0.4941245444092638
+        },
+        "DHCR7": {
+          "mean_a": 2.5178,
+          "mean_b": 2.4383,
+          "median_a": 2.5354,
+          "median_b": 2.5193,
+          "diff_mean": 0.0794,
+          "p": 0.5433269342132927
+        },
+        "FDFT1": {
+          "mean_a": 5.3688,
+          "mean_b": 5.0223,
+          "median_a": 5.7424,
+          "median_b": 5.1814,
+          "diff_mean": 0.3465,
+          "p": 0.17146020606432733
+        },
+        "FDPS": {
+          "mean_a": 5.6443,
+          "mean_b": 5.4664,
+          "median_a": 5.6768,
+          "median_b": 5.5643,
+          "diff_mean": 0.1779,
+          "p": 0.3619347669211923
+        },
+        "GPX4": {
+          "mean_a": 7.7308,
+          "mean_b": 7.3131,
+          "median_a": 7.8639,
+          "median_b": 7.5554,
+          "diff_mean": 0.4176,
+          "p": 0.057519400395638395
+        },
+        "HMGCR": {
+          "mean_a": 2.8896,
+          "mean_b": 2.753,
+          "median_a": 3.0668,
+          "median_b": 2.7662,
+          "diff_mean": 0.1366,
+          "p": 0.5433269342132927
+        },
+        "IL10": {
+          "mean_a": 1.3733,
+          "mean_b": 1.4765,
+          "median_a": 1.2185,
+          "median_b": 1.5198,
+          "diff_mean": -0.1032,
+          "p": 0.4941245444092638
+        },
+        "LDLR": {
+          "mean_a": 2.012,
+          "mean_b": 2.4327,
+          "median_a": 2.1739,
+          "median_b": 2.333,
+          "diff_mean": -0.4207,
+          "p": 0.2544505826463366
+        },
+        "LILRA4": {
+          "mean_a": 2.3831,
+          "mean_b": 2.7241,
+          "median_a": 2.5271,
+          "median_b": 2.7471,
+          "diff_mean": -0.3411,
+          "p": 0.7040429655866594
+        },
+        "LPCAT1": {
+          "mean_a": 6.17,
+          "mean_b": 5.1919,
+          "median_a": 6.3167,
+          "median_b": 5.2246,
+          "diff_mean": 0.9781,
+          "p": 0.004938355678644229
+        },
+        "MALT1": {
+          "mean_a": 4.5537,
+          "mean_b": 3.7525,
+          "median_a": 4.8109,
+          "median_b": 3.9348,
+          "diff_mean": 0.8012,
+          "p": 0.015050609634599926
+        },
+        "MYC": {
+          "mean_a": 4.4385,
+          "mean_b": 4.5606,
+          "median_a": 4.3111,
+          "median_b": 4.5928,
+          "diff_mean": -0.122,
+          "p": 0.5433269342132927
+        },
+        "MYD88": {
+          "mean_a": 5.9229,
+          "mean_b": 5.2494,
+          "median_a": 6.2305,
+          "median_b": 5.2074,
+          "diff_mean": 0.6735,
+          "p": 0.09463839528709553
+        },
+        "NFKB1": {
+          "mean_a": 3.9419,
+          "mean_b": 3.6423,
+          "median_a": 4.2735,
+          "median_b": 3.639,
+          "diff_mean": 0.2996,
+          "p": 0.17146020606432733
+        },
+        "NFKB2": {
+          "mean_a": 6.7357,
+          "mean_b": 6.0702,
+          "median_a": 6.778,
+          "median_b": 6.2483,
+          "diff_mean": 0.6655,
+          "p": 0.018513473775353916
+        },
+        "NOD1": {
+          "mean_a": 3.573,
+          "mean_b": 3.042,
+          "median_a": 3.6759,
+          "median_b": 3.1208,
+          "diff_mean": 0.531,
+          "p": 0.1286431389530742
+        },
+        "NOD2": {
+          "mean_a": 2.438,
+          "mean_b": 2.4549,
+          "median_a": 2.7918,
+          "median_b": 2.422,
+          "diff_mean": -0.0169,
+          "p": 0.7612079858009609
+        },
+        "NPC1": {
+          "mean_a": 3.6394,
+          "mean_b": 3.2954,
+          "median_a": 3.8994,
+          "median_b": 3.1833,
+          "diff_mean": 0.344,
+          "p": 0.17146020606432733
+        },
+        "NPC2": {
+          "mean_a": 7.1844,
+          "mean_b": 6.9302,
+          "median_a": 7.2323,
+          "median_b": 6.9985,
+          "diff_mean": 0.2543,
+          "p": 0.11061207374852304
+        },
+        "RRM2": {
+          "mean_a": 2.9784,
+          "mean_b": 4.2355,
+          "median_a": 3.4928,
+          "median_b": 4.2715,
+          "diff_mean": -1.2571,
+          "p": 0.022654494080089346
+        },
+        "SCARB1": {
+          "mean_a": 3.172,
+          "mean_b": 3.3466,
+          "median_a": 3.2784,
+          "median_b": 3.4336,
+          "diff_mean": -0.1745,
+          "p": 0.5433269342132927
+        },
+        "SOAT1": {
+          "mean_a": 3.8367,
+          "mean_b": 3.4885,
+          "median_a": 3.9288,
+          "median_b": 3.4007,
+          "diff_mean": 0.3482,
+          "p": 0.1286431389530742
+        },
+        "SPTSSB": {
+          "mean_a": 0.2789,
+          "mean_b": 0.4125,
+          "median_a": 0.1617,
+          "median_b": 0.4679,
+          "diff_mean": -0.1336,
+          "p": 0.08056875653563067
+        },
+        "SQLE": {
+          "mean_a": 3.5298,
+          "mean_b": 3.4683,
+          "median_a": 3.6364,
+          "median_b": 3.447,
+          "diff_mean": 0.0615,
+          "p": 0.7612079858009609
+        },
+        "SREBF2": {
+          "mean_a": 5.7192,
+          "mean_b": 5.5438,
+          "median_a": 5.9165,
+          "median_b": 5.554,
+          "diff_mean": 0.1755,
+          "p": 0.5948534237883254
+        },
+        "STING1": {
+          "mean_a": 5.2569,
+          "mean_b": 5.2038,
+          "median_a": 5.2849,
+          "median_b": 5.2808,
+          "diff_mean": 0.0531,
+          "p": 0.7612079858009609
+        },
+        "TCF4": {
+          "mean_a": 5.293,
+          "mean_b": 3.5884,
+          "median_a": 5.316,
+          "median_b": 3.6345,
+          "diff_mean": 1.7046,
+          "p": 0.0008292462980650054
+        },
+        "TLR2": {
+          "mean_a": 2.3555,
+          "mean_b": 2.8528,
+          "median_a": 2.4096,
+          "median_b": 2.9444,
+          "diff_mean": -0.4973,
+          "p": 0.14887949369946918
+        },
+        "TLR4": {
+          "mean_a": 2.7953,
+          "mean_b": 2.7499,
+          "median_a": 3.0367,
+          "median_b": 2.7447,
+          "diff_mean": 0.0454,
+          "p": 0.5433269342132927
+        },
+        "TLR7": {
+          "mean_a": 3.4187,
+          "mean_b": 2.7951,
+          "median_a": 3.7748,
+          "median_b": 2.5981,
+          "diff_mean": 0.6237,
+          "p": 0.17146020606432733
+        },
+        "TLR9": {
+          "mean_a": 5.6021,
+          "mean_b": 3.9793,
+          "median_a": 5.6206,
+          "median_b": 4.097,
+          "diff_mean": 1.6228,
+          "p": 0.0038893266021031467
+        },
+        "TNFAIP3": {
+          "mean_a": 6.322,
+          "mean_b": 5.4008,
+          "median_a": 6.6335,
+          "median_b": 5.3108,
+          "diff_mean": 0.9211,
+          "p": 0.015050609634599926
+        }
+      }
+    },
+    "gse145842_ribozero_bnhl": {
+      "group_sizes": {
+        "CLL": 5,
+        "DLBCL": 8,
+        "FL": 10,
+        "Tonsil": 5
+      },
+      "n_ighv_genes": 76,
+      "dominant_ighv": [
+        {
+          "sample": "CLL140",
+          "group": "CLL",
+          "top_ighv": "IGHV1-69D",
+          "top_pct": 97.08,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "CLL144",
+          "group": "CLL",
+          "top_ighv": "IGHV3-33",
+          "top_pct": 97.5,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "CLL158",
+          "group": "CLL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 98.15,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "CLL347B",
+          "group": "CLL",
+          "top_ighv": "IGHV1-69",
+          "top_pct": 95.5,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "CLL412B",
+          "group": "CLL",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 95.91,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL135",
+          "group": "DLBCL",
+          "top_ighv": "IGHV1-69D",
+          "top_pct": 87.74,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL166",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 13.71,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "DL191",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 52.42,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL3A193",
+          "group": "DLBCL",
+          "top_ighv": "IGHV1-3",
+          "top_pct": 46.47,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL237",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-15",
+          "top_pct": 34.43,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "DL252",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-66",
+          "top_pct": 76.7,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL273",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 94.62,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "DL551",
+          "group": "DLBCL",
+          "top_ighv": "IGHV3-7",
+          "top_pct": 96.14,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "FL3A145",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 12.5,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "FL120",
+          "group": "FL",
+          "top_ighv": "IGHV3-53",
+          "top_pct": 54.6,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "FL153",
+          "group": "FL",
+          "top_ighv": "IGHV4-59",
+          "top_pct": 69.16,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "FL174",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 12.24,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "FL202",
+          "group": "FL",
+          "top_ighv": "IGHV4-39",
+          "top_pct": 43.37,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "FL238",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 76.17,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "FL255",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 12.85,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "FL301",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 69.68,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "FL303",
+          "group": "FL",
+          "top_ighv": "IGHV4-4",
+          "top_pct": 46.8,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "FL313",
+          "group": "FL",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 80.82,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "TS060911A",
+          "group": "Tonsil",
+          "top_ighv": "IGHV5-51",
+          "top_pct": 7.27,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "TS072111A",
+          "group": "Tonsil",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 12.22,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "TS072611B",
+          "group": "Tonsil",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 16.73,
+          "in_wenneras_5": false
+        },
+        {
+          "sample": "TS121511A",
+          "group": "Tonsil",
+          "top_ighv": "IGHV3-23",
+          "top_pct": 10.41,
+          "in_wenneras_5": true
+        },
+        {
+          "sample": "TS121511B",
+          "group": "Tonsil",
+          "top_ighv": "IGHV3-30",
+          "top_pct": 8.12,
+          "in_wenneras_5": false
+        }
+      ],
+      "vs_tonsil_log2": {
+        "CLL": {
+          "AICDA": {
+            "mean_a": 7.2088,
+            "mean_b": 12.1748,
+            "median_a": 8.6931,
+            "median_b": 12.2144,
+            "diff_mean": -4.9659,
+            "p": 0.007936507936507936
+          },
+          "BCL10": {
+            "mean_a": 9.7404,
+            "mean_b": 10.4595,
+            "median_a": 9.6468,
+            "median_b": 10.4207,
+            "diff_mean": -0.7192,
+            "p": 0.05555555555555555
+          },
+          "BIRC3": {
+            "mean_a": 13.1533,
+            "mean_b": 13.731,
+            "median_a": 12.7682,
+            "median_b": 13.6523,
+            "diff_mean": -0.5777,
+            "p": 0.15079365079365079
+          },
+          "CD163": {
+            "mean_a": 3.9029,
+            "mean_b": 0.5579,
+            "median_a": 3.778,
+            "median_b": 0.0,
+            "diff_mean": 3.345,
+            "p": 0.034453637039471276
+          },
+          "CD68": {
+            "mean_a": 8.797,
+            "mean_b": 6.6534,
+            "median_a": 9.4431,
+            "median_b": 6.6632,
+            "diff_mean": 2.1436,
+            "p": 0.05555555555555555
+          },
+          "CGAS": {
+            "mean_a": 8.6229,
+            "mean_b": 9.4008,
+            "median_a": 7.9397,
+            "median_b": 9.3954,
+            "diff_mean": -0.7779,
+            "p": 0.6904761904761905
+          },
+          "CLEC4C": {
+            "mean_a": 7.3611,
+            "mean_b": 1.631,
+            "median_a": 7.3904,
+            "median_b": 2.4414,
+            "diff_mean": 5.7302,
+            "p": 0.011925233593017602
+          },
+          "DHCR7": {
+            "mean_a": 6.5783,
+            "mean_b": 7.9189,
+            "median_a": 6.7092,
+            "median_b": 7.8893,
+            "diff_mean": -1.3405,
+            "p": 0.007936507936507936
+          },
+          "FDFT1": {
+            "mean_a": 10.8652,
+            "mean_b": 11.73,
+            "median_a": 10.8705,
+            "median_b": 11.7869,
+            "diff_mean": -0.8647,
+            "p": 0.05555555555555555
+          },
+          "FDPS": {
+            "mean_a": 9.9444,
+            "mean_b": 11.146,
+            "median_a": 9.6148,
+            "median_b": 11.1234,
+            "diff_mean": -1.2015,
+            "p": 0.007936507936507936
+          },
+          "GPX4": {
+            "mean_a": 10.3772,
+            "mean_b": 10.9591,
+            "median_a": 10.1826,
+            "median_b": 10.9253,
+            "diff_mean": -0.5819,
+            "p": 0.09523809523809523
+          },
+          "HMGCR": {
+            "mean_a": 9.2983,
+            "mean_b": 10.0065,
+            "median_a": 9.4322,
+            "median_b": 10.0028,
+            "diff_mean": -0.7081,
+            "p": 0.15079365079365079
+          },
+          "IL10": {
+            "mean_a": 5.5448,
+            "mean_b": 5.2382,
+            "median_a": 4.8606,
+            "median_b": 5.0374,
+            "diff_mean": 0.3066,
+            "p": 1.0
+          },
+          "IL3RA": {
+            "mean_a": 5.7622,
+            "mean_b": 2.8841,
+            "median_a": 5.4622,
+            "median_b": 3.0733,
+            "diff_mean": 2.8781,
+            "p": 0.007936507936507936
+          },
+          "LDLR": {
+            "mean_a": 6.9186,
+            "mean_b": 7.428,
+            "median_a": 6.9441,
+            "median_b": 7.4292,
+            "diff_mean": -0.5094,
+            "p": 0.15079365079365079
+          },
+          "LILRA4": {
+            "mean_a": 6.7502,
+            "mean_b": 6.0423,
+            "median_a": 5.3805,
+            "median_b": 6.3588,
+            "diff_mean": 0.7079,
+            "p": 0.8412698412698413
+          },
+          "LPCAT1": {
+            "mean_a": 10.3653,
+            "mean_b": 13.0476,
+            "median_a": 10.0007,
+            "median_b": 13.0096,
+            "diff_mean": -2.6823,
+            "p": 0.007936507936507936
+          },
+          "MALT1": {
+            "mean_a": 11.7203,
+            "mean_b": 12.1015,
+            "median_a": 11.4469,
+            "median_b": 12.0839,
+            "diff_mean": -0.3811,
+            "p": 0.6904761904761905
+          },
+          "MYC": {
+            "mean_a": 9.7631,
+            "mean_b": 11.311,
+            "median_a": 9.8091,
+            "median_b": 11.2592,
+            "diff_mean": -1.5479,
+            "p": 0.007936507936507936
+          },
+          "MYD88": {
+            "mean_a": 9.6223,
+            "mean_b": 11.4721,
+            "median_a": 9.6245,
+            "median_b": 11.4287,
+            "diff_mean": -1.8498,
+            "p": 0.007936507936507936
+          },
+          "NFKB1": {
+            "mean_a": 10.8978,
+            "mean_b": 11.9275,
+            "median_a": 11.0571,
+            "median_b": 11.9398,
+            "diff_mean": -1.0297,
+            "p": 0.007936507936507936
+          },
+          "NFKB2": {
+            "mean_a": 10.6604,
+            "mean_b": 12.3627,
+            "median_a": 10.5346,
+            "median_b": 12.3343,
+            "diff_mean": -1.7024,
+            "p": 0.007936507936507936
+          },
+          "NOD1": {
+            "mean_a": 9.5611,
+            "mean_b": 9.0504,
+            "median_a": 9.5204,
+            "median_b": 9.0536,
+            "diff_mean": 0.5107,
+            "p": 0.007936507936507936
+          },
+          "NOD2": {
+            "mean_a": 8.6503,
+            "mean_b": 5.7757,
+            "median_a": 8.3326,
+            "median_b": 5.1726,
+            "diff_mean": 2.8746,
+            "p": 0.015873015873015872
+          },
+          "NPC1": {
+            "mean_a": 9.6461,
+            "mean_b": 9.1955,
+            "median_a": 9.6426,
+            "median_b": 9.07,
+            "diff_mean": 0.4506,
+            "p": 0.031746031746031744
+          },
+          "NPC2": {
+            "mean_a": 9.7612,
+            "mean_b": 9.409,
+            "median_a": 9.8625,
+            "median_b": 9.4187,
+            "diff_mean": 0.3522,
+            "p": 0.42063492063492064
+          },
+          "RRM2": {
+            "mean_a": 8.3601,
+            "mean_b": 12.7178,
+            "median_a": 8.2755,
+            "median_b": 12.5626,
+            "diff_mean": -4.3577,
+            "p": 0.007936507936507936
+          },
+          "SCARB1": {
+            "mean_a": 4.8218,
+            "mean_b": 12.6382,
+            "median_a": 4.7515,
+            "median_b": 12.7506,
+            "diff_mean": -7.8163,
+            "p": 0.007936507936507936
+          },
+          "SOAT1": {
+            "mean_a": 9.747,
+            "mean_b": 9.9905,
+            "median_a": 9.9704,
+            "median_b": 9.879,
+            "diff_mean": -0.2434,
+            "p": 0.5476190476190477
+          },
+          "SPTSSB": {
+            "mean_a": 0.4272,
+            "mean_b": 0.1284,
+            "median_a": 0.0,
+            "median_b": 0.0,
+            "diff_mean": 0.2988,
+            "p": 0.6072355437741112
+          },
+          "SQLE": {
+            "mean_a": 8.2199,
+            "mean_b": 10.074,
+            "median_a": 8.1663,
+            "median_b": 10.1002,
+            "diff_mean": -1.8541,
+            "p": 0.007936507936507936
+          },
+          "SREBF2": {
+            "mean_a": 10.0372,
+            "mean_b": 13.2668,
+            "median_a": 10.0691,
+            "median_b": 13.2762,
+            "diff_mean": -3.2296,
+            "p": 0.007936507936507936
+          },
+          "TCF4": {
+            "mean_a": 14.6473,
+            "mean_b": 12.1539,
+            "median_a": 14.6621,
+            "median_b": 12.1936,
+            "diff_mean": 2.4934,
+            "p": 0.007936507936507936
+          },
+          "TLR2": {
+            "mean_a": 8.1371,
+            "mean_b": 6.6798,
+            "median_a": 8.5216,
+            "median_b": 6.6686,
+            "diff_mean": 1.4573,
+            "p": 0.2222222222222222
+          },
+          "TLR4": {
+            "mean_a": 7.5901,
+            "mean_b": 6.3643,
+            "median_a": 7.3652,
+            "median_b": 6.765,
+            "diff_mean": 1.2258,
+            "p": 0.5476190476190477
+          },
+          "TLR7": {
+            "mean_a": 10.7939,
+            "mean_b": 8.4492,
+            "median_a": 10.8479,
+            "median_b": 8.4364,
+            "diff_mean": 2.3447,
+            "p": 0.007936507936507936
+          },
+          "TLR9": {
+            "mean_a": 8.1801,
+            "mean_b": 10.23,
+            "median_a": 8.2452,
+            "median_b": 10.1136,
+            "diff_mean": -2.0498,
+            "p": 0.007936507936507936
+          },
+          "TMEM173": {
+            "mean_a": 4.8898,
+            "mean_b": 3.8388,
+            "median_a": 4.7872,
+            "median_b": 5.0008,
+            "diff_mean": 1.051,
+            "p": 0.6904761904761905
+          },
+          "TNFAIP3": {
+            "mean_a": 9.3452,
+            "mean_b": 11.2762,
+            "median_a": 9.6789,
+            "median_b": 11.2625,
+            "diff_mean": -1.9311,
+            "p": 0.007936507936507936
+          }
+        },
+        "DLBCL": {
+          "AICDA": {
+            "mean_a": 9.6875,
+            "mean_b": 12.1748,
+            "median_a": 10.8619,
+            "median_b": 12.2144,
+            "diff_mean": -2.4872,
+            "p": 0.006216006216006216
+          },
+          "BCL10": {
+            "mean_a": 10.0353,
+            "mean_b": 10.4595,
+            "median_a": 9.9256,
+            "median_b": 10.4207,
+            "diff_mean": -0.4242,
+            "p": 0.09324009324009325
+          },
+          "BIRC3": {
+            "mean_a": 13.5548,
+            "mean_b": 13.731,
+            "median_a": 13.6838,
+            "median_b": 13.6523,
+            "diff_mean": -0.1762,
+            "p": 0.7241647241647241
+          },
+          "CD163": {
+            "mean_a": 5.8521,
+            "mean_b": 0.5579,
+            "median_a": 5.323,
+            "median_b": 0.0,
+            "diff_mean": 5.2942,
+            "p": 0.0041005362736045384
+          },
+          "CD68": {
+            "mean_a": 8.0871,
+            "mean_b": 6.6534,
+            "median_a": 8.0214,
+            "median_b": 6.6632,
+            "diff_mean": 1.4338,
+            "p": 0.06526806526806528
+          },
+          "CGAS": {
+            "mean_a": 8.9625,
+            "mean_b": 9.4008,
+            "median_a": 8.4698,
+            "median_b": 9.3954,
+            "diff_mean": -0.4383,
+            "p": 0.43512043512043513
+          },
+          "CLEC4C": {
+            "mean_a": 3.2362,
+            "mean_b": 1.631,
+            "median_a": 2.4942,
+            "median_b": 2.4414,
+            "diff_mean": 1.6052,
+            "p": 0.5077263949330457
+          },
+          "DHCR7": {
+            "mean_a": 7.4455,
+            "mean_b": 7.9189,
+            "median_a": 7.5614,
+            "median_b": 7.8893,
+            "diff_mean": -0.4734,
+            "p": 0.2222222222222222
+          },
+          "FDFT1": {
+            "mean_a": 10.8968,
+            "mean_b": 11.73,
+            "median_a": 10.8652,
+            "median_b": 11.7869,
+            "diff_mean": -0.8332,
+            "p": 0.04506604506604507
+          },
+          "FDPS": {
+            "mean_a": 11.1111,
+            "mean_b": 11.146,
+            "median_a": 11.3226,
+            "median_b": 11.1234,
+            "diff_mean": -0.0348,
+            "p": 0.8329448329448329
+          },
+          "GPX4": {
+            "mean_a": 10.1136,
+            "mean_b": 10.9591,
+            "median_a": 9.9481,
+            "median_b": 10.9253,
+            "diff_mean": -0.8455,
+            "p": 0.029526029526029528
+          },
+          "HMGCR": {
+            "mean_a": 9.8045,
+            "mean_b": 10.0065,
+            "median_a": 9.9145,
+            "median_b": 10.0028,
+            "diff_mean": -0.202,
+            "p": 0.5236985236985237
+          },
+          "IL10": {
+            "mean_a": 6.9047,
+            "mean_b": 5.2382,
+            "median_a": 7.2387,
+            "median_b": 5.0374,
+            "diff_mean": 1.6665,
+            "p": 0.04506604506604507
+          },
+          "IL3RA": {
+            "mean_a": 5.1364,
+            "mean_b": 2.8841,
+            "median_a": 4.9503,
+            "median_b": 3.0733,
+            "diff_mean": 2.2522,
+            "p": 0.001554001554001554
+          },
+          "LDLR": {
+            "mean_a": 8.2046,
+            "mean_b": 7.428,
+            "median_a": 7.9685,
+            "median_b": 7.4292,
+            "diff_mean": 0.7766,
+            "p": 0.12742812742812742
+          },
+          "LILRA4": {
+            "mean_a": 5.096,
+            "mean_b": 6.0423,
+            "median_a": 4.9892,
+            "median_b": 6.3588,
+            "diff_mean": -0.9464,
+            "p": 0.12742812742812742
+          },
+          "LPCAT1": {
+            "mean_a": 11.3654,
+            "mean_b": 13.0476,
+            "median_a": 11.287,
+            "median_b": 13.0096,
+            "diff_mean": -1.6822,
+            "p": 0.003108003108003108
+          },
+          "MALT1": {
+            "mean_a": 11.4881,
+            "mean_b": 12.1015,
+            "median_a": 11.3248,
+            "median_b": 12.0839,
+            "diff_mean": -0.6134,
+            "p": 0.2222222222222222
+          },
+          "MYC": {
+            "mean_a": 10.5511,
+            "mean_b": 11.311,
+            "median_a": 10.3093,
+            "median_b": 11.2592,
+            "diff_mean": -0.7599,
+            "p": 0.17094017094017094
+          },
+          "MYD88": {
+            "mean_a": 9.4937,
+            "mean_b": 11.4721,
+            "median_a": 9.4084,
+            "median_b": 11.4287,
+            "diff_mean": -1.9785,
+            "p": 0.001554001554001554
+          },
+          "NFKB1": {
+            "mean_a": 10.8815,
+            "mean_b": 11.9275,
+            "median_a": 10.9006,
+            "median_b": 11.9398,
+            "diff_mean": -1.0461,
+            "p": 0.001554001554001554
+          },
+          "NFKB2": {
+            "mean_a": 11.1577,
+            "mean_b": 12.3627,
+            "median_a": 11.1465,
+            "median_b": 12.3343,
+            "diff_mean": -1.2051,
+            "p": 0.001554001554001554
+          },
+          "NOD1": {
+            "mean_a": 8.2911,
+            "mean_b": 9.0504,
+            "median_a": 8.2481,
+            "median_b": 9.0536,
+            "diff_mean": -0.7593,
+            "p": 0.029526029526029528
+          },
+          "NOD2": {
+            "mean_a": 6.5371,
+            "mean_b": 5.7757,
+            "median_a": 6.3787,
+            "median_b": 5.1726,
+            "diff_mean": 0.7614,
+            "p": 0.43512043512043513
+          },
+          "NPC1": {
+            "mean_a": 9.9247,
+            "mean_b": 9.1955,
+            "median_a": 10.0197,
+            "median_b": 9.07,
+            "diff_mean": 0.7293,
+            "p": 0.018648018648018648
+          },
+          "NPC2": {
+            "mean_a": 9.5238,
+            "mean_b": 9.409,
+            "median_a": 9.7149,
+            "median_b": 9.4187,
+            "diff_mean": 0.1148,
+            "p": 0.5236985236985237
+          },
+          "RRM2": {
+            "mean_a": 10.941,
+            "mean_b": 12.7178,
+            "median_a": 10.7796,
+            "median_b": 12.5626,
+            "diff_mean": -1.7769,
+            "p": 0.018648018648018648
+          },
+          "SCARB1": {
+            "mean_a": 9.0709,
+            "mean_b": 12.6382,
+            "median_a": 9.0743,
+            "median_b": 12.7506,
+            "diff_mean": -3.5673,
+            "p": 0.001554001554001554
+          },
+          "SOAT1": {
+            "mean_a": 9.9057,
+            "mean_b": 9.9905,
+            "median_a": 9.9989,
+            "median_b": 9.879,
+            "diff_mean": -0.0848,
+            "p": 0.8329448329448329
+          },
+          "SPTSSB": {
+            "mean_a": 1.0552,
+            "mean_b": 0.1284,
+            "median_a": 0.0,
+            "median_b": 0.0,
+            "diff_mean": 0.9269,
+            "p": 0.42106671878360735
+          },
+          "SQLE": {
+            "mean_a": 9.7685,
+            "mean_b": 10.074,
+            "median_a": 9.8511,
+            "median_b": 10.1002,
+            "diff_mean": -0.3055,
+            "p": 0.5236985236985237
+          },
+          "SREBF2": {
+            "mean_a": 11.5862,
+            "mean_b": 13.2668,
+            "median_a": 11.4173,
+            "median_b": 13.2762,
+            "diff_mean": -1.6806,
+            "p": 0.001554001554001554
+          },
+          "TCF4": {
+            "mean_a": 13.5676,
+            "mean_b": 12.1539,
+            "median_a": 13.6571,
+            "median_b": 12.1936,
+            "diff_mean": 1.4137,
+            "p": 0.001554001554001554
+          },
+          "TLR2": {
+            "mean_a": 7.0667,
+            "mean_b": 6.6798,
+            "median_a": 7.2997,
+            "median_b": 6.6686,
+            "diff_mean": 0.3869,
+            "p": 0.5236985236985237
+          },
+          "TLR4": {
+            "mean_a": 9.2472,
+            "mean_b": 6.3643,
+            "median_a": 9.0915,
+            "median_b": 6.765,
+            "diff_mean": 2.883,
+            "p": 0.001554001554001554
+          },
+          "TLR7": {
+            "mean_a": 7.3758,
+            "mean_b": 8.4492,
+            "median_a": 7.3461,
+            "median_b": 8.4364,
+            "diff_mean": -1.0734,
+            "p": 0.029526029526029528
+          },
+          "TLR9": {
+            "mean_a": 7.8414,
+            "mean_b": 10.23,
+            "median_a": 7.7784,
+            "median_b": 10.1136,
+            "diff_mean": -2.3886,
+            "p": 0.001554001554001554
+          },
+          "TMEM173": {
+            "mean_a": 6.9304,
+            "mean_b": 3.8388,
+            "median_a": 6.7531,
+            "median_b": 5.0008,
+            "diff_mean": 3.0916,
+            "p": 0.029526029526029528
+          },
+          "TNFAIP3": {
+            "mean_a": 10.1276,
+            "mean_b": 11.2762,
+            "median_a": 10.1568,
+            "median_b": 11.2625,
+            "diff_mean": -1.1487,
+            "p": 0.17094017094017094
+          }
+        },
+        "FL": {
+          "AICDA": {
+            "mean_a": 9.51,
+            "mean_b": 12.1748,
+            "median_a": 9.9763,
+            "median_b": 12.2144,
+            "diff_mean": -2.6648,
+            "p": 0.000666000666000666
+          },
+          "BCL10": {
+            "mean_a": 10.0907,
+            "mean_b": 10.4595,
+            "median_a": 10.0913,
+            "median_b": 10.4207,
+            "diff_mean": -0.3688,
+            "p": 0.3096903096903097
+          },
+          "BIRC3": {
+            "mean_a": 13.7854,
+            "mean_b": 13.731,
+            "median_a": 13.7529,
+            "median_b": 13.6523,
+            "diff_mean": 0.0544,
+            "p": 0.7678987678987679
+          },
+          "CD163": {
+            "mean_a": 3.4138,
+            "mean_b": 0.5579,
+            "median_a": 4.1849,
+            "median_b": 0.0,
+            "diff_mean": 2.8559,
+            "p": 0.03959862358874376
+          },
+          "CD68": {
+            "mean_a": 6.0927,
+            "mean_b": 6.6534,
+            "median_a": 5.8214,
+            "median_b": 6.6632,
+            "diff_mean": -0.5606,
+            "p": 0.5134865134865134
+          },
+          "CGAS": {
+            "mean_a": 8.9971,
+            "mean_b": 9.4008,
+            "median_a": 9.135,
+            "median_b": 9.3954,
+            "diff_mean": -0.4037,
+            "p": 0.07525807525807525
+          },
+          "CLEC4C": {
+            "mean_a": 2.3855,
+            "mean_b": 1.631,
+            "median_a": 1.8372,
+            "median_b": 2.4414,
+            "diff_mean": 0.7546,
+            "p": 0.7586259700183042
+          },
+          "DHCR7": {
+            "mean_a": 7.2367,
+            "mean_b": 7.9189,
+            "median_a": 7.2751,
+            "median_b": 7.8893,
+            "diff_mean": -0.6821,
+            "p": 0.05527805527805527
+          },
+          "FDFT1": {
+            "mean_a": 11.309,
+            "mean_b": 11.73,
+            "median_a": 11.4134,
+            "median_b": 11.7869,
+            "diff_mean": -0.421,
+            "p": 0.07525807525807525
+          },
+          "FDPS": {
+            "mean_a": 10.8083,
+            "mean_b": 11.146,
+            "median_a": 10.8813,
+            "median_b": 11.1234,
+            "diff_mean": -0.3377,
+            "p": 0.3096903096903097
+          },
+          "GPX4": {
+            "mean_a": 9.5651,
+            "mean_b": 10.9591,
+            "median_a": 9.7228,
+            "median_b": 10.9253,
+            "diff_mean": -1.394,
+            "p": 0.000666000666000666
+          },
+          "HMGCR": {
+            "mean_a": 10.1888,
+            "mean_b": 10.0065,
+            "median_a": 10.2048,
+            "median_b": 10.0028,
+            "diff_mean": 0.1823,
+            "p": 0.20646020646020646
+          },
+          "IL10": {
+            "mean_a": 5.8563,
+            "mean_b": 5.2382,
+            "median_a": 5.7682,
+            "median_b": 5.0374,
+            "diff_mean": 0.6181,
+            "p": 0.2544122544122544
+          },
+          "IL3RA": {
+            "mean_a": 5.6018,
+            "mean_b": 2.8841,
+            "median_a": 5.3956,
+            "median_b": 3.0733,
+            "diff_mean": 2.7177,
+            "p": 0.000666000666000666
+          },
+          "LDLR": {
+            "mean_a": 7.9433,
+            "mean_b": 7.428,
+            "median_a": 7.641,
+            "median_b": 7.4292,
+            "diff_mean": 0.5154,
+            "p": 0.20646020646020646
+          },
+          "LILRA4": {
+            "mean_a": 3.9899,
+            "mean_b": 6.0423,
+            "median_a": 3.5264,
+            "median_b": 6.3588,
+            "diff_mean": -2.0524,
+            "p": 0.09923409923409923
+          },
+          "LPCAT1": {
+            "mean_a": 11.4279,
+            "mean_b": 13.0476,
+            "median_a": 11.6256,
+            "median_b": 13.0096,
+            "diff_mean": -1.6197,
+            "p": 0.000666000666000666
+          },
+          "MALT1": {
+            "mean_a": 12.433,
+            "mean_b": 12.1015,
+            "median_a": 12.4244,
+            "median_b": 12.0839,
+            "diff_mean": 0.3315,
+            "p": 0.07525807525807525
+          },
+          "MYC": {
+            "mean_a": 9.5576,
+            "mean_b": 11.311,
+            "median_a": 9.349,
+            "median_b": 11.2592,
+            "diff_mean": -1.7534,
+            "p": 0.07525807525807525
+          },
+          "MYD88": {
+            "mean_a": 9.5244,
+            "mean_b": 11.4721,
+            "median_a": 9.5239,
+            "median_b": 11.4287,
+            "diff_mean": -1.9477,
+            "p": 0.000666000666000666
+          },
+          "NFKB1": {
+            "mean_a": 11.3023,
+            "mean_b": 11.9275,
+            "median_a": 11.1997,
+            "median_b": 11.9398,
+            "diff_mean": -0.6252,
+            "p": 0.004662004662004662
+          },
+          "NFKB2": {
+            "mean_a": 10.8697,
+            "mean_b": 12.3627,
+            "median_a": 10.9087,
+            "median_b": 12.3343,
+            "diff_mean": -1.493,
+            "p": 0.000666000666000666
+          },
+          "NOD1": {
+            "mean_a": 8.8623,
+            "mean_b": 9.0504,
+            "median_a": 8.8429,
+            "median_b": 9.0536,
+            "diff_mean": -0.1882,
+            "p": 0.12920412920412921
+          },
+          "NOD2": {
+            "mean_a": 6.8245,
+            "mean_b": 5.7757,
+            "median_a": 6.969,
+            "median_b": 5.1726,
+            "diff_mean": 1.0488,
+            "p": 0.1645021645021645
+          },
+          "NPC1": {
+            "mean_a": 10.1464,
+            "mean_b": 9.1955,
+            "median_a": 10.1869,
+            "median_b": 9.07,
+            "diff_mean": 0.9509,
+            "p": 0.001332001332001332
+          },
+          "NPC2": {
+            "mean_a": 9.2369,
+            "mean_b": 9.409,
+            "median_a": 9.2276,
+            "median_b": 9.4187,
+            "diff_mean": -0.1721,
+            "p": 0.594072594072594
+          },
+          "RRM2": {
+            "mean_a": 10.2537,
+            "mean_b": 12.7178,
+            "median_a": 10.4136,
+            "median_b": 12.5626,
+            "diff_mean": -2.4641,
+            "p": 0.000666000666000666
+          },
+          "SCARB1": {
+            "mean_a": 9.741,
+            "mean_b": 12.6382,
+            "median_a": 9.7097,
+            "median_b": 12.7506,
+            "diff_mean": -2.8972,
+            "p": 0.000666000666000666
+          },
+          "SOAT1": {
+            "mean_a": 9.5307,
+            "mean_b": 9.9905,
+            "median_a": 9.4837,
+            "median_b": 9.879,
+            "diff_mean": -0.4598,
+            "p": 0.03996003996003995
+          },
+          "SPTSSB": {
+            "mean_a": 1.6765,
+            "mean_b": 0.1284,
+            "median_a": 1.0583,
+            "median_b": 0.0,
+            "diff_mean": 1.5481,
+            "p": 0.0024635698785654683
+          },
+          "SQLE": {
+            "mean_a": 9.6672,
+            "mean_b": 10.074,
+            "median_a": 9.6526,
+            "median_b": 10.1002,
+            "diff_mean": -0.4068,
+            "p": 0.02797202797202797
+          },
+          "SREBF2": {
+            "mean_a": 11.4386,
+            "mean_b": 13.2668,
+            "median_a": 11.4263,
+            "median_b": 13.2762,
+            "diff_mean": -1.8282,
+            "p": 0.000666000666000666
+          },
+          "TCF4": {
+            "mean_a": 13.6271,
+            "mean_b": 12.1539,
+            "median_a": 13.6961,
+            "median_b": 12.1936,
+            "diff_mean": 1.4732,
+            "p": 0.02797202797202797
+          },
+          "TLR2": {
+            "mean_a": 7.7197,
+            "mean_b": 6.6798,
+            "median_a": 7.9388,
+            "median_b": 6.6686,
+            "diff_mean": 1.0399,
+            "p": 0.02797202797202797
+          },
+          "TLR4": {
+            "mean_a": 8.4148,
+            "mean_b": 6.3643,
+            "median_a": 7.8955,
+            "median_b": 6.765,
+            "diff_mean": 2.0506,
+            "p": 0.007992007992007992
+          },
+          "TLR7": {
+            "mean_a": 8.32,
+            "mean_b": 8.4492,
+            "median_a": 8.152,
+            "median_b": 8.4364,
+            "diff_mean": -0.1291,
+            "p": 0.6786546786546787
+          },
+          "TLR9": {
+            "mean_a": 6.8535,
+            "mean_b": 10.23,
+            "median_a": 6.9702,
+            "median_b": 10.1136,
+            "diff_mean": -3.3764,
+            "p": 0.000666000666000666
+          },
+          "TMEM173": {
+            "mean_a": 5.936,
+            "mean_b": 3.8388,
+            "median_a": 5.3824,
+            "median_b": 5.0008,
+            "diff_mean": 2.0972,
+            "p": 0.2544122544122544
+          },
+          "TNFAIP3": {
+            "mean_a": 10.2026,
+            "mean_b": 11.2762,
+            "median_a": 9.9229,
+            "median_b": 11.2625,
+            "diff_mean": -1.0736,
+            "p": 0.07525807525807525
+          }
+        }
+      }
+    }
+  }
+}

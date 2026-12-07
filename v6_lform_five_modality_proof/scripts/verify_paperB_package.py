@@ -27,6 +27,8 @@ PNG_PATH_2 = os.path.join(WORK_DIR, "figB2_primary_bcell_3d_breakage_and_invades
 SVG_PATH_2 = os.path.join(WORK_DIR, "figB2_primary_bcell_3d_breakage_and_invadeseq_limits.svg")
 PNG_PATH_3 = os.path.join(WORK_DIR, "figB3_lform_five_modality_proof_atlas.png")
 SVG_PATH_3 = os.path.join(WORK_DIR, "figB3_lform_five_modality_proof_atlas.svg")
+PNG_PATH_4 = os.path.join(WORK_DIR, "figB4_intracellular_lymphoma_ighv_and_tlr9_sterol.png")
+SVG_PATH_4 = os.path.join(WORK_DIR, "figB4_intracellular_lymphoma_ighv_and_tlr9_sterol.svg")
 
 RENDER_DIR = os.environ.get(
     "PAPERB_RENDER_DIR",
@@ -79,6 +81,7 @@ md_text = open(MD_PATH, "r", encoding="utf-8").read()
 svg_text = open(SVG_PATH, "r", encoding="utf-8").read()
 svg_text_2 = open(SVG_PATH_2, "r", encoding="utf-8").read()
 svg_text_3 = open(SVG_PATH_3, "r", encoding="utf-8").read()
+svg_text_4 = open(SVG_PATH_4, "r", encoding="utf-8").read()
 
 # 3. Banned AI Buzzword Audit
 BANNED_TERMS = [
@@ -113,6 +116,7 @@ for src_label, src_txt in [
     ("SVG1", svg_text),
     ("SVG2", svg_text_2),
     ("SVG3", svg_text_3),
+    ("SVG4", svg_text_4),
 ]:
     low = src_txt.lower()
     for term in BANNED_TERMS:
@@ -122,7 +126,7 @@ for src_label, src_txt in [
 
 # Also verify legacy ZCS token was cleanly renamed to L2S in deliverables
 zcs_hits = []
-for src_label, src_txt in [("MD", md_text), ("PDF_TEXT", joined_pdf_text), ("SVG1", svg_text), ("SVG2", svg_text_2), ("SVG3", svg_text_3)]:
+for src_label, src_txt in [("MD", md_text), ("PDF_TEXT", joined_pdf_text), ("SVG1", svg_text), ("SVG2", svg_text_2), ("SVG3", svg_text_3), ("SVG4", svg_text_4)]:
     m = re.findall(r"\bZCS\b", src_txt)
     if m:
         zcs_hits.append({"source": src_label, "count": len(m)})
@@ -159,7 +163,7 @@ def scan_leaks(label, text):
 
 scan_leaks("PDF_TEXT", joined_pdf_text)
 scan_leaks("PDF_META", json.dumps(pdf_meta))
-for fpath in [MD_PATH, SVG_PATH, SVG_PATH_2, SVG_PATH_3] + py_files:
+for fpath in [MD_PATH, SVG_PATH, SVG_PATH_2, SVG_PATH_3, SVG_PATH_4] + py_files:
     if os.path.basename(fpath) == os.path.basename(__file__):
         continue
     with open(fpath, "r", encoding="utf-8", errors="ignore") as fh:
@@ -183,7 +187,7 @@ passed = (
     and not latex_hits
     and not md_hits
     and not leak_hits
-    and total_images >= 3
+    and total_images >= 4
     and alias_identical
 )
 
@@ -196,6 +200,8 @@ report = {
         "svg2_bytes": os.path.getsize(SVG_PATH_2),
         "png3_bytes": os.path.getsize(PNG_PATH_3),
         "svg3_bytes": os.path.getsize(SVG_PATH_3),
+        "png4_bytes": os.path.getsize(PNG_PATH_4),
+        "svg4_bytes": os.path.getsize(SVG_PATH_4),
         "md_bytes": os.path.getsize(MD_PATH),
         "pdf_bytes": pdf_size,
         "pdf_alias_exists": alias_exists,
