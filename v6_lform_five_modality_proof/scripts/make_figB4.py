@@ -20,8 +20,7 @@ import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
-_LOCAL_RUN6 = os.path.join(os.path.dirname(OUT_DIR), "results", "run6_lymphoma_intracellular_results.json")
-RUN6_JSON = _LOCAL_RUN6 if os.path.exists(_LOCAL_RUN6) else os.path.join(
+RUN6_JSON = os.path.join(
     os.path.dirname(os.path.dirname(OUT_DIR)),
     "lform_proof_runs", "run6_lymphoma_intracellular", "run6_lymphoma_intracellular_results.json"
 )
@@ -60,12 +59,12 @@ def main():
                   hspace=0.44, wspace=0.28, left=0.145, right=0.975, top=0.90, bottom=0.085)
 
     fig.suptitle(
-        "Wall-Less Intracellular Lymphoma Pathogens, Stereotyped IGHV Selection, and TLR9 / Sterol Convergence",
+        "Wall-Less Intracellular Lymphoma Pathogens, Clonal IGHV-Gene Overlap, and TLR9 / Sterol Convergence",
         fontsize=10.4, fontweight="bold", color=NAVY, y=0.968
     )
     fig.text(
         0.5, 0.935,
-        "Run 6 calibrated across 94 libraries (156M reads, 14.85M masked 25-mers, 443 live BLAST queries), 69 clonal B-cell lymphomas, and 33,268 SMZL single cells",
+        "Run 6 calibrated across 94 libraries (156M reads, 14.85M masked 25-mers, 443 live BLAST queries), 69 B-cell lymphomas (57 monoclonal), and 33,268 SMZL single cells",
         ha="center", fontsize=7.5, color=SLATE
     )
 
@@ -101,7 +100,7 @@ def main():
         "0/14 BLAST target (<=0.107 RPM)",
         "0/23 BLAST target (<=0.065 RPM)",
         "0/45 positive (polyA; no floor)",
-        "7.8% (9/116 prosp.; 3/5 doxy cure)",
+        "7.8% (9/116 prosp.; n=5: 3/5 doxy remiss.)",
         "9.3% MZL peak (endoth./blood PCR)",
     ]
     for yp, v, txt in zip(y_pos, vals_a, ann_texts):
@@ -118,7 +117,7 @@ def main():
         "• 0/37 ribo-dep B-NHL <=0.0405 RPM\n"
         "• Non-MCL6 = Ralstonia/Sphing. kitome;\n"
         "  MCL6 = arthropod HiSeq index-hop\n"
-        "• C. burnetii: DLBCL SIR 25.4 (pDC FISH)",
+        "• C. burnetii: 0/37 + 0/45 (Dutch null)",
         transform=ax_a.transAxes, fontsize=5.8, va="center", ha="right", multialignment="left", color=NAVY,
         bbox=dict(boxstyle="round,pad=0.34", facecolor="#FEFCE8", edgecolor=AMBER, linewidth=0.7)
     )
@@ -178,17 +177,17 @@ def main():
                 ax_b.scatter(jx, v, s=24, color=BLUE if xi > 0 else GRAY, alpha=0.75, edgecolor="white", linewidth=0.4, zorder=3)
 
     # Legend proxies
-    ax_b.scatter([], [], s=36, color=RED, edgecolor="white", label="Wenneras-5 clonal >=30% (18/69 tumors)")
+    ax_b.scatter([], [], s=36, color=RED, edgecolor="white", label="Wenneras-5 V-gene overlap >=30% (18/57 mono)")
     ax_b.scatter([], [], s=24, color=BLUE, edgecolor="white", label="Other clonal IGHV (IGHV4-34/39/59, 5-51)")
     ax_b.scatter([], [], s=24, color=GRAY, edgecolor="white", label="Healthy polyclonal (med 10–21%)")
-    ax_b.legend(loc="lower right", fontsize=6.0, frameon=True, facecolor="white", edgecolor="#CBD5E1")
+    ax_b.legend(loc="lower right", fontsize=5.9, frameon=True, facecolor="white", edgecolor="#CBD5E1")
 
     ax_b.axhline(30.0, linestyle=":", color=SLATE, linewidth=0.8)
     ax_b.set_xticks(x_positions)
     ax_b.set_xticklabels([g[0] for g in cohort_groups], fontsize=6.5)
     ax_b.set_ylim(0, 120)
     ax_b.set_ylabel("Top-1 IGHV Clonal Share (%)", fontsize=7.6)
-    ax_b.set_title("b   Clonal IGHV Selection Across 69 Human B-Cell Lymphomas", loc="left", fontweight="bold", color=NAVY, pad=6)
+    ax_b.set_title("b   Clonal IGHV-Gene Overlap Across 69 B-Cell Lymphomas", loc="left", fontweight="bold", color=NAVY, pad=6)
     ax_b.grid(axis="y", linestyle="--", alpha=0.35, color=GRAY)
     ax_b.set_axisbelow(True)
 
@@ -279,19 +278,20 @@ def main():
     # Note on DLBCL IL10 & FL SPTSSB in GSE145842
     ax_d.text(
         0.98, 0.34,
-        "GSE145842 Ribo-Zero B-NHL:\n"
-        "• DLBCL IL10 +1.67 log2 (p=0.045)\n"
-        "  & NOD1 -0.76 (p=0.030)\n"
-        "• FL SPTSSB +1.55 log2 (p=0.0025)\n"
+        "Pan-Lymphoma & GSE145842:\n"
+        "• TCF4 UP 5/5 bulk subtypes (p<=0.028)\n"
+        "• DLBCL IL10 +1.67 (p=0.045), NOD1 -0.76\n"
+        "• FL SPTSSB +1.55 (p=0.0025)\n"
+        "• SMZL: CD68 6.8x UP; CLEC4C/IL3RA DOWN\n"
         "* p<0.05, ** p<0.01 (MWU)",
-        transform=ax_d.transAxes, fontsize=5.9, va="center", ha="right", multialignment="left", color=NAVY,
-        bbox=dict(boxstyle="round,pad=0.32", facecolor=LIGHT, edgecolor="#CBD5E1", linewidth=0.6)
+        transform=ax_d.transAxes, fontsize=5.6, va="center", ha="right", multialignment="left", color=NAVY,
+        bbox=dict(boxstyle="round,pad=0.30", facecolor=LIGHT, edgecolor="#CBD5E1", linewidth=0.6)
     )
 
     fig.text(
         0.5, 0.012,
-        "Public Domain (CC0-1.0)  |  Exact 25-mer hash & live NCBI core_nt BLAST (non-cosine L2/exact metrics)  |  Clinical anchors: Melenotte et al. Blood 2016; Wenneras et al. BJH 2023, L&L 2026, Imm 2026",
-        ha="center", fontsize=6.3, color=SLATE
+        "Public Domain (CC0-1.0)  |  Exact 25-mer hash & live NCBI core_nt BLAST (non-cosine L2/exact metrics)  |  Hypotheses: Wenneras et al. BJH 2023, L&L 2026; Dutch C. burnetii null: van Roeden 2018, Weehuizen 2022",
+        ha="center", fontsize=6.1, color=SLATE
     )
 
     fig.savefig(PNG_OUT, dpi=300, facecolor="white")

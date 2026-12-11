@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "deliverables": {
+    "md_bytes": 103622,
+    "pdf_bytes": 1592722,
+    "pdf_pages": 20,
+    "pdf_embedded_images": 1,
+    "png_bytes": 1354446,
+    "svg_bytes": 97539,
+    "pdf_metadata": {
+      "format": "PDF 1.4",
+      "title": "Compensatory Sphingolipid Response, Mevalonate Pathway Bifurcation, and Biomarker-Stratified Drug Vulnerabilities in Lipid-Remodeled Solid Tumors",
+      "author": "Public Domain Research Release (CC0-1.0)",
+      "subject": "Companion Paper 3 | Public Domain (CC0-1.0)",
+      "keywords": "",
+      "creator": "(unspecified)",
+      "producer": "ReportLab PDF Library - www.reportlab.com",
+      "creationDate": "D:20261211053113-05'00'",
+      "modDate": "D:20261211053113-05'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "checks": {
+    "cosine_code_hits": 0,
+    "cosine_prose_hits": 0,
+    "banned_buzzword_hits": 0,
+    "md_backtick_count": 0,
+    "pdf_backtick_count": 0,
+    "pdf_raw_latex_hits": 0,
+    "pdf_raw_md_xml_hits": 0,
+    "personal_path_leaks": 0
+  },
+  "details": {
+    "cosine_code_hits": [],
+    "cosine_prose_hits": [],
+    "buzzword_hits": [],
+    "latex_hits": [],
+    "md_xml_hits": [],
+    "leak_hits": [],
+    "rendered_qa_pages": [
+      "page_01.png",
+      "page_02.png",
+      "page_03.png",
+      "page_04.png",
+      "page_05.png",
+      "page_06.png",
+      "page_07.png",
+      "page_08.png",
+      "page_09.png",
+      "page_10.png",
+      "page_11.png",
+      "page_12.png",
+      "page_13.png",
+      "page_14.png",
+      "page_15.png",
+      "page_16.png",
+      "page_17.png",
+      "page_18.png",
+      "page_19.png",
+      "page_20.png"
+    ]
+  }
+}

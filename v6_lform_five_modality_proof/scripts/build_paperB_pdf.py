@@ -146,6 +146,7 @@ def latex_to_rl_xml(expr: str) -> str:
         (r"\approx", "≈"),
         (r"\pm", "±"),
         (r"\in", "∈"),
+        (r"\infty", "∞"),
         (r"\rightarrow", "→"),
         (r"\to", "→"),
         (r"\leftrightarrow", "↔"),
@@ -578,9 +579,9 @@ def main():
         rightMargin=0.65 * inch,
         topMargin=0.68 * inch,
         bottomMargin=0.66 * inch,
-        title="Protein A Bead Leaching, Mass-Degenerate Collisions, Primary B-Cell 3D Genome Pre-Wiring, and Five-Modality Evaluation of Cell-Wall-Deficient Intracellular Bacteria in Human Tumors",
+        title="Cross-Omic Artifacts, Primary B-Cell 3D Genome Pre-Wiring, Three-Body Paracrine Signaling, and Six-Run Evaluation of Cell-Wall-Deficient Bacteria in Human Tumors",
         author="Public Domain Methodological Resource (CC0-1.0)",
-        subject="Cross-Omic Artifacts, Primary 3D Architecture, and L-Form Evaluation in Tumor Microbiomes",
+        subject="Cross-Omic Artifacts, Primary 3D Architecture, Three-Body Paracrine Signaling, and L-Form Evaluation in Tumor Microbiomes",
     )
     story = parse_markdown_to_story(MD_PATH, styles)
     chrome = make_page_chrome(

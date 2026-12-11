@@ -93,7 +93,7 @@ fig.suptitle(
 )
 fig.text(
     0.5, 0.938,
-    "Calibrated across 64 metatranscriptomes (>540M reads), 544,434 Protein-A-free MS/MS spectra, primary B-cell multi-omics, 750 MS files, and 54M stride-1 ncRNA reads",
+    "Calibrated across 64 metatranscriptomes (617.1M reads), 543,435 Protein-A-free MS/MS spectra, primary B-cell multi-omics, 750 MS files, and 54M stride-1 ncRNA reads",
     ha="center", va="center", fontsize=8.6, color="#475569",
 )
 
@@ -208,15 +208,15 @@ axB.set_xticks(x_b)
 axB.set_xticklabels([c[0] for c in cohorts_b], fontsize=6.9)
 axB.set_ylim(0, 325)
 axB.set_ylabel("Surviving PSMs at L2S ≥ 20\n(After Human Swiss-Prot + Trap Subtraction)", fontweight="bold", color=C_NAVY)
-axB.set_title("b   Run 2: Bug-Fixed Protein-A-Free HLA-II & Bead-Free Proteomics (544K Spectra)", loc="left", fontweight="bold", color=C_NAVY, pad=8)
+axB.set_title("b   Run 2: Bug-Fixed Protein-A-Free HLA-II & Bead-Free Proteomics (543K Spectra)", loc="left", fontweight="bold", color=C_NAVY, pad=8)
 axB.legend(loc="upper right", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=7.0)
 
 note_b = (
     "Bug-Fixed Sensitivity & Naghavian .mzid Audit:\n"
     "• 0 SPA_STAA8 traps across all 36 runs; 42,922 human PSMs (≤1% FDR)\n"
-    "• 1,624 human HLA-II nested sets (med 15 aa) vs 0 bacterial nested sets\n"
-    "• 7 physiological human mtDNA fM1 positive controls resolved (+36.4 mDa)\n"
-    "• 11/12 Naghavian .mzid hits (8/8 GBM) beaten by Human Swiss-Prot+PTMs"
+    "• 1,620 human HLA-II nested sets (med 15 aa) vs 0 bacterial nested sets\n"
+    "• 9 physiological human mtDNA fM1 positive controls resolved (+36.4 mDa)\n"
+    "• 11/12 panel Naghavian .mzid hits (8/8 GBM) beaten by Human+PTMs"
 )
 axB.text(
     0.34, 0.56, note_b, transform=axB.transAxes, fontsize=6.6, va="center", ha="left",
@@ -278,8 +278,8 @@ box_c = (
     "• 24-gene panel: Spearman ρ = 0.8200 (p = 9.38×10⁻⁷)\n"
     "• Same-donor ChIA-PET: POLR2A 170K→360K (2.11×),\n"
     "  CTCF 601K→274K (0.46×); Hi-C 96.0%→99.2%\n"
-    "• Orbital MALT (GSE276421): TLR9 3.77× (p = 0.0039)\n"
-    "• Gastric (GSE190449): MYD88 p=0.00084; 2× H. pylori ssrA"
+    "• Orbital MALT (GSE276421): TLR9 3.77× linear (+1.62 log2, p=0.0039)\n"
+    "• Gastric (GSE190449, 80M): 40 BLAST H. pylori reads (6/10 pts; 0 ureA/B)"
 )
 axC.text(
     0.985, 0.025, box_c, transform=axC.transAxes, fontsize=6.3, va="bottom", ha="right",

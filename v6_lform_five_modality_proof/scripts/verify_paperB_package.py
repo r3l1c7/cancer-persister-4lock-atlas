@@ -29,6 +29,8 @@ PNG_PATH_3 = os.path.join(WORK_DIR, "figB3_lform_five_modality_proof_atlas.png")
 SVG_PATH_3 = os.path.join(WORK_DIR, "figB3_lform_five_modality_proof_atlas.svg")
 PNG_PATH_4 = os.path.join(WORK_DIR, "figB4_intracellular_lymphoma_ighv_and_tlr9_sterol.png")
 SVG_PATH_4 = os.path.join(WORK_DIR, "figB4_intracellular_lymphoma_ighv_and_tlr9_sterol.svg")
+PNG_PATH_5 = os.path.join(WORK_DIR, "figB5_three_body_paracrine_gastric_and_regime_atlas.png")
+SVG_PATH_5 = os.path.join(WORK_DIR, "figB5_three_body_paracrine_gastric_and_regime_atlas.svg")
 
 RENDER_DIR = os.environ.get(
     "PAPERB_RENDER_DIR",
@@ -82,6 +84,7 @@ svg_text = open(SVG_PATH, "r", encoding="utf-8").read()
 svg_text_2 = open(SVG_PATH_2, "r", encoding="utf-8").read()
 svg_text_3 = open(SVG_PATH_3, "r", encoding="utf-8").read()
 svg_text_4 = open(SVG_PATH_4, "r", encoding="utf-8").read()
+svg_text_5 = open(SVG_PATH_5, "r", encoding="utf-8").read()
 
 # 3. Banned AI Buzzword Audit
 BANNED_TERMS = [
@@ -117,6 +120,7 @@ for src_label, src_txt in [
     ("SVG2", svg_text_2),
     ("SVG3", svg_text_3),
     ("SVG4", svg_text_4),
+    ("SVG5", svg_text_5),
 ]:
     low = src_txt.lower()
     for term in BANNED_TERMS:
@@ -126,7 +130,7 @@ for src_label, src_txt in [
 
 # Also verify legacy ZCS token was cleanly renamed to L2S in deliverables
 zcs_hits = []
-for src_label, src_txt in [("MD", md_text), ("PDF_TEXT", joined_pdf_text), ("SVG1", svg_text), ("SVG2", svg_text_2), ("SVG3", svg_text_3), ("SVG4", svg_text_4)]:
+for src_label, src_txt in [("MD", md_text), ("PDF_TEXT", joined_pdf_text), ("SVG1", svg_text), ("SVG2", svg_text_2), ("SVG3", svg_text_3), ("SVG4", svg_text_4), ("SVG5", svg_text_5)]:
     m = re.findall(r"\bZCS\b", src_txt)
     if m:
         zcs_hits.append({"source": src_label, "count": len(m)})
@@ -145,9 +149,10 @@ for pat in LATEX_PATTERNS:
         latex_hits.append({"pattern": pat, "count": len(m), "sample": m[:5]})
 
 MD_PATTERNS = [r"\*\*", r"`", r"!\[", r"(?m)^#{1,3}\s", r"\*[A-Za-z]", r"[A-Za-z]\*"]
+md_check_text = re.sub(r"HLA-[A-Z0-9]+\*\d{2}:\d{2}", "HLA_ALLELE", joined_pdf_text)
 md_hits = []
 for pat in MD_PATTERNS:
-    m = re.findall(pat, joined_pdf_text)
+    m = re.findall(pat, md_check_text)
     if m:
         md_hits.append({"pattern": pat, "count": len(m), "sample": m[:5]})
 
@@ -163,7 +168,7 @@ def scan_leaks(label, text):
 
 scan_leaks("PDF_TEXT", joined_pdf_text)
 scan_leaks("PDF_META", json.dumps(pdf_meta))
-for fpath in [MD_PATH, SVG_PATH, SVG_PATH_2, SVG_PATH_3, SVG_PATH_4] + py_files:
+for fpath in [MD_PATH, SVG_PATH, SVG_PATH_2, SVG_PATH_3, SVG_PATH_4, SVG_PATH_5] + py_files:
     if os.path.basename(fpath) == os.path.basename(__file__):
         continue
     with open(fpath, "r", encoding="utf-8", errors="ignore") as fh:
@@ -187,7 +192,7 @@ passed = (
     and not latex_hits
     and not md_hits
     and not leak_hits
-    and total_images >= 4
+    and total_images >= 5
     and alias_identical
 )
 
@@ -202,6 +207,8 @@ report = {
         "svg3_bytes": os.path.getsize(SVG_PATH_3),
         "png4_bytes": os.path.getsize(PNG_PATH_4),
         "svg4_bytes": os.path.getsize(SVG_PATH_4),
+        "png5_bytes": os.path.getsize(PNG_PATH_5),
+        "svg5_bytes": os.path.getsize(SVG_PATH_5),
         "md_bytes": os.path.getsize(MD_PATH),
         "pdf_bytes": pdf_size,
         "pdf_alias_exists": alias_exists,
