@@ -3,9 +3,9 @@ message: "This work is dedicated to the public domain (CC0-1.0). Attribution is 
 title: "Disruption of Phospholipid Acyl-Chain Pairing Order, Four-Peak Pancreatic Cancer Blood Diagnostics, Cross-Omic Microbiome Artifacts, and Statin-Response Vulnerabilities in Human Solid Tumors"
 type: dataset
 license: CC0-1.0
-doi: 10.5281/zenodo.24918226
-version: "9.0"
-url: "https://zenodo.org/records/24918226"
+doi: 10.5281/zenodo.25108575
+version: "10.0"
+url: "https://zenodo.org/records/25108575"
 repository-code: "https://github.com/r3l1c7/cancer-persister-4lock-atlas"
 identifiers:
   - type: doi
@@ -17,12 +17,14 @@ keywords:
   - lipidomics
   - acyl-chain-pairing-order
   - pancreatic-cancer-blood-test
+  - three-peak-PDAC-blood-test
   - CA19-9-negative-PDAC
   - LPCAT1
   - ETNK2
   - MBOAT7
   - SPTSSB
   - FDFT1
+  - FDPS
   - DHCR7
   - onvansertib
   - PLK1
@@ -35,6 +37,7 @@ keywords:
   - BIRC3-MALT1
   - INVADEseq
   - single-cell-microbiome
+  - three-body-paracrine-signaling
   - cell-wall-deficient-bacteria
   - L-form-bacteria
   - metatranscriptomics
@@ -42,9 +45,9 @@ keywords:
   - structural-ncRNA
   - Metamycoplasma-salivarium
   - Neoehrlichia-mikurensis
-  - Coxiella-burnetii
-  - IGHV-stereotypy
   - marginal-zone-lymphoma
+  - anchorage-independent-suspension-phase-flip
+  - 8-hydroxyquinoline
 authors:
   - alias: "r3l1c"
-date-released: "2026-12-07"
+date-released: "2026-12-11"
