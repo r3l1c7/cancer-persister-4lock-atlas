@@ -94,6 +94,8 @@ def latex_to_rl_xml(expr: str) -> str:
         (r"N_{\mathrm{decoy}}", "<i>N</i><sub>decoy</sub>"),
         (r"N_{\mathrm{target}}", "<i>N</i><sub>target</sub>"),
         (r"\varepsilon_{\min}", "ε<sub>min</sub>"),
+        (r"K_{\min}", "<i>K</i><sub>min</sub>"),
+        (r"\Delta cagA", "Δ<i>cagA</i>"),
         (r"\log_{2}", "log<sub>2</sub>"),
         (r"\log_2", "log<sub>2</sub>"),
         (r"\log_{1\mathrm{p}}", "log<sub>1p</sub>"),
